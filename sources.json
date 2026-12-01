@@ -1,0 +1,275 @@
+{
+  "teams": {
+    "Google DeepMind": {
+      "aliases": [
+        "Google DeepMind",
+        "DeepMind"
+      ],
+      "openalex": [
+        "I4210090411"
+      ]
+    },
+    "NVIDIA": {
+      "aliases": [
+        "NVIDIA",
+        "NVIDIA Research"
+      ],
+      "openalex": [
+        "I4210127875",
+        "I1304085615"
+      ]
+    },
+    "Physical Intelligence": {
+      "aliases": [
+        "Physical Intelligence",
+        "Physical Intelligence Team"
+      ]
+    },
+    "Figure": {
+      "aliases": [
+        "Figure AI",
+        "Figure Robotics"
+      ]
+    },
+    "Toyota Research Institute": {
+      "aliases": [
+        "Toyota Research Institute"
+      ],
+      "openalex": [
+        "I4391768151"
+      ]
+    },
+    "Boston Dynamics": {
+      "aliases": [
+        "Boston Dynamics"
+      ],
+      "openalex": [
+        "I4210143335"
+      ]
+    },
+    "Meta": {
+      "aliases": [
+        "Meta AI",
+        "Meta Platforms",
+        "Meta Reality Labs"
+      ],
+      "openalex": [
+        "I4210114444"
+      ]
+    },
+    "ByteDance Seed": {
+      "aliases": [
+        "ByteDance",
+        "ByteDance Seed"
+      ],
+      "openalex": [
+        "I4405256866"
+      ]
+    },
+    "Alibaba": {
+      "aliases": [
+        "Alibaba",
+        "Alibaba Group",
+        "Alibaba DAMO Academy",
+        "DAMO Academy"
+      ],
+      "openalex": [
+        "I45928872",
+        "I4210095624"
+      ]
+    },
+    "Tencent": {
+      "aliases": [
+        "Tencent",
+        "Tencent Robotics X",
+        "Tencent AI Lab"
+      ],
+      "openalex": [
+        "I2250653659"
+      ]
+    },
+    "Xiaomi Robotics": {
+      "aliases": [
+        "Xiaomi",
+        "Xiaomi Robotics"
+      ],
+      "openalex": [
+        "I862669128"
+      ]
+    },
+    "Unitree": {
+      "aliases": [
+        "Unitree",
+        "Unitree Robotics"
+      ],
+      "openalex": [
+        "I4405261279"
+      ]
+    },
+    "AgiBot": {
+      "aliases": [
+        "AgiBot",
+        "Zhiyuan Robotics",
+        "Shanghai Zhiyuan Innovation Technology"
+      ]
+    },
+    "Galbot": {
+      "aliases": [
+        "Galbot",
+        "Galaxy General Robotics"
+      ]
+    },
+    "Shanghai AI Lab": {
+      "aliases": [
+        "Shanghai AI Laboratory",
+        "Shanghai Artificial Intelligence Laboratory"
+      ],
+      "openalex": [
+        "I4391012619"
+      ]
+    },
+    "Horizon Robotics": {
+      "aliases": [
+        "Horizon Robotics",
+        "Horizon Robotics HoloMotion Team"
+      ]
+    },
+    "Microsoft Research": {
+      "aliases": [
+        "Microsoft Research",
+        "Microsoft Research Asia",
+        "Microsoft"
+      ]
+    }
+  },
+  "news": [
+    {
+      "team": "Google DeepMind",
+      "adapter": "feed",
+      "url": "https://deepmind.google/blog/rss.xml"
+    },
+    {
+      "team": "NVIDIA",
+      "adapter": "feed",
+      "url": "https://developer.nvidia.com/blog/category/robotics/feed/"
+    },
+    {
+      "team": "Figure",
+      "adapter": "figure",
+      "url": "https://www.figure.ai/news"
+    }
+  ],
+  "tracks": {
+    "机器人基础模型 / VLA": [
+      "vision language action",
+      "vla",
+      "robot foundation model",
+      "generalist robot policy",
+      "cross embodiment",
+      "robotic foundation model",
+      "embodied foundation model",
+      "generalist robot",
+      "universal robot policy"
+    ],
+    "操作 / 灵巧手": [
+      "robot manipulation",
+      "robotic manipulation",
+      "manipulation",
+      "robot grasping",
+      "dexterous",
+      "bimanual",
+      "pick and place",
+      "tactile",
+      "deformable object"
+    ],
+    "人形 / 全身控制": [
+      "humanoid",
+      "whole body control",
+      "whole body manipulation",
+      "loco manipulation",
+      "locomotion",
+      "legged robot",
+      "quadruped",
+      "full body"
+    ],
+    "具身导航 / 空间推理": [
+      "embodied navigation",
+      "vision language navigation",
+      "object goal navigation",
+      "objectnav",
+      "image goal navigation",
+      "embodied reasoning",
+      "embodied question answering",
+      "embodied agent",
+      "robot navigation",
+      "spatial reasoning",
+      "vision and language navigation",
+      "navigation for robots",
+      "multi robot navigation"
+    ],
+    "世界模型 / 仿真": [
+      "world action model",
+      "world model",
+      "interactive simulation",
+      "robot simulation",
+      "sim to real",
+      "synthetic data",
+      "domain randomization",
+      "world modeling"
+    ],
+    "机器人学习 / 数据与评测": [
+      "robot learning",
+      "imitation learning",
+      "reinforcement learning",
+      "teleoperation",
+      "robot data",
+      "data collection",
+      "benchmark",
+      "dataset",
+      "evaluation",
+      "post training"
+    ]
+  },
+  "resources": [
+    [
+      "Open X-Embodiment",
+      "跨机器人真实操作数据",
+      "https://robotics-transformer-x.github.io/"
+    ],
+    [
+      "DROID",
+      "真实场景机器人操作数据",
+      "https://droid-dataset.github.io/"
+    ],
+    [
+      "Agibot World",
+      "真实机器人操作数据",
+      "https://agibot-world.com/"
+    ],
+    [
+      "LIBERO",
+      "语言条件操作与持续学习评测",
+      "https://libero-project.github.io/"
+    ],
+    [
+      "RoboTwin 2.0",
+      "双臂操作与环境扰动评测",
+      "https://robotwin-platform.github.io/"
+    ],
+    [
+      "RoboCasa365",
+      "厨房场景与长程移动操作评测",
+      "https://robocasa.ai/"
+    ],
+    [
+      "BEHAVIOR-1K",
+      "家庭场景长程活动仿真评测",
+      "https://behavior.stanford.edu/"
+    ],
+    [
+      "Habitat",
+      "具身导航与交互仿真平台",
+      "https://aihabitat.org/"
+    ]
+  ]
+}

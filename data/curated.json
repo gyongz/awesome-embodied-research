@@ -1,0 +1,59 @@
+{
+  "papers": {
+    "2611.21607": {
+      "teams": {
+        "Galbot": "https://galaxygeneralrobotics.github.io/scalevla/"
+      },
+      "links": {
+        "项目": "https://galaxygeneralrobotics.github.io/scalevla/"
+      }
+    },
+    "2610.32965": {
+      "teams": {
+        "Alibaba": "https://arxiv.org/pdf/2610.32965"
+      }
+    },
+    "2611.41757": {
+      "teams": {
+        "Alibaba": "https://alibaba-damo-academy.github.io/WorldOlympiad/#v2"
+      }
+    },
+    "2611.41643": {
+      "teams": {
+        "Horizon Robotics": "https://arxiv.org/html/2611.41643v1"
+      }
+    },
+    "2611.37948": {
+      "teams": {
+        "Microsoft Research": "https://arxiv.org/html/2611.37948v1"
+      },
+      "links": {
+        "项目": "https://microsoft.github.io/CogACT2/",
+        "代码": "https://github.com/microsoft/cogact2"
+      }
+    }
+  },
+  "news": [
+    {
+      "date": "2026-11-09",
+      "team": "NVIDIA",
+      "kind": "技术报告",
+      "title": "GR00T 2",
+      "note": "联合预测机器人动作和未来视频，并评估跨本体迁移及少样本适应。",
+      "url": "https://research.nvidia.com/labs/gear/gr00t-2/",
+      "links": {
+        "报告": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
+        "发布日期": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "team": "Unitree",
+      "kind": "代码与权重",
+      "title": "UnifoLM-WLA-1.0-Base 发布",
+      "note": "官方仓库记录了基础权重及微调代码的发布。",
+      "url": "https://github.com/unitreerobotics/unifolm-wla"
+    }
+  ],
+  "exclude_papers": []
+}
