@@ -7,9 +7,8 @@
       "count": 795
     },
     "OpenAlex": {
-      "state": "error",
-      "count": 0,
-      "error": "HTTP 429，OpenAlex 额度已达上限"
+      "state": "ok",
+      "count": 36
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -6324,6 +6323,31 @@
       "source": "arXiv"
     },
     {
+      "id": "arxiv:2611.36203",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2611.36203",
+      "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+      "date": "2026-11-26",
+      "authors": [
+        "Kerui Ren",
+        "Linning Xu",
+        "Tenghui Wang",
+        "Weipeng Zhong",
+        "Kaiwen Song",
+        "Mulin Yu",
+        "Tao Lu",
+        "Bo Dai"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7241596587"
+      },
+      "links": {},
+      "source": "OpenAlex"
+    },
+    {
       "id": "arxiv:2611.36195",
       "version": 1,
       "url": "https://arxiv.org/abs/2611.36195",
@@ -7463,6 +7487,26 @@
       "teams": {},
       "links": {},
       "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2611.34799",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2611.34799",
+      "title": "Split-RL: Local Conflict Resolution in Reinforcement Learning",
+      "date": "2026-11-25",
+      "authors": [
+        "Benjamin Fuhrer",
+        "Chen Tessler",
+        "Gal Dalal"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "NVIDIA": "https://openalex.org/W7240087385"
+      },
+      "links": {},
+      "source": "OpenAlex"
     },
     {
       "id": "arxiv:2611.34778",
@@ -9369,7 +9413,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "NVIDIA": "https://openalex.org/W7239756427"
+      },
       "links": {
         "关联链接": "https://vme0522.github.io/PyRUA-Dex/"
       },
@@ -9483,6 +9529,48 @@
         "关联链接": "http://embodisafety.github.io/"
       },
       "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2611.33013",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2611.33013",
+      "title": "RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation",
+      "date": "2026-11-24",
+      "authors": [
+        "Jiawei Weng",
+        "Rui Zhang",
+        "Saining Zhang",
+        "Changjian Pan",
+        "Yuanbo Lyu",
+        "Jiarui Guo",
+        "Yongzhi Li",
+        "Guolin Liu",
+        "Jialu Liu",
+        "Jiankun Wang",
+        "Yi Yang",
+        "Peishuo Li",
+        "Zhiheng Li",
+        "Jiaying Wan",
+        "Junhao Chen",
+        "Weiqing Xiao",
+        "Jingrun Du",
+        "Wenyi Li",
+        "Weiyi Lin",
+        "Zenan Meng",
+        "Hu Wei",
+        "Lin Qu",
+        "Zongzheng Zhang",
+        "Hao Zhao",
+        "Chaojian Li"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Alibaba": "https://openalex.org/W7239729172"
+      },
+      "links": {},
+      "source": "OpenAlex"
     },
     {
       "id": "arxiv:2611.33010",
@@ -10301,6 +10389,33 @@
         "关联链接": "https://any2act.github.io/"
       },
       "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2611.32351",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2611.32351",
+      "title": "LookAnything: A Foundation Model for Holistic Gaze Following",
+      "date": "2026-11-24",
+      "authors": [
+        "Jiayu Tang",
+        "Yuchen Zhou",
+        "Hongsheng Wu",
+        "Hanjing Ye",
+        "Ke Huang",
+        "Cheng Wang",
+        "Yuqin Dai",
+        "Yufei Huang",
+        "Yonggen Ling",
+        "Chao Gou"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Tencent": "https://openalex.org/W7239720645"
+      },
+      "links": {},
+      "source": "OpenAlex"
     },
     {
       "id": "arxiv:2611.32304",
@@ -15763,6 +15878,33 @@
       "teams": {},
       "links": {},
       "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2611.26883",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2611.26883",
+      "title": "TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?",
+      "date": "2026-11-19",
+      "authors": [
+        "Ziyao Zeng",
+        "Ziyi Kou",
+        "Chuan Qin",
+        "Mia Huang",
+        "Roger Boldú",
+        "Zhiwen Fan",
+        "Daniel Rakita",
+        "Eric Whitmire",
+        "Li Guan"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Meta": "https://openalex.org/W7238883611"
+      },
+      "links": {},
+      "source": "OpenAlex"
     },
     {
       "id": "arxiv:2611.26865",

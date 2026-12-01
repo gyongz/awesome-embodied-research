@@ -2,7 +2,7 @@
 
 跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。
 
-最新采集 **2026-12-01** · 论文 **795** 篇 · 有关注机构署名线索 **37** 篇 · 官方动态 **13** 条
+最新采集 **2026-12-01** · 论文 **800** 篇 · 有关注机构署名线索 **43** 篇 · 官方动态 **13** 条
 
 [完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)
 
@@ -36,13 +36,13 @@
 | 2026-11-27 | [FIDO the Robot Dog: Learning Dynamics Models via In-the-Wild Fetch](<https://arxiv.org/abs/2611.37297>) | 人形 / 全身控制、机器人学习 / 数据与评测 | [Toyota Research Institute](<https://openalex.org/W7241651235>) | [关联链接](<https://fido-robot.github.io/site>) |
 | 2026-11-27 | [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](<https://arxiv.org/abs/2611.37041>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7241650681>) | — |
 | 2026-11-26 | [ChangeWAM: Bidirectional Change Guidance for World-Action Models](<https://arxiv.org/abs/2611.36356>) | 世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7241588099>) | — |
+| 2026-11-26 | [StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos](<https://arxiv.org/abs/2611.36203>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7241596587>) | — |
 | 2026-11-26 | [Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](<https://arxiv.org/abs/2611.35981>) | 机器人基础模型 / VLA、操作 / 灵巧手、具身导航 / 空间推理 | [Shanghai AI Lab](<https://openalex.org/W7241569431>) | — |
 | 2026-11-26 | [SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation](<https://arxiv.org/abs/2611.35591>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Xiaomi Robotics](<https://openalex.org/W7241606977>) | — |
 | 2026-11-25 | [One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics](<https://arxiv.org/abs/2611.34925>) | 机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7240100879>) | — |
+| 2026-11-25 | [Split-RL: Local Conflict Resolution in Reinforcement Learning](<https://arxiv.org/abs/2611.34799>) | 机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7240087385>) | — |
 | 2026-11-25 | [Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans](<https://arxiv.org/abs/2611.34489>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7240053859>) | [关联链接](<https://travor278.github.io/EgoRay/>) |
 | 2026-11-25 | [AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos](<https://arxiv.org/abs/2611.34347>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7240030506>) | — |
-| 2026-11-24 | [Exploratory Midtraining for Robot Policies](<https://arxiv.org/abs/2611.33130>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Toyota Research Institute](<https://openalex.org/W7239797097>) | [关联链接](<https://kshitiz-1225.github.io/exploratory-midtraining-robot-policies/>) |
-| 2026-11-24 | [Follow-Bench 2.0: An End-to-End 3D Benchmark for Socially-Aware Robot Person Following](<https://arxiv.org/abs/2611.32579>) | 机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7239749635>) | [关联链接](<https://medlartea.github.io/follow-bench-v2/>) |
 
 机构链接指向论文署名、OpenAlex 的作者机构记录或团队发布页。联合署名按实际证据标注。
 
@@ -91,7 +91,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 795 |
-| OpenAlex | 失败（HTTP 429，OpenAlex 额度已达上限） | 0 |
+| OpenAlex | 成功 | 36 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 7 |
 | Figure 官方动态 | 成功 | 2 |
