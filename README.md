@@ -2,7 +2,7 @@
 
 跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。
 
-最新采集 **2026-12-05** · 论文 **1094** 篇 · 有关注机构署名线索 **62** 篇 · 官方动态 **14** 条
+最新采集 **2026-12-06** · 论文 **1094** 篇 · 有关注机构署名线索 **67** 篇 · 官方动态 **14** 条
 
 [完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)
 
@@ -29,6 +29,11 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](<https://arxiv.org/abs/2612.06297>) | 人形 / 全身控制、机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7242621648>) | [关联链接](<https://research.nvidia.com/labs/amri/projects/RoboLINE>) |
+| 2026-12-03 | [Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures](<https://arxiv.org/abs/2612.05836>) | 具身导航 / 空间推理、机器人基础模型 / VLA、操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7242644735>) | — |
+| 2026-12-03 | [Cosmos as a Few-Shot Robot Learner](<https://arxiv.org/abs/2612.05803>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7242600366>) | [代码线索](<https://github.com/janChen0310/cosmos_few_shot>) |
+| 2026-12-03 | [Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots](<https://arxiv.org/abs/2612.05701>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7242624382>) | [关联链接](<https://roban-ai.github.io/blog/levels-of-embodied-intelligence>) · [代码线索](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) |
+| 2026-12-03 | [FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching](<https://arxiv.org/abs/2612.05279>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7242542544>) | [代码线索](<https://github.com/QIFENGA/FlowForce>) |
 | 2026-12-03 | [CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation](<https://arxiv.org/abs/2612.05268>) | 机器人基础模型 / VLA、操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | [Xiaomi Robotics](<https://openalex.org/W7242543057>) | — |
 | 2026-12-02 | [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](<https://arxiv.org/abs/2612.04110>) | 具身导航 / 空间推理、机器人基础模型 / VLA、世界模型 / 仿真 | [Shanghai AI Lab](<https://openalex.org/W7242433330>) | — |
 | 2026-12-02 | [SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models](<https://arxiv.org/abs/2612.03522>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7242435936>) | [关联链接](<https://lexvvcy.github.io/SnapAct/>) |
@@ -39,11 +44,6 @@
 | 2026-12-01 | [ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement](<https://arxiv.org/abs/2612.01887>) | 机器人基础模型 / VLA | [Shanghai AI Lab](<https://openalex.org/W7242199622>) | — |
 | 2026-12-01 | [PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA](<https://arxiv.org/abs/2612.01586>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7242330318>) | [关联链接](<https://teacher-tom.github.io/prism/>) |
 | 2026-11-30 | [WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation](<https://arxiv.org/abs/2611.41757>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | [Alibaba](<https://alibaba-damo-academy.github.io/WorldOlympiad/#v2>) | [关联链接](<https://alibaba-damo-academy.github.io/WorldOlympiad/#v2>) · [代码线索](<https://github.com/alibaba-damo-academy/WorldOlympiad>) · [数据线索](<https://huggingface.co/datasets/Chengzhiwww/WorldOlympiad2.0>) |
-| 2026-11-30 | [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](<https://arxiv.org/abs/2611.41697>) | 操作 / 灵巧手、人形 / 全身控制、世界模型 / 仿真、机器人基础模型 / VLA | [Shanghai AI Lab](<https://openalex.org/W7241943207>) | — |
-| 2026-11-30 | [HoloMotion-2 Technical Report](<https://arxiv.org/abs/2611.41643>) | 人形 / 全身控制、具身导航 / 空间推理、世界模型 / 仿真、机器人学习 / 数据与评测 | [Horizon Robotics](<https://arxiv.org/html/2611.41643v1>) | — |
-| 2026-11-30 | [Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model](<https://arxiv.org/abs/2611.41056>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7241975350>) | [关联链接](<https://sanbens.github.io/dexify/>) |
-| 2026-11-30 | [RoboVerify: A Self-Verification Framework for Agentic Robotics](<https://arxiv.org/abs/2611.40769>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7241951955>) | [关联链接](<https://roboverify.github.io/>) |
-| 2026-11-30 | [EZCAM: Data, Benchmark, and Policy for Embodied Photography](<https://arxiv.org/abs/2611.40699>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7241989532>) | — |
 
 机构链接指向论文署名、OpenAlex 的作者机构记录或团队发布页。联合署名按实际证据标注。
 
@@ -54,7 +54,7 @@
 | 2026-12-03 | [Introspective Features for Failure Prediction in Vision-Language-Action Models](<https://arxiv.org/abs/2612.06308>) | 机器人基础模型 / VLA | — | — |
 | 2026-12-03 | [DexNDF: Object-Aware Geometric Dexterous Hand Priors](<https://arxiv.org/abs/2612.06306>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
 | 2026-12-03 | [Agentic Policies: A Tutorial](<https://arxiv.org/abs/2612.06301>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | [关联链接](<https://agenticpolicies.org>) |
-| 2026-12-03 | [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](<https://arxiv.org/abs/2612.06297>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | [关联链接](<https://research.nvidia.com/labs/amri/projects/RoboLINE>) |
+| 2026-12-03 | [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](<https://arxiv.org/abs/2612.06297>) | 人形 / 全身控制、机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7242621648>) | [关联链接](<https://research.nvidia.com/labs/amri/projects/RoboLINE>) |
 | 2026-12-03 | [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](<https://arxiv.org/abs/2612.06289>) | 机器人学习 / 数据与评测、机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
 | 2026-12-03 | [Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion](<https://arxiv.org/abs/2612.06272>) | 人形 / 全身控制 | — | — |
 | 2026-12-03 | [Language to Co-Design (L2D): Towards Self Evolving Robots](<https://arxiv.org/abs/2612.06259>) | 人形 / 全身控制 | — | [关联链接](<https://an-axolotl.github.io/Language-Co-Design/>) |
@@ -91,8 +91,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 869 |
-| OpenAlex | 成功 | 46 |
+| arXiv | 成功 | 837 |
+| OpenAlex | 成功 | 49 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 7 |
 | Figure 官方动态 | 成功 | 2 |

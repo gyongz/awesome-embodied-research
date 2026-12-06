@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-05",
-  "window_start": "2026-11-22",
+  "as_of": "2026-12-06",
+  "window_start": "2026-11-23",
   "sources": {
     "arXiv": {
       "state": "ok",
-      "count": 869
+      "count": 837
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 46
+      "count": 49
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -105,7 +105,9 @@
         "人形 / 全身控制",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "NVIDIA": "https://openalex.org/W7242621648"
+      },
       "links": {
         "关联链接": "https://research.nvidia.com/labs/amri/projects/RoboLINE"
       },
@@ -848,7 +850,9 @@
         "世界模型 / 仿真",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7242644735"
+      },
       "links": {},
       "source": "arXiv"
     },
@@ -896,7 +900,9 @@
         "世界模型 / 仿真",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7242600366"
+      },
       "links": {
         "代码线索": "https://github.com/janChen0310/cosmos_few_shot"
       },
@@ -1056,7 +1062,9 @@
       "tracks": [
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7242624382"
+      },
       "links": {
         "关联链接": "https://roban-ai.github.io/blog/levels-of-embodied-intelligence",
         "代码线索": "https://github.com/Roban-AI/levels-of-embodied-intelligence"
@@ -1452,7 +1460,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7242542544"
+      },
       "links": {
         "代码线索": "https://github.com/QIFENGA/FlowForce"
       },
