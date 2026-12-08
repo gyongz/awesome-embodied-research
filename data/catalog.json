@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-07",
-  "window_start": "2026-11-24",
+  "as_of": "2026-12-08",
+  "window_start": "2026-11-25",
   "sources": {
     "arXiv": {
       "state": "ok",
-      "count": 810
+      "count": 893
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 44
+      "count": 35
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -24,6 +24,3836 @@
     }
   },
   "papers": [
+    {
+      "id": "arxiv:2612.11705",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11705",
+      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "date": "2026-12-07",
+      "authors": [
+        "Lifang Liang",
+        "Leiyao Cui",
+        "Lecheng Ruan",
+        "Zihang Zhao"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://contactforge.github.io"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11683",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11683",
+      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "date": "2026-12-07",
+      "authors": [
+        "Guangdao Zhu",
+        "Xu Chen",
+        "Shuhong Hou",
+        "Weili Guan",
+        "Bin Chen",
+        "Yaowei Wang",
+        "Xiang Deng"
+      ],
+      "tracks": [
+        "具身导航 / 空间推理",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/iLearn-Lab/NeurIPS26-STEMFly"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11656",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11656",
+      "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+      "date": "2026-12-07",
+      "authors": [
+        "Yikun Miao",
+        "Hongrui Yin",
+        "Zhiming Liu",
+        "Teng Xi",
+        "Xiaoyi Pang",
+        "Quanxin Shou",
+        "Ziyu Wang",
+        "Bohai Gu",
+        "Haodong Wang",
+        "Guoxin Zhang",
+        "Pengfei Wan",
+        "Song Guo"
+      ],
+      "tracks": [
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://joshmiao.github.io/UniWAVE/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11628",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11628",
+      "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Bin Wang",
+        "Xinyi Chen",
+        "Mengchen Ma",
+        "Pingrui Zhang",
+        "Weipeng Zhong",
+        "Xiaoxu Xu",
+        "Jingli Lin",
+        "Shuai Yang",
+        "Jiafei Cao",
+        "Jingbo Wang",
+        "Kailin Li",
+        "Weinan Zhang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://blinleaf.github.io/spavla"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11564",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11564",
+      "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+      "date": "2026-12-07",
+      "authors": [
+        "Yohan Abeysinghe",
+        "Gershom Seneviratne",
+        "Jianyu An",
+        "Dinesh Manocha"
+      ],
+      "tracks": [
+        "具身导航 / 空间推理",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11540",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11540",
+      "title": "Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion",
+      "date": "2026-12-07",
+      "authors": [
+        "Hangjun Liu",
+        "Xiyuan Wang",
+        "Grigoriy Blekherman",
+        "Baxi Chong"
+      ],
+      "tracks": [
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11498",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11498",
+      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+      "date": "2026-12-07",
+      "authors": [
+        "Kuangji Zuo",
+        "Jiaqi Bai",
+        "Zhuoyuan Yu",
+        "Wenqi Liang",
+        "Chuhao Zhou",
+        "Bofan Lyu",
+        "Hengyu Dai",
+        "Junpeng Zhang",
+        "Tong Li",
+        "Yiyan He",
+        "Zhiqin Zhang",
+        "Fengrui Huang",
+        "Wenrui Hu",
+        "Daoyuan Zhu",
+        "Yuhang Zhang",
+        "Yuman Gao",
+        "Jindou Jia",
+        "Jiahua Dong",
+        "Jianfei Yang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测",
+        "机器人基础模型 / VLA",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://humanoidworld.github.io/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11385",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11385",
+      "title": "From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics",
+      "date": "2026-12-07",
+      "authors": [
+        "Yanzhuo Fu",
+        "Yilin Gao",
+        "Xinyi Liu",
+        "Shiyi Mu",
+        "Shugong Xu"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/Victor287-gif/IAG"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11355",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11355",
+      "title": "Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal",
+      "date": "2026-12-07",
+      "authors": [
+        "Duarte Santos",
+        "Rita Cunha",
+        "Pedro U. Lima"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11304",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11304",
+      "title": "FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots",
+      "date": "2026-12-07",
+      "authors": [
+        "Zhenhao Chen",
+        "Shuo Yang",
+        "Dawei Li",
+        "Hao Xu"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11291",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11291",
+      "title": "Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer Functions and Lifting",
+      "date": "2026-12-07",
+      "authors": [
+        "M. Mert Ankarali"
+      ],
+      "tracks": [
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11283",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11283",
+      "title": "A Layered Taxonomy for Industrial Mobile Robots: Determine What Robot Suits Your Requirements",
+      "date": "2026-12-07",
+      "authors": [
+        "Sven Franke",
+        "Christopher Reining",
+        "Annika Riebeling",
+        "Jana Jost",
+        "Domenik Kaever",
+        "Alice Kirchheim"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11216",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11216",
+      "title": "SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems",
+      "date": "2026-12-07",
+      "authors": [
+        "Salvador Lopez-Barajas",
+        "Ines Perez-Edo",
+        "Mario Lopez-Honrubia",
+        "Raul Marin Prades",
+        "Pedro J. Sanz"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://sura-framework.readthedocs.io/en/latest/overview.html"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11214",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11214",
+      "title": "A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots",
+      "date": "2026-12-07",
+      "authors": [
+        "Danyal Sarfraz",
+        "Ulugbek Vahobjon Ugli Ismatullaev",
+        "KwanMyung Kim"
+      ],
+      "tracks": [
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11178",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11178",
+      "title": "C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Xing He",
+        "Jiatao Ding",
+        "Liang Hu"
+      ],
+      "tracks": [
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11135",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11135",
+      "title": "AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion",
+      "date": "2026-12-07",
+      "authors": [
+        "Chongkei Chang",
+        "Zhidong Deng"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "世界模型 / 仿真",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11112",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11112",
+      "title": "ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models",
+      "date": "2026-12-07",
+      "authors": [
+        "YiZhan Qu",
+        "Ziming Liu",
+        "Di Yang",
+        "Qinghong Sun",
+        "Leichen Wang",
+        "Hao Sun",
+        "Guangyu Gao",
+        "Junliang Xing"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11103",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11103",
+      "title": "RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design",
+      "date": "2026-12-07",
+      "authors": [
+        "Dongzhan Zhou",
+        "Xinchi Zhou",
+        "Ming Yang",
+        "Gang Wu",
+        "Wanli Ouyang",
+        "Weinan Zhang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11098",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11098",
+      "title": "An Open-Source Framework for Early-Stage Warehouse Planning of Mobile Robot Fleets",
+      "date": "2026-12-07",
+      "authors": [
+        "Sven Franke",
+        "Dennis Daniel Kania",
+        "Cem Güney Öztekin",
+        "Christopher Reining",
+        "Alice Kirchheim"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11084",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11084",
+      "title": "The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+      "date": "2026-12-07",
+      "authors": [
+        "Aditya Bhatt",
+        "Ansh Prakash",
+        "João Carvalho",
+        "Puze Liu",
+        "Jan Peters"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://aditya.bhatts.org/TheBlindSkateboarder"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11069",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11069",
+      "title": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
+      "date": "2026-12-07",
+      "authors": [
+        "Haowen Gong",
+        "Qiming Qiu",
+        "Mazeyu Ji",
+        "Zhongyuan Bao",
+        "Zijian Wu",
+        "Kaiyan Xiao",
+        "Zhe Cheng",
+        "Shengzhe Gan",
+        "Xinglei Yu",
+        "Fangneng Zhan"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://boardersmoved.github.io/roboworld100-page/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11025",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11025",
+      "title": "SPARE: Learning Safety-Aware Shared Control of Quadrotors",
+      "date": "2026-12-07",
+      "authors": [
+        "Haotian Wang",
+        "Zhonghan Tang",
+        "Chenhui Li",
+        "Yubo Dong",
+        "Yuyang Tian",
+        "Zhen Dong",
+        "Xin Peng",
+        "Jianan Li",
+        "Bin Zhao",
+        "Zhigang Wang"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11024",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11024",
+      "title": "R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+      "date": "2026-12-07",
+      "authors": [
+        "Honglin Zhang",
+        "Xvyuan Liu",
+        "Zhaolu Wang",
+        "Wentao Jiang",
+        "Zhiheng Zheng",
+        "Yuwei Du",
+        "Chunjia Zhu",
+        "Zinuo Zhang",
+        "Changxi Wen",
+        "Shengyuan Wang",
+        "Xiaoqian Qi",
+        "Xin Jin",
+        "Zhaokun Yue",
+        "Haisheng Su",
+        "Wei Wu",
+        "Fengli Xu",
+        "Chen Gao",
+        "Yong Li"
+      ],
+      "tracks": [
+        "具身导航 / 空间推理",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11015",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11015",
+      "title": "W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts",
+      "date": "2026-12-07",
+      "authors": [
+        "Xintao Chao",
+        "Yushan Liu",
+        "Yanrui Xu",
+        "Hongsheng Li",
+        "Lingfeng Zhang",
+        "Yifan Xie",
+        "Shoujie Li",
+        "Shiyuan Dong",
+        "Peibo Sun",
+        "Fang Chen",
+        "Wenbo Ding"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.11007",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.11007",
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "date": "2026-12-07",
+      "authors": [
+        "Yichen Liu",
+        "Guodong Lv",
+        "Yintianrun Zhang",
+        "Quanwei Zhang",
+        "Shilong Li",
+        "Hongyu Zhang",
+        "Kewei Zhang",
+        "Zhengzhe Chen",
+        "Jiaming Liu",
+        "Leixing Wang",
+        "Feixiang Ruan",
+        "Daquan Zhou"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10961",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10961",
+      "title": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+      "date": "2026-12-07",
+      "authors": [
+        "Michelle Li",
+        "Milan Ganai",
+        "Marco Pavone"
+      ],
+      "tracks": [
+        "具身导航 / 空间推理",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10940",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10940",
+      "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+      "date": "2026-12-07",
+      "authors": [
+        "Xuhang Chen",
+        "Yinghao Li",
+        "Zhizhao Liang",
+        "Yuanxiao Liu",
+        "Tianyu Li",
+        "Dan Niu",
+        "Yi-Lin Wei",
+        "Wei-Shi Zheng"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "人形 / 全身控制",
+        "机器人基础模型 / VLA",
+        "具身导航 / 空间推理",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10919",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10919",
+      "title": "DARL-Pack: Dual-Attention Reinforcement Learning for Online 3D Bin Packing in Robotic Palletizing",
+      "date": "2026-12-07",
+      "authors": [
+        "Beomjoon Lee",
+        "Wook Ko",
+        "Changjoo Nam"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10836",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10836",
+      "title": "AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Yuhan Gao",
+        "Shuhan Jiang",
+        "Zhi Jing",
+        "Jicong Ao",
+        "Peng Liu",
+        "Chenjia Bai"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://affordart.github.io/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10789",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10789",
+      "title": "Camera-Agnostic Robot Navigation via Cross-Embodiment Transfer",
+      "date": "2026-12-07",
+      "authors": [
+        "Chanuk Yang",
+        "Joochan Kim",
+        "Tackgeun You",
+        "Hwasup Lim"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "具身导航 / 空间推理",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10786",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10786",
+      "title": "Data Curation and Stage-wise Policies for RoboSynChallenge 2026",
+      "date": "2026-12-07",
+      "authors": [
+        "Jiong Liu",
+        "Kaifeng Pei",
+        "Xiuwei Zhang",
+        "Xiaoyu Zhang",
+        "Jiawei Jin",
+        "Shihua Li",
+        "Hu Cao"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10781",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10781",
+      "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
+      "date": "2026-12-07",
+      "authors": [
+        "Hanyun Cui",
+        "Lingwei Cao",
+        "Kangye Ji",
+        "Yuan Meng",
+        "Zhi Wang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10741",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10741",
+      "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+      "date": "2026-12-07",
+      "authors": [
+        "Liang Heng",
+        "Boqian Li",
+        "Weiduo Yuan",
+        "Hongyi Jing",
+        "Songlin Wei",
+        "Jionghao Wang",
+        "Xiawei Liu",
+        "Muchen Xu",
+        "Haoyi Lin",
+        "Henghui Bao",
+        "Haonan Chang",
+        "Di Huang",
+        "Yue Wang"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://yuewangwe.github.io/WE-Dream/",
+        "代码线索": "https://github.com/YueWangWE/WE-Dream"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10702",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10702",
+      "title": "EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Ilyass Taouil",
+        "Jim Yun-Jin Li",
+        "Tuba Girgin",
+        "Angela Schoellig",
+        "Angela Dai",
+        "Majid Khadiv"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10647",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10647",
+      "title": "ActionCap: Robot Action Logs as Free Supervision for Motion Captioning",
+      "date": "2026-12-07",
+      "authors": [
+        "Ruozhen He",
+        "Qihua Dong",
+        "Nisarg A. Shah",
+        "Vicente Ordonez"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://catherine-r-he.github.io/ActionCap",
+        "代码线索": "https://github.com/Catherine-R-He/ActionCap"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10646",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10646",
+      "title": "Ortho2Policy: Two-Step 3D Manipulation through Orthogonal Coarse-to-Fine Generation",
+      "date": "2026-12-07",
+      "authors": [
+        "Hanlin Chen",
+        "Jinyi Pang",
+        "Huaidong Zhang",
+        "Yi Xie"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/genius-horse/Ortho2Policy"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10615",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10615",
+      "title": "Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Yihang Li",
+        "Tianyu Sun",
+        "Zhicheng Song",
+        "Sicheng Xuan",
+        "Shuo Jiang",
+        "Bin He"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10606",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10606",
+      "title": "AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases",
+      "date": "2026-12-07",
+      "authors": [
+        "Yijie Liao",
+        "Tianrun Huang",
+        "Siheng Wang",
+        "Xin Fei",
+        "Miaomiao Dai",
+        "Yuner Zhang",
+        "Zeyu Xiao",
+        "Yiwen Hou",
+        "Chongkai Gao",
+        "Lin Shao"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10561",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10561",
+      "title": "RoboDeliberator: Benchmarking Agentic Cognitive Capabilities in Interactive Embodied Tasks",
+      "date": "2026-12-07",
+      "authors": [
+        "Yuanshuai Li",
+        "Yuping Yan",
+        "Jiaqi Gu",
+        "Yujing Lou",
+        "Lubin Fan",
+        "Yaochu Jin"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10559",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10559",
+      "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
+      "date": "2026-12-07",
+      "authors": [
+        "Hongyu Yan",
+        "Jiahang Cao",
+        "Hang Lai",
+        "Hangjun Ye",
+        "Tao Kong",
+        "Xinghang Li",
+        "Yadong Mu"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10550",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10550",
+      "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+      "date": "2026-12-07",
+      "authors": [
+        "Alvin Zhu",
+        "Mengda Xu",
+        "Yifan Hou",
+        "Shenli Yuan",
+        "Ken Goldberg",
+        "Pieter Abbeel",
+        "Linxi \"Jim\" Fan",
+        "Yuke Zhu"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://research.nvidia.com/labs/gear/dex-dagger/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10533",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10533",
+      "title": "ToaSt: Touch as a State for Agentic Robot Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Jaewon Youm",
+        "Jimin Lee",
+        "Jinwoo Shin"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10501",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10501",
+      "title": "e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents",
+      "date": "2026-12-07",
+      "authors": [
+        "Bohua Zhang",
+        "Weimin Ouyang",
+        "Yi Zhang",
+        "Xiaobao Wei",
+        "Jiajun Cao",
+        "Kai Tang",
+        "Jixian Wu",
+        "Jing Xie",
+        "Ziyi Wang",
+        "Zhimo Song",
+        "Tinghao Wang",
+        "Zhiyuan Qin",
+        "Yong Dai",
+        "Jingming Zhang",
+        "Shiji Zhou",
+        "Fangyuan Zhao",
+        "Xiaozhu Ju",
+        "Jian Tang",
+        "Shanghang Zhang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://bbbbhua1.github.io/e2RUA-page/",
+        "代码线索": "https://github.com/roboquiz/roboquiz"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10500",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10500",
+      "title": "DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Chanyoung Park",
+        "Andrew Jeong",
+        "Sebin Lee",
+        "Sung-eui Yoon"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://cosdeneb.github.io/discoflow/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10473",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10473",
+      "title": "Beyond Per-Step Accuracy: Diagnosing and Reducing Structured Pseudo-Label Errors in Label-Efficient Robot Visual Imitation",
+      "date": "2026-12-07",
+      "authors": [
+        "Shahriar M. Sakib",
+        "Khandaker Nusaiba Hafiz"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10470",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10470",
+      "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Ziyao Zeng",
+        "Xinlei Yu",
+        "Yipeng Gao",
+        "Zeqing Wang",
+        "Xiatao Sun",
+        "Hao Wang",
+        "Shenyuan Gao",
+        "Ziyu Guo",
+        "Yuan Tian",
+        "Zihan Wang",
+        "Fengyu Yang",
+        "Renrui Zhang",
+        "Yunhao Ge",
+        "Heather Culbertson",
+        "Daniel Rakita"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://adonis-galaxy.github.io/RoboCodeVerse/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10458",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10458",
+      "title": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?",
+      "date": "2026-12-07",
+      "authors": [
+        "Denis Koterov",
+        "Anukriti Singh",
+        "Kasra Torshizi",
+        "Pratap Tokekar"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10457",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10457",
+      "title": "MXI-PhysICL: Adapting Robotic Manipulation to Unseen Physics from Routine Interactions",
+      "date": "2026-12-07",
+      "authors": [
+        "Shihao Zhou",
+        "Feng Yan",
+        "Jialong Peng",
+        "Rongji Li",
+        "Lin Ma",
+        "Chao Yang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10438",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10438",
+      "title": "TCSC: Time-Consistent Synchronization and Completion for Bridging the Temporal Sim-to-Real Gap in Embodied Intelligence",
+      "date": "2026-12-07",
+      "authors": [
+        "Yizhe Chen",
+        "Zhibo Pang",
+        "Jia Wang",
+        "Yu Liu",
+        "Dapeng Lan",
+        "Chuanfen Feng"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10434",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10434",
+      "title": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
+      "date": "2026-12-07",
+      "authors": [
+        "Rajat Bhattacharjya",
+        "Mike Heddes",
+        "Sing-Yao Wu",
+        "Pratyoy Das",
+        "Hangyeol Jung",
+        "Kapil Agrawal",
+        "Hamidreza Alikhani",
+        "Wenjun Huang",
+        "Tamoghno Das",
+        "Yuqiao Li",
+        "Walaa Amer",
+        "Yerin Cho",
+        "Sitao Huang",
+        "Nalini Venkatasubramanian",
+        "Marco Levorato",
+        "Nikil Dutt"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10401",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10401",
+      "title": "KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models",
+      "date": "2026-12-07",
+      "authors": [
+        "Junhyuk Lee",
+        "Mangyu Kong",
+        "Sekwon Oh",
+        "Euntai Kim"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://crkdljh.github.io/KPE-AC/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10381",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10381",
+      "title": "VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning",
+      "date": "2026-12-07",
+      "authors": [
+        "Hoonhee Cho",
+        "Jae-Young Kang",
+        "Youngho Kim",
+        "Taeyeop Lee",
+        "Minjun Kang",
+        "Kuk-Jin Yoon"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://vmvla.github.io"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10357",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10357",
+      "title": "CARIO: Coding Agents for Long-Horizon Mobile Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Honglei Jin",
+        "Haoyang Yu",
+        "Wenshuo Chen",
+        "Haozhe Jia",
+        "Cheng Liu",
+        "Changyuan Wang",
+        "Zhuyu Qian",
+        "Yuan Zhang",
+        "Fei Xu",
+        "Debang Zhang",
+        "Pinhan Fu",
+        "Yutao Yue",
+        "Xianda Guo"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://www.dstarai.com/cario/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10340",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10340",
+      "title": "Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control",
+      "date": "2026-12-07",
+      "authors": [
+        "Yan Zhang",
+        "Zhiqiang Dong",
+        "Rongjian Xu",
+        "Kun Li",
+        "Guoqiang Wu"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10335",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10335",
+      "title": "A Contact-Force-Informed Benchmark for Manipulation Relationship Detection in Cluttered Tabletop Scenes",
+      "date": "2026-12-07",
+      "authors": [
+        "Yucen Peng",
+        "Xibo Ke",
+        "Guanpeng Long",
+        "Weibang Bai"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10332",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10332",
+      "title": "Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding",
+      "date": "2026-12-07",
+      "authors": [
+        "Shunkai Zhou",
+        "Puzhen Yuan",
+        "Yanjiang Guo",
+        "Yingdian Cao",
+        "Jianyu Chen",
+        "Hongbin Zha"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://shunkaizhou.github.io/code-as-dagger/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10326",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10326",
+      "title": "From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model",
+      "date": "2026-12-07",
+      "authors": [
+        "Zezhi Liu",
+        "Hongjin Chen",
+        "Jingwen Sun",
+        "Shaojie Ren",
+        "Peiyan Tu",
+        "Chen Gao",
+        "Xin Jin",
+        "Zhibo Chen"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10315",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10315",
+      "title": "Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments",
+      "date": "2026-12-07",
+      "authors": [
+        "Qianfeng Yang",
+        "Xiang Chen",
+        "Jinhui Tang",
+        "Shuqiang Jiang",
+        "Jinshan Pan",
+        "Jiangxin Dong"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/QianfengY/SmokeVLA"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10313",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10313",
+      "title": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
+      "date": "2026-12-07",
+      "authors": [
+        "Jinpeng Xue",
+        "Yanqi Bao",
+        "Jing Huo",
+        "Zhengqing Chen",
+        "Kai Chen",
+        "Jieqi Shi",
+        "Yang Gao"
+      ],
+      "tracks": [
+        "具身导航 / 空间推理"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10306",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10306",
+      "title": "Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning",
+      "date": "2026-12-07",
+      "authors": [
+        "Zheda Mai",
+        "Ke Zhang",
+        "Yifan Li",
+        "Qianzhong Chen",
+        "Xiao Zeng",
+        "Muyuan Lin",
+        "Lu Xia",
+        "Min Sun",
+        "Wei-Lun Chao",
+        "Cheng-Hao Kuo"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测",
+        "机器人基础模型 / VLA"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10297",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10297",
+      "title": "WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies",
+      "date": "2026-12-07",
+      "authors": [
+        "Lurui Wang",
+        "Yongkang Cheng",
+        "Can Xu"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10255",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10255",
+      "title": "Fitting Execution Length to Inference Time for Asynchronous Visuomotor Policies",
+      "date": "2026-12-07",
+      "authors": [
+        "Han Liu",
+        "Zesen Zhao",
+        "Boyuan Zheng",
+        "Hui Shen",
+        "Joyce Chai",
+        "Z. Morley Mao"
+      ],
+      "tracks": [
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://still-tech.github.io/fit/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10251",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10251",
+      "title": "Clarification instructions and route-dependent access in simulated household manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Xue Qin",
+        "Simin Luan",
+        "Cong Yang",
+        "Zhijun Li"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10240",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10240",
+      "title": "Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Jiahui Zhao",
+        "Yueyao Si",
+        "Yeying Jin",
+        "Mengxuan Tian",
+        "Haoran Chen",
+        "Jingxiang Guo",
+        "Ziyi Ye",
+        "Haoyu Zhao",
+        "Shuicheng Yan"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://zhaooo1166.github.io/Sisyphus/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10228",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10228",
+      "title": "Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation",
+      "date": "2026-12-07",
+      "authors": [
+        "Zhiyuan Xu",
+        "Yaosheng Liu"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10197",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10197",
+      "title": "NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop",
+      "date": "2026-12-07",
+      "authors": [
+        "Huaiyuan Xu",
+        "Junliang Chen",
+        "Yixiong Jing",
+        "Hao Lu",
+        "Sixu Lin",
+        "Xuebin Sun",
+        "Yi Wang",
+        "Brian Sheil",
+        "Guangming Wang",
+        "Lap-Pui Chau"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10186",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10186",
+      "title": "DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies",
+      "date": "2026-12-07",
+      "authors": [
+        "Changchuan Yang",
+        "Haoxuan Xu",
+        "Tianfu Li",
+        "Ziyu Jian",
+        "Yunfan Lou",
+        "Yutong Shen",
+        "Yaoyu Yang",
+        "Wenbo Chen",
+        "Guanzhong Tian"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10181",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10181",
+      "title": "MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects",
+      "date": "2026-12-07",
+      "authors": [
+        "Haoyang He",
+        "Jay Karhade",
+        "Karan Khanna",
+        "Jinyao Zhou",
+        "Abhishek Iyer",
+        "Ali-akbar Agha-mohammadi",
+        "Sebastian Scherer",
+        "Xue Bin Peng",
+        "Jay Patrikar",
+        "Dong-Ki Kim",
+        "Shayegan Omidshafiei"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://muscleman-robot.github.io"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10136",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10136",
+      "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
+      "date": "2026-12-07",
+      "authors": [
+        "Jaesung Lee",
+        "Sungwoo Park",
+        "Donghyun Hwang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://jaylee00.github.io/Dex-FIT/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10080",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10080",
+      "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+      "date": "2026-12-06",
+      "authors": [
+        "Hangtao Zhang",
+        "Nicholas Rober",
+        "Sunggun Lee",
+        "Zachary Ravichandran",
+        "Hamed Hassani",
+        "George J. Pappas"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://physicalharm.pages.dev/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10060",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10060",
+      "title": "ActuatorTwin: Physics-Guided Actuator Modeling for Sim-to-Real Transfer and Diagnosis",
+      "date": "2026-12-06",
+      "authors": [
+        "Chun Yuan",
+        "Zhiyong He",
+        "Zixuan Lu",
+        "Yanjia Huang",
+        "Dewen Guo",
+        "Yumeng He",
+        "Fanlian Zeng",
+        "Chenfanfu Jiang",
+        "Yin Yang"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10030",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10030",
+      "title": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
+      "date": "2026-12-06",
+      "authors": [
+        "Simindokht Jahangard",
+        "Dinh Phung"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10013",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10013",
+      "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
+      "date": "2026-12-06",
+      "authors": [
+        "Paul Pacaud",
+        "Moritz Bohle",
+        "Juliette Marrie",
+        "Javier Alejandro Lopetegui Gonzalez",
+        "Cordelia Schmid",
+        "Shizhe Chen"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://www.di.ens.fr/willow/research/roboprogress/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09980",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09980",
+      "title": "RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench",
+      "date": "2026-12-06",
+      "authors": [
+        "Jia-Peng Zhang",
+        "Kui Huang",
+        "Kejin Wang",
+        "Dong Han",
+        "Geng-Chen Cao",
+        "Dong-Yang Li",
+        "Tuo Chen",
+        "Zi-Xuan Zhu",
+        "Song-Hai Zhang",
+        "Meng-Hao Guo",
+        "Shi-Min Hu"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://cscg.fit/roboshadow/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09979",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09979",
+      "title": "Vicinal Diffusion Policy: Learning Diverse Robot Trajectories with Noise-Gated Action Neighborhoods",
+      "date": "2026-12-06",
+      "authors": [
+        "Sumin Shim",
+        "Junseok Kim",
+        "Jiajun Li",
+        "Jae Won Cho"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09961",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09961",
+      "title": "Between Policy and Controller: Post-Training Position Correction for a Frozen VLA",
+      "date": "2026-12-06",
+      "authors": [
+        "Hujie Wang"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09957",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09957",
+      "title": "Control-centric Representation Learning using Action-free Datasets with Distinct Policies",
+      "date": "2026-12-06",
+      "authors": [
+        "Max Rudolph",
+        "Rohan Patel",
+        "Alexander Levine",
+        "Peter Stone",
+        "Amy Zhang"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09925",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09925",
+      "title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+      "date": "2026-12-06",
+      "authors": [
+        "Beomjun Kim",
+        "Seong Hyeon Park",
+        "Seunghoon Sim",
+        "Seungjun Moon",
+        "Jinwoo Shin"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://beomjun02.github.io/conact"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09895",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09895",
+      "title": "Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation",
+      "date": "2026-12-06",
+      "authors": [
+        "Juyi Sheng",
+        "Jinquan Zhang",
+        "Lihao Lin",
+        "Yue Mo",
+        "Jinglei Liang",
+        "Haojie Zhang",
+        "Dongfu Yin",
+        "Mengyuan Liu"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/LogSSim/Ego2Multi"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09872",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09872",
+      "title": "EquiModel: Gentle Object Placement through Local Equilibrium Identification",
+      "date": "2026-12-06",
+      "authors": [
+        "Xiantao Lin",
+        "Zejian Kang",
+        "Zekai Chen",
+        "Zhao Shu",
+        "Fan Zhang",
+        "Xiangru Huang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09814",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09814",
+      "title": "BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models",
+      "date": "2026-12-06",
+      "authors": [
+        "Lingxiang Fan",
+        "Yi Wang",
+        "Yuying Tian",
+        "Siyuan Feng",
+        "Mengkai Shi",
+        "Yunhao Liu",
+        "Shuo Feng"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09771",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09771",
+      "title": "Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation",
+      "date": "2026-12-06",
+      "authors": [
+        "Lihao Wang",
+        "Jienan Chen",
+        "Yunze Xiao",
+        "Zihan Wang",
+        "Tianmin Shu",
+        "Renjie Zhao"
+      ],
+      "tracks": [
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09755",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09755",
+      "title": "CityLoop: Sandbox for Tool-Grounded Urban Navigation",
+      "date": "2026-12-06",
+      "authors": [
+        "Gang Yang",
+        "Zhiqi Ge",
+        "Ziyang Pan",
+        "Juncheng Li",
+        "Qizhou Wang",
+        "Siliang Tang"
+      ],
+      "tracks": [
+        "具身导航 / 空间推理",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/lalayang123456-ctrl/cityloop"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09718",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09718",
+      "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+      "date": "2026-12-06",
+      "authors": [
+        "Ruowen Zhao",
+        "Rongxu Cui",
+        "Jingrui Pang",
+        "Zuyan Liu",
+        "Jiangfeng Liu",
+        "Jiahui Tian",
+        "Shuhe Huang",
+        "Chengwen Zhang",
+        "Chendong Xiang",
+        "Kai Ma",
+        "Hengkai Tan",
+        "Jun Zhu"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://zhaorw02.github.io/DexWAM"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09691",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09691",
+      "title": "Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry",
+      "date": "2026-12-06",
+      "authors": [
+        "Yujing Lou",
+        "Pingyi Chen",
+        "Shen Cao",
+        "Lubin Fan",
+        "Yue Wu",
+        "Lizhuang Ma",
+        "Jieping Ye"
+      ],
+      "tracks": [
+        "具身导航 / 空间推理",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09684",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09684",
+      "title": "Fully autonomous long-horizon robotic in vivo surgery enabled by structural priors and embodied foundation model",
+      "date": "2026-12-06",
+      "authors": [
+        "Yanran Wei",
+        "Fan Qiao",
+        "Shuo Zhang",
+        "Weiping Liu",
+        "Qi Yao",
+        "Xiaoliu Ding",
+        "Yongnan Ji",
+        "Meng Guo",
+        "Xiaoyu Guo",
+        "Jiayin Wang",
+        "Ren Zhao",
+        "Chao He",
+        "Zhongkui Li"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09664",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09664",
+      "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control",
+      "date": "2026-12-06",
+      "authors": [
+        "Chongyang Xu",
+        "Zipeng Ye",
+        "Yuchen Xie",
+        "Ziliang Feng"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "人形 / 全身控制",
+        "具身导航 / 空间推理"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://chongyang-99.github.io/SparseToBody/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09653",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09653",
+      "title": "TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models",
+      "date": "2026-12-06",
+      "authors": [
+        "Jianyi Zhou",
+        "Yunhao Li",
+        "Jiangbo Pei",
+        "Feiyang Hong",
+        "Maosheng Sun",
+        "Kai Tang",
+        "Junyu Qu",
+        "Daoxuan Zhang",
+        "Yujie Wei",
+        "Yongjue Cen",
+        "Xushi Wang",
+        "Weisheng Dai",
+        "Ziteng Gao",
+        "Kaiyu Hu",
+        "Weili Guan",
+        "Shuo Yang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09639",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09639",
+      "title": "DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation",
+      "date": "2026-12-06",
+      "authors": [
+        "Ke Luo",
+        "Wei Zhai",
+        "Yang Cao"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://fateaxs.github.io/DEWM/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09630",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09630",
+      "title": "PAI-Router: A MaaS Platform for Universal Physical AI",
+      "date": "2026-12-06",
+      "authors": [
+        "Hanye Zhao",
+        "Feng Jiang",
+        "Yang Tang",
+        "Zhe Cao",
+        "Zhengbang Zhu",
+        "Zicai Cui",
+        "Zihan Guo",
+        "Yukai Wang",
+        "Xinyu Li",
+        "Yuxiang Zhou",
+        "Jisong Cai",
+        "Zongbao Dai",
+        "Zhi Han",
+        "Baole Fang",
+        "Haoxiang Ma",
+        "Xing Gao",
+        "Yang Li",
+        "Ming Zhou",
+        "Weinan Zhang"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://pai-router.shlab.org.cn/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09613",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09613",
+      "title": "AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition",
+      "date": "2026-12-06",
+      "authors": [
+        "Shizhou Zhang",
+        "Zequan Wang",
+        "Yinghui Xing",
+        "Yang Jin",
+        "Le Liu",
+        "Di Xu",
+        "Peng Wang"
+      ],
+      "tracks": [
+        "具身导航 / 空间推理",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://lz6years.github.io/AeroPilot-Docs/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09601",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09601",
+      "title": "Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot",
+      "date": "2026-12-06",
+      "authors": [
+        "Huy Quang Dao",
+        "Le Chuong Nguyen"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09598",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09598",
+      "title": "Credit Where Credit Is Due: Milestone-Guided Reinforcement Learning for Vision-Language-Action Models",
+      "date": "2026-12-06",
+      "authors": [
+        "Changhua Xu",
+        "En Yu",
+        "Junyu Xuan",
+        "Guangquan Zhang",
+        "Jie Lu"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://jyugo-15.github.io/Every-Step-Counts/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09558",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09558",
+      "title": "SpikeWAM: Spike-Based World Action Model",
+      "date": "2026-12-06",
+      "authors": [
+        "Xiaoli Liu",
+        "Malu Zhang"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09522",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09522",
+      "title": "Reducing the Sample Complexity of Sampling-based Control via Horizon Splitting",
+      "date": "2026-12-06",
+      "authors": [
+        "Alex Beaudin",
+        "Yasin Sonmez",
+        "Hanna Krasowski",
+        "Murat Arcak"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09464",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09464",
+      "title": "Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation",
+      "date": "2026-12-06",
+      "authors": [
+        "Abhiroop Ajith",
+        "Constantinos Chamzas"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09463",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09463",
+      "title": "NativeTouch: Native Tactile Alignment with the MLLM Hierarchical Perceptual Interface",
+      "date": "2026-12-06",
+      "authors": [
+        "Yang Liu",
+        "Haiwei Dong",
+        "Abdulmotaleb El Saddik"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09444",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09444",
+      "title": "SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model",
+      "date": "2026-12-06",
+      "authors": [
+        "Ruochen Hou",
+        "Dennis W. Hong"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09437",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09437",
+      "title": "Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model",
+      "date": "2026-12-06",
+      "authors": [
+        "Ruochen Hou",
+        "Dennis W. Hong"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09399",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09399",
+      "title": "EVA: Geometry-Grounded Sparse Planning for Robotic Manipulation",
+      "date": "2026-12-06",
+      "authors": [
+        "Ziyao Wang",
+        "Risuning Xu",
+        "Ziyun Dai",
+        "Guoheng Sun",
+        "Ang Li"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09386",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09386",
+      "title": "EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction",
+      "date": "2026-12-06",
+      "authors": [
+        "Lu Dong",
+        "Junwen Wang",
+        "Ling Bao",
+        "Qingya Zhao",
+        "Xiao Wang",
+        "Kun Wang",
+        "Yicheng Li",
+        "Chao Li",
+        "Ifeoma Nwogu"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09383",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09383",
+      "title": "Closing the Replay-Policy Loop: Adaptive Replay Curriculum and Future-Guided Policy Optimization for Online Goal-Conditioned Reinforcement Learning",
+      "date": "2026-12-06",
+      "authors": [
+        "Xuerui Wang",
+        "Haodong Lu",
+        "Jintao Rong",
+        "Bolin Ren",
+        "Kang Dang",
+        "Xiaocan Li"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测",
+        "操作 / 灵巧手",
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/Xuerui-Wang-oss/ARCPO"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09378",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09378",
+      "title": "Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models",
+      "date": "2026-12-06",
+      "authors": [
+        "Huy Hoang Nguyen",
+        "Truong Thanh Nguyen",
+        "Doanh Le Thien",
+        "Pham Tri Quang",
+        "Daniel Sonntag",
+        "Minh Nhat Vu",
+        "Duy Minh Ho Nguyen",
+        "Vien Anh Ngo",
+        "Ngan Le"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手",
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://robo3dsg.github.io/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09300",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09300",
+      "title": "Battle Robots: Evaluating Agents through Robot Design and Simulated Combat",
+      "date": "2026-12-06",
+      "authors": [
+        "Xinnan Dai",
+        "Haozheng Luo",
+        "Ziwei Dong",
+        "Juanhui Li",
+        "Sisong Bei",
+        "Kaitao Song",
+        "Cheng Luo",
+        "Kai Guo",
+        "Fengze Liu",
+        "Aoran Wang",
+        "Ching-Yuen Huang",
+        "Yiyue Qian",
+        "Caihua Shan"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09247",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09247",
+      "title": "Efficient Task-Space Control of Bellows-Actuated Soft Robotic Arms via Configuration-Aware Prediction",
+      "date": "2026-12-05",
+      "authors": [
+        "Yu Mei",
+        "Shangyuan Yuan",
+        "Xiaobo Tan"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09240",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09240",
+      "title": "Who Controls What in Human-Robot Manipulation? A Framework and Study of Shared Control",
+      "date": "2026-12-05",
+      "authors": [
+        "Yifan Sun",
+        "Yikuan Fang",
+        "Yuanliu Huang",
+        "Lesong Jia",
+        "Na Du",
+        "Changliu Liu"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://intelligent-control-lab.github.io/share/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09232",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09232",
+      "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller",
+      "date": "2026-12-05",
+      "authors": [
+        "Juhyun Jung",
+        "Hao Li",
+        "Max Du",
+        "Jaden Clark",
+        "Keunjae Kwak",
+        "Joshua Citron",
+        "Shuran Song",
+        "Mark Cutkosky"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09193",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09193",
+      "title": "Beyond Decodability: Understanding LLM-Generated Affective Touch for Human-Robot Interaction",
+      "date": "2026-12-05",
+      "authors": [
+        "Qiaoqiao Ren",
+        "Yuanbo Hou",
+        "Chuang Yu",
+        "Nadia Bianchi-Berthouze",
+        "Madeline Balaam",
+        "Tony Belpaeme"
+      ],
+      "tracks": [
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09185",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09185",
+      "title": "RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models",
+      "date": "2026-12-05",
+      "authors": [
+        "Xinyu Zhou",
+        "Jie Peng",
+        "Yifan Li",
+        "Bo Yan",
+        "Song Wang",
+        "Yu Kong",
+        "Xiaobo Tan",
+        "Tianlong Chen"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://zh-xinyu.github.io/robomopd-page"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09158",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09158",
+      "title": "SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models",
+      "date": "2026-12-05",
+      "authors": [
+        "Jiaqian Zhu",
+        "Yang Zhang"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09138",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09138",
+      "title": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch",
+      "date": "2026-12-05",
+      "authors": [
+        "Shahram Najam Syed",
+        "Arthur Jakobsson",
+        "Chien Erh Lin",
+        "Prayuj Sachdev",
+        "Jeffrey Ichnowski"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09137",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09137",
+      "title": "Empowerment in Hybrid Dynamical Systems",
+      "date": "2026-12-05",
+      "authors": [
+        "Noam Smilovich",
+        "Daniel Polani",
+        "Stas Tiomkin"
+      ],
+      "tracks": [
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://empowerment-in-hybrid-dynamics.netlify.app"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09116",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09116",
+      "title": "EvoTac-VLA: Unifying Interaction Foresight and Contact Dynamics Awareness for Visuotactile Manipulation",
+      "date": "2026-12-05",
+      "authors": [
+        "Leyang Wang",
+        "Yi Wang",
+        "Jiahang Bai",
+        "Zixuan Huang",
+        "Peili Ma",
+        "Yongda Chen",
+        "Zhihua Hua",
+        "Ruitao Zhang",
+        "Ze Chen",
+        "Erjin Zhou",
+        "Jikai Wang"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://diopwang.github.io/EvoTac-VLA/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09104",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09104",
+      "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+      "date": "2026-12-05",
+      "authors": [
+        "Wenzhen Li",
+        "Weitao Ma",
+        "Chenxu Zhang",
+        "Xiaofang Wu",
+        "Haojian Huang",
+        "Qiang Huang",
+        "Qichao Zhao",
+        "Yixing Song",
+        "Lei Zhang",
+        "Heng Cao",
+        "Qunyou Liu",
+        "Dongfu Yin",
+        "Haoye Dong",
+        "Shengran Guo",
+        "Wei Zhai",
+        "Chenpeng Wang",
+        "Yuhu Shan"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09076",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09076",
+      "title": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations",
+      "date": "2026-12-05",
+      "authors": [
+        "Guowei Wang",
+        "Congjia Su",
+        "Ran Zhao",
+        "Zhen Zhao",
+        "Xu Hao",
+        "Zhengping Che",
+        "Zheng Wang",
+        "Jingyi Xu",
+        "Shu Wang",
+        "Sian Li",
+        "Jingyang Sun",
+        "Guozheng Peng"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手",
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09072",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09072",
+      "title": "From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics",
+      "date": "2026-12-05",
+      "authors": [
+        "Zican Hu",
+        "Jinmei Liu",
+        "Xuyang Hu",
+        "Xinyi Xie",
+        "Zhimin Gao",
+        "Linjie Li",
+        "Zhiqiang Tao",
+        "Zhenhong Sun",
+        "Hongbo Liu",
+        "Xiaozhe Li",
+        "Wei Liu",
+        "Weibo Gu",
+        "Xing Sun",
+        "Zhi Wang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09071",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09071",
+      "title": "Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics",
+      "date": "2026-12-05",
+      "authors": [
+        "Mubai Ding",
+        "Yisen Li",
+        "Nuo Lei",
+        "Hao Zhang"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测",
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.09024",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.09024",
+      "title": "PhysBridge: Learning Humanoid Skill Transitions to Target Motion States",
+      "date": "2026-12-05",
+      "authors": [
+        "Jeong tae Lee",
+        "Seokju Lee",
+        "Jeonghyeok Lim",
+        "Doo-Yeol Koh",
+        "Kyung-Soo Kim"
+      ],
+      "tracks": [
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://us03316-1.github.io/physbridge/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08995",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08995",
+      "title": "KIWI: An Adaptive Robot Policy with Key-Interval World Imagination",
+      "date": "2026-12-05",
+      "authors": [
+        "Zeyang Bai",
+        "Kaichen Zhou",
+        "Xinhai Chang",
+        "Feng Chen",
+        "Nan Huang",
+        "Mengyu Wang",
+        "Fangneng Zhan"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://baizey.rvosuke.com/kiwi/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08960",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08960",
+      "title": "ReLimb: Recovering Locomotion After Limb Loss with One Policy on a Wheel-Legged Robot",
+      "date": "2026-12-05",
+      "authors": [
+        "Zong Chen",
+        "Fei Pan",
+        "Xuebin Li",
+        "Xiang Zou",
+        "Yifei Jiang",
+        "Zhifei Teng",
+        "Bo Feng",
+        "Min Li",
+        "Zhouping Yin",
+        "Yiqun Li"
+      ],
+      "tracks": [
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08956",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08956",
+      "title": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+      "date": "2026-12-05",
+      "authors": [
+        "Ning Yang",
+        "Ziheng He",
+        "Jianhua Yang",
+        "Jiabing Yang",
+        "Qisen Ma",
+        "Bing Wang",
+        "Jing Liu",
+        "Nianfeng Liu",
+        "Yan Huang"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "具身导航 / 空间推理",
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://yangning-k.github.io/LoopVLN/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08946",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08946",
+      "title": "$Δ$-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking",
+      "date": "2026-12-05",
+      "authors": [
+        "Run Wang",
+        "Liang Wu",
+        "Alapati Tuerxun",
+        "Ján Drgoňa",
+        "Yilin Mo"
+      ],
+      "tracks": [
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08939",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08939",
+      "title": "Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports",
+      "date": "2026-12-05",
+      "authors": [
+        "Kaiyan Zhang",
+        "Yumin Guo",
+        "Jinrui Han",
+        "Kai Han"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08887",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08887",
+      "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+      "date": "2026-12-05",
+      "authors": [
+        "Minyoung Lee",
+        "Zhanpeng Luo",
+        "Jaehyeon Son",
+        "Crimson Stambaugh",
+        "Chuning Zhu",
+        "Haoquan Fang",
+        "Ranjay Krishna",
+        "Zsolt Kira",
+        "Junsuk Choe",
+        "Jaemin Cho"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://demoshift.github.io/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08839",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08839",
+      "title": "FACET: An Efficient Toolkit for Robotics Dataset Filtering and Multimodal Annotation",
+      "date": "2026-12-05",
+      "authors": [
+        "Yu Liu",
+        "Feng Jiang",
+        "Zhengbang Zhu",
+        "Yufei Xue",
+        "Yiming Sun",
+        "Yue Xin",
+        "Yang Tang",
+        "Zhe Cao",
+        "Zizun Li",
+        "Yingxian Xu",
+        "Tao Lu",
+        "Haoyu Guo",
+        "Weinan Zhang",
+        "Ming Zhou"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/Sage-PhysicalAI/FACET",
+        "关联链接": "https://sage-physicalai.github.io/FACET-HOMEPAGE/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08833",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08833",
+      "title": "SwarmEQA: Multi-UAV Embodied Question Answering",
+      "date": "2026-12-05",
+      "authors": [
+        "Maojia Wu",
+        "Bairong Zhang",
+        "Hangzheng Yu",
+        "Qingle Wu",
+        "Wei Suo",
+        "Zhenxuan Zeng",
+        "Zetong Liu",
+        "Peng Wang"
+      ],
+      "tracks": [
+        "具身导航 / 空间推理",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08770",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08770",
+      "title": "TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models",
+      "date": "2026-12-05",
+      "authors": [
+        "Mengzhe Wang",
+        "Jiayi Li",
+        "Yibo Bai",
+        "Rui Zhang",
+        "Yuhong Zhang",
+        "Chang Su",
+        "Yufei Liu",
+        "Junnan Nie",
+        "Shibo Jin",
+        "Haoqian Wang",
+        "Yihang Li"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08756",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08756",
+      "title": "SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies",
+      "date": "2026-12-05",
+      "authors": [
+        "Zhuo Li",
+        "Zheng Sun",
+        "Dijia Zhan",
+        "Zhihao Li",
+        "Yiming Chen",
+        "Dianxi Li",
+        "Zhipeng Dong",
+        "Fei Chen"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://rip4kobe.github.io/SteeringRSI/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08689",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08689",
+      "title": "SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation",
+      "date": "2026-12-05",
+      "authors": [
+        "Muhe Cai",
+        "Yi Wei",
+        "Xiaoqi Li",
+        "Kefei Zhu",
+        "Yan Shen",
+        "Chenrui Zhang",
+        "Jiafeng Xu",
+        "Ran Cheng",
+        "Hao Dong"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://sg2dex.caicai0052.workers.dev"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08663",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08663",
+      "title": "One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO",
+      "date": "2026-12-05",
+      "authors": [
+        "Aarav Jaisingh"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/Aarav-111/Humanoid-Operating-System/tree/main/Benchmarks/LIBERO-PRO/K9D-v2",
+        "数据线索": "https://huggingface.co/datasets/Aarav111/HOS-LIBERO-Pro-Results"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08660",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08660",
+      "title": "SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation",
+      "date": "2026-12-05",
+      "authors": [
+        "Jingzhi Huang",
+        "Junkai Huang",
+        "Yuhang Peng",
+        "Keyu Mu",
+        "Hailong Huang",
+        "Haoyang Yang",
+        "Renbo Luo",
+        "Haoang Li",
+        "Yi Wang"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08651",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08651",
+      "title": "ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation",
+      "date": "2026-12-05",
+      "authors": [
+        "Huan Liu",
+        "Yuxiao Li",
+        "Xueer Wang"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08628",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08628",
+      "title": "RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding",
+      "date": "2026-12-05",
+      "authors": [
+        "Xiaoheng Ma",
+        "Yichen Lai",
+        "Jinhao Zhang",
+        "Hongrui Wang",
+        "Fan Zhang",
+        "Law Fu Chung",
+        "Biying Hu",
+        "Yuyao Liu",
+        "Can Yang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08624",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08624",
+      "title": "System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes",
+      "date": "2026-12-05",
+      "authors": [
+        "Sangho Yun",
+        "Minsoo Kim",
+        "Hwanjo Yu"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08621",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08621",
+      "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+      "date": "2026-12-05",
+      "authors": [
+        "Sangho Yun",
+        "Minsoo Kim",
+        "Hwanjo Yu"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08611",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08611",
+      "title": "Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense",
+      "date": "2026-12-05",
+      "authors": [
+        "Kai S. Yun",
+        "Andrea Goertzen",
+        "Zeyang Li",
+        "Sunbochen Tang",
+        "Navid Azizan"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08607",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08607",
+      "title": "What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials",
+      "date": "2026-12-05",
+      "authors": [
+        "Mohammed Ishaq Ansari",
+        "Naveed Akhtar"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08606",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08606",
+      "title": "RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs",
+      "date": "2026-12-05",
+      "authors": [
+        "Shuaiyang Xie",
+        "He Guan",
+        "Gaoteng Liu",
+        "Yuxi Wang",
+        "Junyu Dong"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08595",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08595",
+      "title": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory",
+      "date": "2026-12-05",
+      "authors": [
+        "Yinpei Dai",
+        "Jean Mercat",
+        "Isabella Huang",
+        "Shanmuga Harikumar",
+        "Paarth Shah",
+        "Joyce Chai",
+        "Kushal Arora"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08583",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08583",
+      "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+      "date": "2026-12-05",
+      "authors": [
+        "Sihat Afnan",
+        "Unnat Jain",
+        "Habiba Farrukh"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://unveil-humanoid-operators.github.io/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08581",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08581",
+      "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+      "date": "2026-12-05",
+      "authors": [
+        "Dake Zhong",
+        "Choo Sin Wai",
+        "Jingye Zhang",
+        "Zhifang Liu",
+        "Siyao Xiao",
+        "Zirong Ding",
+        "Yuhong Zhang",
+        "Kangjie Chen",
+        "Dongbin Zhang",
+        "Guorui Song",
+        "Guocun Wang",
+        "Peng Jiao",
+        "Haoqian Wang"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真",
+        "机器人基础模型 / VLA"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08579",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08579",
+      "title": "Room-Mapping Robot: Comparing Frontier, RL and LLM Exploration",
+      "date": "2026-12-05",
+      "authors": [
+        "Yan-Ru Ju"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/SodiumJu/room-mapping-robot"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08574",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08574",
+      "title": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
+      "date": "2026-12-05",
+      "authors": [
+        "Wenli Nong",
+        "Mingkang Zhou",
+        "Wenzhuo Zhou",
+        "Yixin Zhang",
+        "Lei Wang",
+        "Tianyu Wang",
+        "Yue Yao"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测",
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://zlsbksdxl.github.io/UAVX-page/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08572",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08572",
+      "title": "LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion",
+      "date": "2026-12-05",
+      "authors": [
+        "Leihong Xu",
+        "Kun Zhang",
+        "Zhaoyang Cai",
+        "Lei Zhang"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08560",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08560",
+      "title": "RoboMetriX: Benchmarking Metric-Constrained Manipulation for Vision-Language Models",
+      "date": "2026-12-05",
+      "authors": [
+        "Yuchen Gong",
+        "Yi Zhang",
+        "Jiahui Xu",
+        "Junhao Li",
+        "Xin Wen",
+        "Fengjun Zhong",
+        "Ruihao Gong",
+        "Geng Wu",
+        "Richard Jiarui Tong",
+        "ShuJie Wang",
+        "Zhongliang Qiao",
+        "Xianglong Liu"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08524",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08524",
+      "title": "EMG-Robust: A Lightweight Stress-Testing Toolkit for EMG-Based Human-Robot Interfaces",
+      "date": "2026-12-05",
+      "authors": [
+        "Shahriar M. Sakib",
+        "Khandaker Nusaiba Hafiz"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/Shahriarmsakib/emg-robust-toolkit"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08489",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08489",
+      "title": "Curating Synthetic Robot Data via Replay Consistency in Learned Dynamics",
+      "date": "2026-12-05",
+      "authors": [
+        "Haeone Lee",
+        "Kimin Lee",
+        "Sherry Yang"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08479",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08479",
+      "title": "World-P$^3$: Plan, Place, and Prompt for Entity-Consistent World Video Generation",
+      "date": "2026-12-05",
+      "authors": [
+        "Zaiwang Gu",
+        "Yingzhi Xia",
+        "Yanyu Xu",
+        "Jun Cheng"
+      ],
+      "tracks": [
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08462",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08462",
+      "title": "Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following",
+      "date": "2026-12-05",
+      "authors": [
+        "Wen Jiang",
+        "Meimei Zhang",
+        "Meijia Chen",
+        "Saisai Hu",
+        "Zexu Huang",
+        "Nyutian Long",
+        "Haoliang Zhang",
+        "Xander Zhang"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08445",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08445",
+      "title": "GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies",
+      "date": "2026-12-05",
+      "authors": [
+        "Mehmet Turan Yardımcı"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.10944",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.10944",
+      "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
+      "date": "2026-12-04",
+      "authors": [
+        "Yanxu Meng",
+        "Yibin Yan",
+        "Ya Zhang",
+        "Weidi Xie"
+      ],
+      "tracks": [
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://mengmouxu.github.io/Jam/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08422",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08422",
+      "title": "A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models",
+      "date": "2026-12-04",
+      "authors": [
+        "Chen Chen",
+        "Chaonan Ji",
+        "Hanzhuo Huang",
+        "Xiaoqiang Liu",
+        "Guoxin Zhang",
+        "Pengfei Wan"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://chenchen235.github.io/TwinWM/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08389",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08389",
+      "title": "BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects",
+      "date": "2026-12-04",
+      "authors": [
+        "Yusu Fang",
+        "Zhenyu Wei",
+        "Jingze Zhang",
+        "Jingya Wang",
+        "Baoxiong Jia",
+        "Siyuan Huang"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://daydreamer-f.github.io/BeyondContact/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08352",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08352",
+      "title": "Expanded Capabilities of Isoperimetric Robots through Eulerian Routing",
+      "date": "2026-12-04",
+      "authors": [
+        "Jacob Ledesma",
+        "Mihai Stanciu",
+        "Spencer Stowell",
+        "Kaden Paxton",
+        "Nathan Usevitch"
+      ],
+      "tracks": [
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08337",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08337",
+      "title": "Beyond the Tool Tip: Arm and Grasp Kinematics Distinguish Surgical Teleoperation Experts from Novices",
+      "date": "2026-12-04",
+      "authors": [
+        "Mary Kate Gale",
+        "Shujiro Shobayashi",
+        "Sangeet Satpathy",
+        "Nitsan Davidor",
+        "Ilana Nisky",
+        "Allison M. Okamura"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08327",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08327",
+      "title": "Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder",
+      "date": "2026-12-04",
+      "authors": [
+        "Ali Ashary",
+        "Jordan Dowdy",
+        "Payman SharafianArdakani",
+        "Andrew Frye",
+        "Madan M. Rayguru",
+        "Dan O. Popa"
+      ],
+      "tracks": [
+        "人形 / 全身控制"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08301",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08301",
+      "title": "Action-Efficient Planning with Memory-Augmented Latent World Models",
+      "date": "2026-12-04",
+      "authors": [
+        "Dongkyu Cho",
+        "Rumi Chunara"
+      ],
+      "tracks": [
+        "世界模型 / 仿真"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08282",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08282",
+      "title": "Can an Off-the-Shelf Robot Policy Guide Camera Placement?",
+      "date": "2026-12-04",
+      "authors": [
+        "Xiangyu Wen",
+        "Shikai Geng",
+        "Zhekai Duan",
+        "Ramana Rao Kompella",
+        "Gaowen Liu",
+        "Chris Xiaoxuan Lu"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08280",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08280",
+      "title": "Command by Counterfactual: Causally Steerable and Explainable Diffusion and Reinforcement Learning Policies\"",
+      "date": "2026-12-04",
+      "authors": [
+        "Josh Rountree",
+        "Julie A. Shah"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08226",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08226",
+      "title": "SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy",
+      "date": "2026-12-04",
+      "authors": [
+        "Tuan-Anh Le",
+        "Anh Mai Vu",
+        "Son Thai Ly",
+        "Vishal M. Patel",
+        "Farshid Alambeigi",
+        "Hien Van Nguyen"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08218",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08218",
+      "title": "EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities",
+      "date": "2026-12-04",
+      "authors": [
+        "Jeremy Dohmann",
+        "Pooja Sethi",
+        "Gagan Mundada",
+        "Subraiz Ahmed",
+        "Davit Shadunts",
+        "Patrick Huber",
+        "Cedric Ith",
+        "Eric Pence",
+        "Aanika Atluri",
+        "Greg Priessnitz",
+        "Hongyuan Zhan",
+        "Philipp Guevorguian",
+        "Denis Savenkov",
+        "Akshat Shrivastava",
+        "Armen Aghajanyan"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "数据线索": "https://huggingface.co/datasets/PerceptronAI/EgoHome",
+        "代码线索": "https://github.com/perceptron-ai-inc/egohome_public_release"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08215",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08215",
+      "title": "From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies",
+      "date": "2026-12-04",
+      "authors": [
+        "Jiurun Song",
+        "Chang Liu",
+        "Davood Soleymanzadeh",
+        "Minghui Zheng",
+        "Xiao Liang"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "操作 / 灵巧手"
+      ],
+      "teams": {},
+      "links": {
+        "关联链接": "https://9r-song.github.io/aims-vla/"
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08181",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08181",
+      "title": "Rigid 3D Object Alignment: Optimization vs. Feed-Forward Prediction",
+      "date": "2026-12-04",
+      "authors": [
+        "Ostap Khomenko",
+        "Maksym Shamrai"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {
+        "代码线索": "https://github.com/MacPaw/rigid-3d-alignment"
+      },
+      "source": "arXiv"
+    },
     {
       "id": "arxiv:2612.07985",
       "version": 1,
@@ -250,9 +4080,9 @@
     },
     {
       "id": "arxiv:2612.07456",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2612.07456",
-      "title": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+      "title": "EmbodiX: Robot morphology bridges task intent and robot-native action for embodied intelligence",
       "date": "2026-12-04",
       "authors": [
         "Yunpeng Wang",
@@ -1486,7 +5316,7 @@
     },
     {
       "id": "arxiv:2612.06252",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2612.06252",
       "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
       "date": "2026-12-03",
@@ -1505,7 +5335,9 @@
         "机器人学习 / 数据与评测"
       ],
       "teams": {},
-      "links": {},
+      "links": {
+        "关联链接": "https://xinyuezhu.com/agentic-data-curation/"
+      },
       "source": "arXiv"
     },
     {
@@ -1919,7 +5751,7 @@
     },
     {
       "id": "arxiv:2612.06021",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2612.06021",
       "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
       "date": "2026-12-03",
@@ -1928,6 +5760,7 @@
         "Haodong Yan",
         "Zhide Zhong",
         "Tun Ban",
+        "Jingyue Gao",
         "Xiang Ji",
         "Chenxin Liu",
         "Yichen Liu",
@@ -2953,7 +6786,7 @@
     },
     {
       "id": "arxiv:2612.05151",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2612.05151",
       "title": "What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control",
       "date": "2026-12-03",
@@ -3425,7 +7258,7 @@
     },
     {
       "id": "arxiv:2612.04911",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2612.04911",
       "title": "SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation",
       "date": "2026-12-03",
@@ -3437,9 +7270,10 @@
         "Youyin Wang",
         "Changxin He",
         "Hongyi Yang",
+        "Yihan Xu",
+        "Yicheng Sun",
         "Chenhao Wang",
         "Jianhua Xu",
-        "Rui Hui",
         "Lin Ma",
         "Chao Yang"
       ],
@@ -4051,7 +7885,7 @@
     },
     {
       "id": "arxiv:2612.04167",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2612.04167",
       "title": "Safe Multi-Robot Planning under Motion Uncertainty with a Team-wide Risk Budget",
       "date": "2026-12-02",
@@ -4724,7 +8558,7 @@
     },
     {
       "id": "arxiv:2612.03472",
-      "version": 2,
+      "version": 3,
       "url": "https://arxiv.org/abs/2612.03472",
       "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
       "date": "2026-12-02",
@@ -4734,7 +8568,7 @@
         "Yichun Zheng",
         "Zhaolu Wang",
         "Rongze Tang",
-        "jiacheng xu",
+        "Jiacheng Xu",
         "Xvyuan Liu",
         "Chen Gao",
         "Wei Wu",
@@ -5039,7 +8873,7 @@
     },
     {
       "id": "arxiv:2612.03242",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2612.03242",
       "title": "T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics",
       "date": "2026-12-02",
@@ -5902,7 +9736,7 @@
     },
     {
       "id": "arxiv:2612.02290",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2612.02290",
       "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
       "date": "2026-12-01",
@@ -5933,7 +9767,7 @@
       ],
       "teams": {},
       "links": {
-        "关联链接": "https://gigaevo-robotics.github.io"
+        "关联链接": "https://gigaevo-robotics.com/"
       },
       "source": "arXiv"
     },
@@ -6698,7 +10532,7 @@
     },
     {
       "id": "arxiv:2612.01632",
-      "version": 2,
+      "version": 3,
       "url": "https://arxiv.org/abs/2612.01632",
       "title": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data",
       "date": "2026-12-01",
@@ -6723,7 +10557,9 @@
         "机器人学习 / 数据与评测"
       ],
       "teams": {},
-      "links": {},
+      "links": {
+        "关联链接": "https://bigdraw.github.io/ReEnact/"
+      },
       "source": "arXiv"
     },
     {
@@ -7818,7 +11654,7 @@
     },
     {
       "id": "arxiv:2612.00919",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2612.00919",
       "title": "Residual Ordered Action Tokenization",
       "date": "2026-12-01",
@@ -7831,7 +11667,7 @@
         "Haoran Jiang",
         "Enquan Yang",
         "Wubang Yuan",
-        "DengPing Fan",
+        "Deng-Ping Fan",
         "Dan Zeng"
       ],
       "tracks": [
@@ -8138,6 +11974,31 @@
       "tracks": [
         "操作 / 灵巧手",
         "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {},
+      "links": {},
+      "source": "arXiv"
+    },
+    {
+      "id": "arxiv:2612.08129",
+      "version": 1,
+      "url": "https://arxiv.org/abs/2612.08129",
+      "title": "Reading the Flow: Likelihood-Guided Action Sampling for Vision-Language-Action Models",
+      "date": "2026-11-30",
+      "authors": [
+        "Lingfeng Li",
+        "Zhongjian Qiao",
+        "Yang Zhang",
+        "Linghua Zhang",
+        "Yaoyu Chang",
+        "Shenglang Zhang",
+        "Yuexin Shen",
+        "Chenjia Bai",
+        "Shuang Qiu"
+      ],
+      "tracks": [
+        "机器人基础模型 / VLA",
         "机器人学习 / 数据与评测"
       ],
       "teams": {},
@@ -8624,7 +12485,7 @@
     },
     {
       "id": "arxiv:2611.41729",
-      "version": 3,
+      "version": 4,
       "url": "https://arxiv.org/abs/2611.41729",
       "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
       "date": "2026-11-30",
@@ -8642,8 +12503,7 @@
         "Zhibo Chen"
       ],
       "tracks": [
-        "世界模型 / 仿真",
-        "具身导航 / 空间推理"
+        "世界模型 / 仿真"
       ],
       "teams": {},
       "links": {
@@ -9490,7 +13350,7 @@
     },
     {
       "id": "arxiv:2611.41246",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2611.41246",
       "title": "Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies",
       "date": "2026-11-30",
@@ -9507,7 +13367,7 @@
     },
     {
       "id": "arxiv:2611.41235",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2611.41235",
       "title": "Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies",
       "date": "2026-11-30",
@@ -12570,7 +16430,7 @@
     },
     {
       "id": "arxiv:2611.38702",
-      "version": 2,
+      "version": 3,
       "url": "https://arxiv.org/abs/2611.38702",
       "title": "Robo3D-VLM: Grounding Embodied Reasoning in 3D for Robotic Manipulation",
       "date": "2026-11-28",
@@ -12590,7 +16450,9 @@
         "机器人学习 / 数据与评测"
       ],
       "teams": {},
-      "links": {},
+      "links": {
+        "关联链接": "https://mingchaoqi.github.io/Robo3D-VLM/"
+      },
       "source": "arXiv"
     },
     {
@@ -13476,7 +17338,7 @@
     },
     {
       "id": "arxiv:2611.37674",
-      "version": 2,
+      "version": 3,
       "url": "https://arxiv.org/abs/2611.37674",
       "title": "M-WAM: Motion-Centric World Action Model",
       "date": "2026-11-27",
@@ -15945,7 +19807,7 @@
     },
     {
       "id": "arxiv:2611.34778",
-      "version": 1,
+      "version": 2,
       "url": "https://arxiv.org/abs/2611.34778",
       "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
       "date": "2026-11-25",
@@ -15958,6 +19820,8 @@
         "Youbao Tang",
         "Ming Li",
         "Xi Xiao",
+        "Wei-Lun Chao",
+        "Konstantinos Psounis",
         "Xiaofeng Yang",
         "Liang Zhao",
         "Zheda Mai",

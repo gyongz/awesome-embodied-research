@@ -2,7 +2,7 @@
 
 跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。
 
-最新采集 **2026-12-07** · 论文 **1149** 篇 · 有关注机构署名线索 **67** 篇 · 官方动态 **14** 条
+最新采集 **2026-12-08** · 论文 **1313** 篇 · 有关注机构署名线索 **67** 篇 · 官方动态 **14** 条
 
 [完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)
 
@@ -51,26 +51,26 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-04 | [StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](<https://arxiv.org/abs/2612.07985>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://kristen-z.github.io/projects/stereovit>) |
-| 2026-12-04 | [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](<https://arxiv.org/abs/2612.07980>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
-| 2026-12-04 | [A Simple World Action Model](<https://arxiv.org/abs/2612.07966>) | 世界模型 / 仿真 | — | [关联链接](<https://haodong2000.github.io/FAR/>) |
-| 2026-12-04 | [Cléo: From Robot-Use To Robot-Dev Agents](<https://arxiv.org/abs/2612.07934>) | 操作 / 灵巧手 | — | — |
-| 2026-12-04 | [Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains](<https://arxiv.org/abs/2612.07930>) | 机器人学习 / 数据与评测 | — | — |
-| 2026-12-04 | [TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation](<https://arxiv.org/abs/2612.07906>) | 操作 / 灵巧手、机器人基础模型 / VLA | — | — |
-| 2026-12-04 | [Belief-Based Geometric Policy Composition for Shared Autonomy](<https://arxiv.org/abs/2612.07790>) | 操作 / 灵巧手 | — | [关联链接](<https://bagel-robotics.github.io/>) |
-| 2026-12-04 | [MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control](<https://arxiv.org/abs/2612.07741>) | 操作 / 灵巧手 | — | — |
-| 2026-12-04 | [LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](<https://arxiv.org/abs/2612.07734>) | 操作 / 灵巧手、机器人基础模型 / VLA | — | — |
-| 2026-12-04 | [One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning](<https://arxiv.org/abs/2612.07732>) | 机器人学习 / 数据与评测 | — | — |
-| 2026-12-04 | [Robot morphology bridges task intent and robot-native action for embodied intelligence](<https://arxiv.org/abs/2612.07456>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
-| 2026-12-04 | [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](<https://arxiv.org/abs/2612.07450>) | 机器人基础模型 / VLA、操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
-| 2026-12-04 | [AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction](<https://arxiv.org/abs/2612.07435>) | 人形 / 全身控制、操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://agenthoi.github.io/>) |
-| 2026-12-04 | [Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor](<https://arxiv.org/abs/2612.07406>) | 操作 / 灵巧手 | — | — |
-| 2026-12-04 | [MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction](<https://arxiv.org/abs/2612.07365>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
-| 2026-12-04 | [TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining](<https://arxiv.org/abs/2612.07347>) | 操作 / 灵巧手 | — | [关联链接](<https://touchhub2027.github.io/>) |
-| 2026-12-04 | [Compositional Embodied World Models via Implicit Coupling](<https://arxiv.org/abs/2612.07233>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
-| 2026-12-04 | [STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning](<https://arxiv.org/abs/2612.07222>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
-| 2026-12-04 | [Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour](<https://arxiv.org/abs/2612.07133>) | 人形 / 全身控制 | — | — |
-| 2026-12-04 | [Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation](<https://arxiv.org/abs/2612.07122>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://hcplab-sysu.github.io/AP-SysID>) |
+| 2026-12-07 | [ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model](<https://arxiv.org/abs/2612.11705>) | 操作 / 灵巧手、世界模型 / 仿真 | — | [关联链接](<https://contactforge.github.io>) |
+| 2026-12-07 | [STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory](<https://arxiv.org/abs/2612.11683>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/iLearn-Lab/NeurIPS26-STEMFly>) |
+| 2026-12-07 | [UniWAVE: Unifying World as Video for Embodied Intelligence](<https://arxiv.org/abs/2612.11656>) | 世界模型 / 仿真 | — | [关联链接](<https://joshmiao.github.io/UniWAVE/>) |
+| 2026-12-07 | [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](<https://arxiv.org/abs/2612.11628>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | [关联链接](<https://blinleaf.github.io/spavla>) |
+| 2026-12-07 | [GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation](<https://arxiv.org/abs/2612.11564>) | 具身导航 / 空间推理、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
+| 2026-12-07 | [Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion](<https://arxiv.org/abs/2612.11540>) | 人形 / 全身控制 | — | — |
+| 2026-12-07 | [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](<https://arxiv.org/abs/2612.11498>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测、机器人基础模型 / VLA、世界模型 / 仿真 | — | [关联链接](<https://humanoidworld.github.io/>) |
+| 2026-12-07 | [From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics](<https://arxiv.org/abs/2612.11385>) | 机器人基础模型 / VLA | — | [代码线索](<https://github.com/Victor287-gif/IAG>) |
+| 2026-12-07 | [Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal](<https://arxiv.org/abs/2612.11355>) | 人形 / 全身控制、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-07 | [FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots](<https://arxiv.org/abs/2612.11304>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-07 | [Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer Functions and Lifting](<https://arxiv.org/abs/2612.11291>) | 人形 / 全身控制 | — | — |
+| 2026-12-07 | [A Layered Taxonomy for Industrial Mobile Robots: Determine What Robot Suits Your Requirements](<https://arxiv.org/abs/2612.11283>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-07 | [SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems](<https://arxiv.org/abs/2612.11216>) | 操作 / 灵巧手 | — | [关联链接](<https://sura-framework.readthedocs.io/en/latest/overview.html>) |
+| 2026-12-07 | [A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots](<https://arxiv.org/abs/2612.11214>) | 人形 / 全身控制 | — | — |
+| 2026-12-07 | [C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation](<https://arxiv.org/abs/2612.11178>) | 人形 / 全身控制 | — | — |
+| 2026-12-07 | [AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion](<https://arxiv.org/abs/2612.11135>) | 机器人基础模型 / VLA、世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-07 | [ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models](<https://arxiv.org/abs/2612.11112>) | 机器人基础模型 / VLA、世界模型 / 仿真 | — | — |
+| 2026-12-07 | [RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design](<https://arxiv.org/abs/2612.11103>) | 操作 / 灵巧手 | — | — |
+| 2026-12-07 | [An Open-Source Framework for Early-Stage Warehouse Planning of Mobile Robot Fleets](<https://arxiv.org/abs/2612.11098>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-07 | [The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception](<https://arxiv.org/abs/2612.11084>) | 操作 / 灵巧手、人形 / 全身控制 | — | [关联链接](<https://aditya.bhatts.org/TheBlindSkateboarder>) |
 
 ## 数据集与评测
 
@@ -91,8 +91,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 810 |
-| OpenAlex | 成功 | 44 |
+| arXiv | 成功 | 893 |
+| OpenAlex | 成功 | 35 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 7 |
 | Figure 官方动态 | 成功 | 2 |
