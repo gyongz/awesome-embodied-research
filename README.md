@@ -2,7 +2,7 @@
 
 跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。
 
-最新采集 **2026-12-10** · 论文 **1468** 篇 · 有关注机构署名线索 **83** 篇 · 官方动态 **14** 条
+最新采集 **2026-12-11** · 论文 **1543** 篇 · 有关注机构署名线索 **83** 篇 · 官方动态 **14** 条
 
 [完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)
 
@@ -51,26 +51,26 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-09 | [RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](<https://arxiv.org/abs/2612.15479>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | [关联链接](<https://robotarena360.github.io/>) |
-| 2026-12-09 | [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](<https://arxiv.org/abs/2612.15470>) | 机器人学习 / 数据与评测 | — | — |
-| 2026-12-09 | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](<https://arxiv.org/abs/2612.15352>) | 机器人学习 / 数据与评测 | — | — |
-| 2026-12-09 | [Efficient Real-World RL Post-Training in OOD Environments](<https://arxiv.org/abs/2612.15351>) | 机器人学习 / 数据与评测、机器人基础模型 / VLA | — | [关联链接](<https://um-arm-lab.github.io/DEPO/>) |
-| 2026-12-09 | [Steer-S1: Scaling World-Action Models via Steerability Pretraining](<https://arxiv.org/abs/2612.15277>) | 世界模型 / 仿真、机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
-| 2026-12-09 | [Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning](<https://arxiv.org/abs/2612.15255>) | 操作 / 灵巧手 | — | — |
-| 2026-12-09 | [A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models](<https://arxiv.org/abs/2612.15254>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
-| 2026-12-09 | [LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](<https://arxiv.org/abs/2612.15247>) | 人形 / 全身控制 | — | — |
-| 2026-12-09 | [Atosek: Visual-Inertial Tracking of Anonymous LED Constellations with Sub-Centimeter Accuracy](<https://arxiv.org/abs/2612.15245>) | 机器人学习 / 数据与评测 | — | — |
-| 2026-12-09 | [RoboExam: A Shared-Task Benchmark for Robotic Components and Systems](<https://arxiv.org/abs/2612.15228>) | 机器人学习 / 数据与评测、操作 / 灵巧手、世界模型 / 仿真 | — | — |
-| 2026-12-09 | [GeoAuto: Output-Level Geometry Supervision for Driving VLAs](<https://arxiv.org/abs/2612.15210>) | 机器人基础模型 / VLA | — | — |
-| 2026-12-09 | [Genius-Holo: Unified Robot Learning with Semantic World Prediction](<https://arxiv.org/abs/2612.15208>) | 机器人学习 / 数据与评测、操作 / 灵巧手、世界模型 / 仿真 | — | — |
-| 2026-12-09 | [Contact Mechanics of Highly Deformable and Dynamic Robots via Strain-Based Modeling](<https://arxiv.org/abs/2612.15202>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/GVSRobotics/sorosimpp>) |
-| 2026-12-09 | [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](<https://arxiv.org/abs/2612.15199>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://dejaworld.github.io>) |
-| 2026-12-09 | [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](<https://arxiv.org/abs/2612.15177>) | 世界模型 / 仿真、机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
-| 2026-12-09 | [AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots](<https://arxiv.org/abs/2612.15111>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/Algoryx/agxcave>) |
-| 2026-12-09 | [RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](<https://arxiv.org/abs/2612.15093>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://robolive-latent2target.github.io>) |
-| 2026-12-09 | [Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models](<https://arxiv.org/abs/2612.15069>) | 世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://kevin2000a.github.io/lend_me_your_hands/>) |
-| 2026-12-09 | [SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation](<https://arxiv.org/abs/2612.14937>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
-| 2026-12-09 | [SpecRUA: Speculative Robot-Use Agents](<https://arxiv.org/abs/2612.14929>) | 操作 / 灵巧手、具身导航 / 空间推理 | — | — |
+| 2026-12-10 | [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](<https://arxiv.org/abs/2612.17334>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://generative-action-synthesis.github.io>) |
+| 2026-12-10 | [DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](<https://arxiv.org/abs/2612.17331>) | 操作 / 灵巧手 | — | [关联链接](<https://clintonenwerem.com/dexreach>) |
+| 2026-12-10 | [PhysHow: Grounding Procedural Knowledge into Physical Experience](<https://arxiv.org/abs/2612.17324>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-10 | [CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids](<https://arxiv.org/abs/2612.17317>) | 人形 / 全身控制、机器人基础模型 / VLA、世界模型 / 仿真 | — | [关联链接](<https://canonmimic.github.io>) |
+| 2026-12-10 | [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](<https://arxiv.org/abs/2612.17272>) | 机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/soovadeep/few-crash-curation>) |
+| 2026-12-10 | [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](<https://arxiv.org/abs/2612.17206>) | 机器人基础模型 / VLA、世界模型 / 仿真 | — | — |
+| 2026-12-10 | [Model-Based Reinforcement Learning Through Hybrid Transitions](<https://arxiv.org/abs/2612.17195>) | 机器人学习 / 数据与评测、人形 / 全身控制 | — | [关联链接](<https://mbrl-through-hybrid-transitions.netlify.app>) |
+| 2026-12-10 | [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](<https://arxiv.org/abs/2612.17172>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://dagroup-pku.github.io/PyRUA-Lean/coder/>) |
+| 2026-12-10 | [What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy](<https://arxiv.org/abs/2612.17166>) | 操作 / 灵巧手 | — | [关联链接](<https://compass-hri.github.io/>) |
+| 2026-12-10 | [TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events](<https://arxiv.org/abs/2612.17163>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://zijian-wu.github.io/TouchMeter/>) |
+| 2026-12-10 | [Real-Time VLAs with World Model Foresight](<https://arxiv.org/abs/2612.17132>) | 机器人基础模型 / VLA、世界模型 / 仿真 | — | — |
+| 2026-12-10 | [Quantised GBP: Information Theoretic Compression For Multi-Robot Communication](<https://arxiv.org/abs/2612.17096>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-10 | [L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning](<https://arxiv.org/abs/2612.17077>) | 机器人学习 / 数据与评测、世界模型 / 仿真 | — | — |
+| 2026-12-10 | [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](<https://arxiv.org/abs/2612.17072>) | 机器人基础模型 / VLA、世界模型 / 仿真 | — | [关联链接](<https://robot-opensauce.github.io/>) |
+| 2026-12-10 | [Diagnose Before You Distill: Few-Step World-Action Models Without Training](<https://arxiv.org/abs/2612.17052>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
+| 2026-12-10 | [DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](<https://arxiv.org/abs/2612.17024>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-10 | [Learning Vacancy Flow Fields for Clearance-Aware Online 3D Navigation with Directional Continuity](<https://arxiv.org/abs/2612.16977>) | 具身导航 / 空间推理 | — | — |
+| 2026-12-10 | [Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models](<https://arxiv.org/abs/2612.16972>) | 世界模型 / 仿真、操作 / 灵巧手 | — | — |
+| 2026-12-10 | [Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs](<https://arxiv.org/abs/2612.16950>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-10 | [Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding](<https://arxiv.org/abs/2612.16946>) | 人形 / 全身控制 | — | — |
 
 ## 数据集与评测
 
@@ -91,8 +91,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 914 |
-| OpenAlex | 成功 | 44 |
+| arXiv | 成功 | 933 |
+| OpenAlex | 失败（HTTP 429，OpenAlex 额度已达上限） | 0 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 7 |
 | Figure 官方动态 | 成功 | 2 |
