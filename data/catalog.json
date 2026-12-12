@@ -1,15 +1,14 @@
 {
-  "as_of": "2026-12-11",
-  "window_start": "2026-11-28",
+  "as_of": "2026-12-12",
+  "window_start": "2026-11-29",
   "sources": {
     "arXiv": {
       "state": "ok",
-      "count": 933
+      "count": 897
     },
     "OpenAlex": {
-      "state": "error",
-      "count": 0,
-      "error": "HTTP 429，OpenAlex 额度已达上限"
+      "state": "ok",
+      "count": 43
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -854,7 +853,9 @@
       "tracks": [
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7250338242"
+      },
       "links": {},
       "source": "arXiv"
     },
@@ -1352,7 +1353,9 @@
       "tracks": [
         "操作 / 灵巧手"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7250276829"
+      },
       "links": {},
       "source": "arXiv"
     },
@@ -1636,7 +1639,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Meta": "https://openalex.org/W7250277179"
+      },
       "links": {},
       "source": "arXiv"
     },
@@ -1938,7 +1943,9 @@
         "机器人基础模型 / VLA",
         "操作 / 灵巧手"
       ],
-      "teams": {},
+      "teams": {
+        "Tencent": "https://openalex.org/W7250209281"
+      },
       "links": {},
       "source": "arXiv"
     },
@@ -2267,7 +2274,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7250260583"
+      },
       "links": {
         "关联链接": "https://kevin2000a.github.io/lend_me_your_hands/"
       },
