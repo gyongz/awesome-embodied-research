@@ -2,7 +2,7 @@
 
 跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。
 
-最新采集 **2026-12-12** · 论文 **1543** 篇 · 有关注机构署名线索 **88** 篇 · 官方动态 **14** 条
+最新采集 **2026-12-13** · 论文 **1543** 篇 · 有关注机构署名线索 **88** 篇 · 官方动态 **14** 条
 
 [完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)
 
@@ -91,8 +91,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 897 |
-| OpenAlex | 成功 | 43 |
+| arXiv | 成功 | 840 |
+| OpenAlex | 成功 | 41 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 7 |
 | Figure 官方动态 | 成功 | 2 |
