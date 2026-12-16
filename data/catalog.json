@@ -8,9 +8,8 @@
       "count": 830
     },
     "OpenAlex": {
-      "state": "error",
-      "count": 0,
-      "error": "HTTP 429，OpenAlex 当日额度已用完"
+      "state": "ok",
+      "count": 30
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -526,6 +525,9 @@
       "links": {
         "关联链接": "https://artificer-ai-lab.github.io/AMiND/"
       },
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -540,10 +542,7 @@
         "edited": true
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.24835",
@@ -719,6 +718,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -732,10 +734,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.24717",
@@ -790,6 +789,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -802,10 +804,7 @@
           "为解决这些限制，我们提出“思维、战略与行动”和“核查”(TSV)，这是一个使预先训练的骨干保持冷冻的轻量级双时制框架。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.24678",
@@ -823,6 +822,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "BEHAVIOR-1K"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -835,10 +837,7 @@
           "我们通过行动监督训练超网络。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "BEHAVIOR-1K"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.24638",
@@ -973,6 +972,9 @@
       "links": {
         "关联链接": "https://phase-policy.github.io/"
       },
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -985,10 +987,7 @@
           "由人类的一拍感知学习启发，光看清晰的图像就能重新塑造视觉皮层代表的模棱两可，我们提出PHASE(历史意识国家编码概念)，将记忆视为感知背景。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.24575",
@@ -1293,6 +1292,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -1306,10 +1308,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.24268",
@@ -1327,6 +1326,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -1340,11 +1343,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboCasa365"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.24257",
@@ -1400,6 +1399,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -1412,11 +1415,7 @@
           "在这项工作中，我们建议ARISE(与迭代阶段演进有关的行动演练)，在演进之前,VLM在进行前检查每个拟议的工具中点轨迹。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.24210",
@@ -1477,6 +1476,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -1489,10 +1491,7 @@
           "我们引入了\\emph{Saliency-Guided comfact Recomformation}(方法)，通过策略本身选择的干预措施，将缺失的无常强加于人。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.24127",
@@ -1551,6 +1550,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -1563,11 +1566,7 @@
           "我们研究一种先见先见、先见、先知、有语言条件的策略，先行培训的视觉变换者(VITs)作为主要的策略工作空间，而语言提供任务层面的条件。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.24029",
@@ -1663,6 +1662,9 @@
       "links": {
         "关联链接": "https://hnu-zlab.github.io/STAR/"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -1675,10 +1677,7 @@
           "我们介绍STAR(STAR)，仅从干净的示威中学习强健性。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.23979",
@@ -1783,6 +1782,11 @@
       "links": {
         "关联链接": "https://zyshan0929.github.io/Cosmos-Latent-Policy/"
       },
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO",
+        "SimplerEnv"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -1796,12 +1800,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO",
-        "SimplerEnv"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.23894",
@@ -1973,6 +1972,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -1985,11 +1988,7 @@
           "我们引入了DAWN(世界目光闪烁的消失行动)，它只将世界模型用作培训时教师，并采用独立行动模式。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.23821",
@@ -2392,6 +2391,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboDojo",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -2404,11 +2407,7 @@
           "我们介绍SCALPEL，高压行动级补丁和评估圈。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboDojo",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.23627",
@@ -2436,6 +2435,10 @@
         "Google DeepMind": "https://openalex.org/W7252495877"
       },
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -2449,11 +2452,7 @@
         ],
         "edited": true
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.23596",
@@ -2548,6 +2547,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -2561,10 +2563,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.23479",
@@ -2761,6 +2760,10 @@
       "links": {
         "关联链接": "https://cnlintum.github.io/RoboWorld4D/"
       },
+      "mentions": [
+        "LIBERO",
+        "ManiSkill"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -2773,11 +2776,7 @@
           "为了捕捉没有物体面罩的物质世界内在的波动，我们采用了硬体运动组合(RMC)，该组合估计了双向运动的近似关系，并提出了通过不同登记共享僵化运动的点预测。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO",
-        "ManiSkill"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.23203",
@@ -2943,6 +2942,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -2955,10 +2957,7 @@
           "铁轨重量(1.58比特)使边边边FPGAs成为合理的目标。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22962",
@@ -3017,6 +3016,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3029,11 +3032,7 @@
           "基于这一结论，我们提议AtomHarness，一种围绕原子而不是按部就班的LLM电话组织的机器人。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22954",
@@ -3050,6 +3049,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3062,10 +3064,7 @@
           "微调从少数示威中产生的VLAs在物体从所展示的位置移动时失败，但目前的接口没有协调框架，需要培训低层次策略，或放弃技能。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22941",
@@ -3087,6 +3086,10 @@
       "links": {
         "代码线索": "https://github.com/manyuan97/spar"
       },
+      "mentions": [
+        "RoboDojo",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3099,11 +3102,7 @@
           "从Quen3.5-9B开始，我们通过两阶段的装有CPT(~45B联合标志)、278K-context CO-SFT和KL-正规化多方向RL(具有边境分散策略最佳化策略)来培训SPAR。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboDojo",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22936",
@@ -3122,6 +3121,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3135,10 +3137,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboDojo"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22931",
@@ -3199,6 +3198,9 @@
       "links": {
         "关联链接": "https://gtk-lab-sw.github.io/SpotlightWAM/"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3211,10 +3213,7 @@
           "我们提出 \" 焦点-世界监测 \" ，它利用互动作为先行基础，以确定在任务每个阶段应采取何种行动。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22832",
@@ -3305,6 +3304,10 @@
       "links": {
         "代码线索": "https://github.com/DataArcTech/Bayesian-RUA"
       },
+      "mentions": [
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3317,11 +3320,7 @@
           "我们引入了\\textbf{Bayesian-RUA}，这是一个后向制导的、模型-不可知的认知控制层，没有模拟器地面真理或插曲重置。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22772",
@@ -3625,6 +3624,10 @@
         "NVIDIA": "https://openalex.org/W7252490762"
       },
       "links": {},
+      "mentions": [
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3638,11 +3641,7 @@
         ],
         "edited": true
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22525",
@@ -3735,6 +3734,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3747,10 +3749,7 @@
           "我们展示了Uni-SteeoX，机器人使用代理，其感知、规划和操作共享一个状态: 机器人用其RGB手腕相机的普通运动在网上建造的3D度点云，但没有深度传感器。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22443",
@@ -3780,6 +3779,9 @@
         "关联链接": "https://yanglei18.github.io/COG4D-project/",
         "代码线索": "https://github.com/yanglei18/COG4D"
       },
+      "mentions": [
+        "RH20T"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3793,10 +3795,7 @@
         ],
         "edited": true
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RH20T"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22363",
@@ -3819,6 +3818,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -3832,10 +3834,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22352",
@@ -4150,6 +4149,11 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO",
+        "CALVIN",
+        "SimplerEnv"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -4162,12 +4166,7 @@
           "具体地说,ProgPrune首先将指示分解为定购的子任务，并利用执行反馈跟踪活动子任务及其执行阶段。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO",
-        "CALVIN",
-        "SimplerEnv"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22279",
@@ -4227,6 +4226,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -4240,10 +4242,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22199",
@@ -4270,6 +4269,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboDojo",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -4282,11 +4285,7 @@
           "我们引入了RUA-ICL，这是一个框架，它利用参考实例和机器人的执行历史来指导这些决定。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboDojo",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.22178",
@@ -4382,6 +4381,9 @@
         "代码线索": "https://github.com/lzrbit/opal-vla-study",
         "数据线索": "https://huggingface.co/datasets/lzrbit/opal-vla-study"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -4395,10 +4397,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22048",
@@ -4671,6 +4670,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -4683,10 +4685,7 @@
           "Antaedon将预先培训的视觉、语言和探测模型与随机初始化的16级变压器结合起来，对机器人演示和校正进行了培训。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.21840",
@@ -4710,6 +4709,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -4722,10 +4724,7 @@
           "我们的方法包括监督对各种教师、专家和学生轨道的微调、在线强化学习、任务进展和效率信号、以及长视距互动测试时间背景管理。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.21816",
@@ -4786,6 +4785,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -4799,10 +4801,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21807",
@@ -4963,6 +4962,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -4976,10 +4978,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21739",
@@ -5047,6 +5046,10 @@
         "Microsoft Research": "https://arxiv.org/html/2612.21728v1"
       },
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -5061,11 +5064,7 @@
         "edited": true
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21715",
@@ -5153,6 +5152,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -5166,10 +5168,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21654",
@@ -5225,6 +5224,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -5237,10 +5239,7 @@
           "为了明确规定对抗措施，我们提议控制意识行动逆转，这从清洁策略预测中产生相反的翻译、反转和相反的控制目标。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.21599",
@@ -5368,6 +5367,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -5380,10 +5382,7 @@
           "此外，我们引入了一个语义地理聚合模块，该模块将语义丰富的DINOV3特征与从RGB观测的《3号深度》中提取的几何感知信号结合起来，提供空间增强的RGB调节，而没有明确的3D输入。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.21448",
@@ -5403,6 +5402,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -5415,10 +5417,7 @@
           "为了评估物体的概括性，我们建立了PartNet-Mani，这是自动管道产生的模拟基准。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.21441",
@@ -5740,6 +5739,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -5752,10 +5754,7 @@
           "为了孤立这一能力，我们引入Slaych，模块化评价，利用它来定位目标，将抓手移到旁边。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.21149",
@@ -5841,6 +5840,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -5854,10 +5856,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21026",
@@ -5880,6 +5879,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO",
+        "SimplerEnv"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -5892,11 +5895,7 @@
           "具体而言, \" 未来行动范围选择 \" 保留了一个全球重要的核心，贪婪地选择了补充物品，以减少固定预算下的逐步填补赤字。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO",
-        "SimplerEnv"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.21012",
@@ -5956,6 +5955,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -5968,10 +5970,7 @@
           "为了鼓励对交叉录用征兆的依赖，我们使用一个渐进式培训时间表，从机器人向人类的征兆过渡，遮掩示威者的手，超重量接触区，以及交换不同目标地点的示威活动，所以部署只需要一个人类RGB视频。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.20995",
@@ -5994,6 +5993,9 @@
       "links": {
         "关联链接": "https://bafr-robot.github.io/"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -6006,10 +6008,7 @@
           "基于这一见解，我们提议对目标误差前先锋Pareto进行控制，以便从候选人中选择一个经过严格调整的策略。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.20980",
@@ -6105,6 +6104,9 @@
       "links": {
         "代码线索": "https://github.com/Linzeyin/RoboClutter"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -6117,10 +6119,7 @@
           "其评价议定书将任务成功、危害干扰和低震动成功与局部阶段结果和接触正常化接触频率结合起来。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.20864",
@@ -6329,6 +6328,11 @@
       "links": {
         "代码线索": "https://github.com/RLinf/APXinf-robo"
       },
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -6341,12 +6345,7 @@
           "为解决这些问题，我们提出APXInf-RACE，有三点贡献:(1) 重要导航路标搜索。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.20769",
@@ -6403,6 +6402,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -6415,10 +6417,7 @@
           "ETT将机器人自行感知和手腕摄像机光学流结合起来，以辨别不同任务之间的共同运动状态，并引入时间加权过渡标志，以说明其时间结构。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.20742",
@@ -6812,6 +6811,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "DROID",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -6824,11 +6827,7 @@
           "现有的补救措施基本上是附加性的，因为全面调整和低风险适应利用直接扰动来模拟重量，有时无意中腐蚀了对源域任务业绩有价值的实际前科。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "DROID",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.20216",
@@ -7099,6 +7098,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -7111,10 +7113,7 @@
           "我们为冻结的VLAs 引入风险控制的内部内检。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.19910",
@@ -7167,6 +7166,11 @@
       "links": {
         "关联链接": "https://renming-huang.github.io/EgoMINT/"
       },
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -7180,12 +7184,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.19876",
@@ -7337,6 +7336,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "DROID"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -7349,10 +7351,7 @@
           "我们介绍KeyTree，将每个剪辑的展出组织成一个物理意识的前缀树:植根于一个关键时刻。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "DROID"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.19715",
@@ -7518,6 +7517,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -7531,10 +7533,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.19599",
@@ -7662,6 +7661,9 @@
       "links": {
         "关联链接": "https://lol-png.github.io/bri4dge/"
       },
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -7674,10 +7676,7 @@
           "我们提出了一个世界模型，揭示其预测的未来，作为长期3D点的公分轨迹，即:。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.19473",
@@ -7933,6 +7932,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -7945,10 +7947,7 @@
           "作者报告，在四项 RoboSuite 任务中，SAP 相对视觉运动基线将未见视角和目标本体的成功率分别提高 31% 和 15%。"
         ]
       },
-      "first_seen": "2026-12-16",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-16"
     },
     {
       "id": "arxiv:2612.19314",
@@ -7973,6 +7972,9 @@
       "links": {
         "模型线索": "https://huggingface.co/pkulium/RoboReward-R1"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -7986,10 +7988,7 @@
         ]
       },
       "first_seen": "2026-12-16",
-      "author_check_version": 1,
-      "mentions": [
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.19296",
@@ -8044,6 +8043,9 @@
       "links": {
         "关联链接": "https://www.di.ens.fr/willow/research/plami/"
       },
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -8056,10 +8058,7 @@
           "这使我们能够利用高效的机动技能，同时有选择地进行成本更高的代理操作。"
         ]
       },
-      "first_seen": "2026-12-14",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-14"
     },
     {
       "id": "arxiv:2612.19032",
@@ -8093,6 +8092,10 @@
       "links": {
         "关联链接": "https://visual-thought-action-model.github.io/"
       },
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -8106,11 +8109,7 @@
         ],
         "edited": true
       },
-      "first_seen": "2026-12-14",
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-14"
     },
     {
       "id": "arxiv:2612.18951",
@@ -8508,6 +8507,9 @@
       "links": {
         "关联链接": "https://thinkercosmos.ubtrobot.com/thinker-rsi/"
       },
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -8521,10 +8523,7 @@
         ]
       },
       "first_seen": "2026-12-14",
-      "author_check_version": 3,
-      "mentions": [
-        "RoboDojo"
-      ]
+      "author_check_version": 3
     },
     {
       "id": "arxiv:2612.18632",
@@ -8776,6 +8775,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -8789,10 +8792,7 @@
         ]
       },
       "first_seen": "2026-12-14",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.18403",
@@ -8830,7 +8830,8 @@
           "为解决这一问题，我们引入了世界记忆，这是一个具有本土记忆的高效WAM，其中单一的视觉扩散变压器(World DiT)统一了历史记忆和未来预测。"
         ]
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.18396",
@@ -8861,6 +8862,9 @@
       "links": {
         "关联链接": "https://shengyin1224.github.io/sigma0-humanoid/"
       },
+      "mentions": [
+        "UMI"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -8874,9 +8878,7 @@
         ]
       },
       "first_seen": "2026-12-14",
-      "mentions": [
-        "UMI"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.18388",
@@ -8932,6 +8934,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -8944,10 +8949,7 @@
           "我们为流动策略引入了一种无培训、无反向适应方法，即残余速率指导。"
         ]
       },
-      "first_seen": "2026-12-14",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-14"
     },
     {
       "id": "arxiv:2612.18343",
@@ -9080,6 +9082,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "PushT"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -9092,10 +9097,7 @@
           "为了指导与潜在世界模型一起规划，以完成长视距任务，我们提议未来背景规划，该规划利用预测的未来环境，产生与随后任务进展相一致的可在当地执行的次级目标。"
         ]
       },
-      "first_seen": "2026-12-14",
-      "mentions": [
-        "PushT"
-      ]
+      "first_seen": "2026-12-14"
     },
     {
       "id": "arxiv:2612.18240",
@@ -9223,7 +9225,8 @@
           "我们的策略,Kin-$$$，结合了四个物理正常化:自动骨盆再根，无维维的白金汉-$$比例，精确的联轴符号对称，以及随机联合锁定的运动-树木关注。"
         ]
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.18211",
@@ -9435,7 +9438,9 @@
         "机器人基础模型 / VLA",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Physical Intelligence": "https://arxiv.org/html/2612.18079v1"
+      },
       "links": {},
       "source": "arXiv",
       "reading": {
@@ -9449,7 +9454,8 @@
           "为此，我们开发了MVP-LAM v2，这是MVP- LAM的延伸，从各种视频中提取有效的培训信号。"
         ]
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.18078",
@@ -9515,7 +9521,8 @@
           "利用RTS，我们开发DexGS，这是一个大型合成数据集，由500万个动态多指针的手握接近轨道组成。"
         ]
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.18043",
@@ -9621,7 +9628,8 @@
           "σ-Shift 结合机械臂运动外推与夹爪等概率中心构建动作先验，缓解复用动作时的延迟和不切换偏差。"
         ]
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.17981",
@@ -9677,6 +9685,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -9689,10 +9700,7 @@
           "先前的VLA攻击目标是模型投入、重量或培训数据，而我们评价了对SmolVLA和LiBERO的五次中转行动攻击 -- -- 延迟、选择性扣留、重放、约束性修改和传递信息 -- -- 以及50美元。"
         ]
       },
-      "first_seen": "2026-12-14",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-14"
     },
     {
       "id": "arxiv:2612.17896",
@@ -9727,7 +9735,8 @@
           "我们介绍MCL-VLA，由多选择学习训练的驾驶VLA:一个简短的可学习查询的后缀预测同一前行的若干轨迹。"
         ]
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.17873",
@@ -9883,6 +9892,9 @@
       "links": {
         "关联链接": "https://umi2umi.github.io"
       },
+      "mentions": [
+        "UMI"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -9895,10 +9907,7 @@
           "我们还研究不同的化体:UMI家族中手指几何结构各异的握手，手伸手伸手，摄影机各异。"
         ]
       },
-      "first_seen": "2026-12-14",
-      "mentions": [
-        "UMI"
-      ]
+      "first_seen": "2026-12-14"
     },
     {
       "id": "arxiv:2612.19197",
@@ -9958,6 +9967,10 @@
       "links": {
         "关联链接": "https://zeeshank95.github.io/pacegrpo/"
       },
+      "mentions": [
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -9970,11 +9983,7 @@
           "在对预先培训的策略进行推论时间研究的指导下，我们提议采用PACE-GROP(集中勘探的持久性行动干扰)，这是一个以GROP为基础的框架，其结构是按三个方面进行探讨。"
         ]
       },
-      "first_seen": "2026-12-14",
-      "mentions": [
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-14"
     },
     {
       "id": "arxiv:2612.17761",
@@ -10335,6 +10344,10 @@
       "links": {
         "关联链接": "https://starvla.github.io/blogs/starRoboEval/"
       },
+      "mentions": [
+        "RoboDojo",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -10347,11 +10360,7 @@
           "我们建造了恒星RoboEval，运行每个基准，在一个单独的主机上提供服务 。"
         ]
       },
-      "first_seen": "2026-12-14",
-      "mentions": [
-        "RoboDojo",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-14"
     },
     {
       "id": "arxiv:2612.17334",
@@ -10562,7 +10571,8 @@
           "为了支持在大型无人驾驶飞行器观点变化下的未来预测，我们使用目前的深度和VLA动议提案，将观察到的RGB图像转换成候选人未来观点。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.17195",
@@ -10634,6 +10644,9 @@
       "links": {
         "关联链接": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
       },
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -10646,10 +10659,7 @@
           "基于这一原则，我们引入了PyRUA-Coder 1.0，这是一个开放的27B机器人使用剂，专门通过残余环境蒸馏和强化学习进行模拟培训。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.17166",
@@ -10714,6 +10724,9 @@
       "links": {
         "关联链接": "https://zijian-wu.github.io/TouchMeter/"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -10726,10 +10739,7 @@
           "我们提出一个 \" 触摸梅特 \" 奖赏模式，它是一个了解事件的奖赏模式，在实际互动活动中，以指示为条件，在任务上取得进展。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.17132",
@@ -10916,6 +10926,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -10929,10 +10943,7 @@
         ]
       },
       "first_seen": "2026-12-11",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.17024",
@@ -10970,7 +10981,8 @@
           "为解决这一限制，我们提议采取多S-VLA，这是一个由任务指导的安全教师建设和事件意识策略蒸馏组成的两阶段框架。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16977",
@@ -11024,6 +11036,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO",
+        "CALVIN"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -11037,10 +11053,7 @@
         ]
       },
       "first_seen": "2026-12-11",
-      "mentions": [
-        "LIBERO",
-        "CALVIN"
-      ]
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16950",
@@ -11168,6 +11181,9 @@
       "links": {
         "关联链接": "https://weiyu0726.github.io/midivla/"
       },
+      "mentions": [
+        "SimplerEnv"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -11180,10 +11196,7 @@
           "我们建议建立框架，学习无标签互联网视频的潜在行动，透过多尺度的脱钩动态模型。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "SimplerEnv"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.16912",
@@ -11416,6 +11429,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -11428,10 +11444,7 @@
           "我们根据我们的知识，首次对加权空间编程进行了研究，以便不断学习VLA操作策略，其中一名语言模范代理直接阅读和编辑网络加权。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.16671",
@@ -11491,6 +11504,9 @@
       "links": {
         "关联链接": "https://loopmaster.ai/loopros/?lang=en"
       },
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -11503,10 +11519,7 @@
           "本文件介绍LoopROS，这是一个基于对装有机器人的限制策略原则的可部署的RSI框架。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.16633",
@@ -11529,6 +11542,9 @@
       "links": {
         "关联链接": "https://phail.ai"
       },
+      "mentions": [
+        "DROID"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -11541,10 +11557,7 @@
           "通过在共享桌面设置上运行多策略批量，一个以2美元为单位的正规化添加对数(log-odds)模型将策略能力与任务复杂性和会话变异区分开来，在稀少、不平等的运行中产生校准的完成率和95%的置信间隔 -- -- 即使策略是针对不同技能的。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "DROID"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.16584",
@@ -11890,6 +11903,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -11902,10 +11918,7 @@
           "视觉感官选择分支共同选择任务相关视觉标记跨视图，而视觉感官聚合分支将所有有效的视觉标记合并成一小组聚合标记，保留选定区域以外的信息路径 。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.16438",
@@ -12136,6 +12149,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO",
+        "SimplerEnv"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -12148,11 +12165,7 @@
           "我们从成功的轨道上建立假相不一致的样本，以学习联合执行的一致性，同时独立地模拟从因素角度出发的边际偏差。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "LIBERO",
-        "SimplerEnv"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.16277",
@@ -12302,6 +12315,9 @@
       "links": {
         "关联链接": "https://lzrbit.github.io/GeoAlign-WAM/"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -12314,10 +12330,7 @@
           "我们介绍GeoAliign-WAM，这是一个几何世界行动模型，它把一个事先训练过的视频与机器人基框中的像素结盟点图结合起来。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.16244",
@@ -12771,6 +12784,9 @@
       "links": {
         "关联链接": "https://lihongcs.github.io/robopose/"
       },
+      "mentions": [
+        "UMI"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -12783,10 +12799,7 @@
           "具体而言，当相对的姿势噪音在翻译时低于4.5毫米，旋转时低于0.7度，或绝对的姿势噪音分别低于17毫米和3度时，性能退化不到10%。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "UMI"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.15996",
@@ -12817,6 +12830,9 @@
         "Meta": "https://openalex.org/W7250277179"
       },
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -12829,10 +12845,7 @@
           "我们建议 \\ textbf{Edge-expert VLA (EE-VLA)}，一个高效且可扩缩的框架，保存主机 VLA 原有的视觉语言路径，同时指派轻量级视觉专家到其他摄像头。"
         ]
       },
-      "first_seen": "2026-12-11",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-11"
     },
     {
       "id": "arxiv:2612.15985",
@@ -13113,6 +13126,9 @@
       "links": {
         "关联链接": "https://robotarena360.github.io/"
       },
+      "mentions": [
+        "DROID"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -13125,10 +13141,7 @@
           "RobotArena$\\ infty$360 进一步引入代理评分:我们不用基础模型直接评价推出视频。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "DROID"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.15470",
@@ -13167,6 +13180,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -13179,10 +13195,7 @@
           "我们介绍一个物理编码模型直接通过SPARK的二进制模拟奖项来训练高效机器人使用RL框架。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.15352",
@@ -13278,6 +13291,10 @@
         "Tencent": "https://openalex.org/W7250209281"
       },
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -13290,11 +13307,7 @@
           "我们进一步提议《指导进展模型》(GPM)，共同预测行动和未来视觉状态，以捕捉场景动态和朝着指导目标取得的进展。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.15255",
@@ -13543,6 +13556,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -13555,11 +13572,7 @@
           "首先，我们引入了临时一致代表自动编码器(T-RAE)，它将预先训练的视觉语义特征与时间上一致的重建结合起来，以构建一个精密、可分解的视频潜伏空间。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.15202",
@@ -13731,6 +13744,9 @@
       "links": {
         "关联链接": "https://robolive-latent2target.github.io"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -13743,10 +13759,7 @@
           "围绕Lententt2Talget，我们开发了机器人Live，以利用VLM 将紧凑运动块组成任务特定计划。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.15069",
@@ -13778,6 +13791,10 @@
       "links": {
         "关联链接": "https://kevin2000a.github.io/lend_me_your_hands/"
       },
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -13790,11 +13807,7 @@
           "现有研究证明，以自我为中心的培训前策略有利于机器人策略，而且这种惠益随规模增长，但数据使用方式不同，因此难以确定什么驱动了这种惠益，以及如何与机器人数据进行比较。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14937",
@@ -13851,6 +13864,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -13863,11 +13880,7 @@
           "在这项工作中，我们提议SpecRUA(投机机器人使用代理)，这是针对体体装饰代理物的平行投机框架。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14899",
@@ -14004,6 +14017,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -14016,10 +14032,7 @@
           "为此，我们介绍 \" 需要的预测 \" (PAD)，共同学习何时预测以及如何在一个共同的WAM内采取行动。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14830",
@@ -14173,6 +14186,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -14185,10 +14201,7 @@
           "我们介绍PACE(前导连续连续化学实验)，它拥有一个编码剂，其中含有三个前科，作为可执行工具:操作的阶段结构、定序反事实探测链和对称核查。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14646",
@@ -14567,6 +14580,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -14579,10 +14595,7 @@
           "我们提议ViewLA，是一个摄影机控制框架，通过与训练相机的几何测量保持一致，恢复任务业绩，同时又保持VLA策略冻结。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14487",
@@ -14804,6 +14817,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -14816,10 +14832,7 @@
           "为了消除这两种限制，我们建议采用物理行动蒸馏法，将教师纯粹作为身体行动的黑盒来源。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14388",
@@ -14933,6 +14946,9 @@
         "代码线索": "https://github.com/kaname-madoka18/MobileRUA",
         "数据线索": "https://huggingface.co/datasets/MobileRUA/MobileRUA-Dataset"
       },
+      "mentions": [
+        "BEHAVIOR-1K"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -14945,10 +14961,7 @@
           "我们介绍的是移动式RUA，一种通用机器人使用代理(RUA)框架。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "BEHAVIOR-1K"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14365",
@@ -15105,6 +15118,11 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -15117,12 +15135,7 @@
           "我们介绍RayWrist，一位有学识的适应器，完成缺失的手腕功能，同时保持预先训练的视觉编码器和策略冻结。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14294",
@@ -15349,6 +15362,9 @@
       "links": {
         "关联链接": "https://vanlinlin.github.io/instruction-writeback/"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -15361,10 +15377,7 @@
           "然而，根据熟悉场景的新指令，冻结策略往往开始针对被命名的对象，然后向侧滑动，在训练前，它更喜欢闭路循环。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14158",
@@ -15481,6 +15494,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO",
+        "ManiSkill"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -15493,11 +15510,7 @@
           "为解决这一限制，我们提议采用高亚-甚低频-低频-低温-低频-高频-低频/低频-低位-高频-高频/低频/低温-低温-高频/高频-低温/低频-高温-低频/高频/低温/低温-高温-高频-视光行动空间指导框架。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "LIBERO",
-        "ManiSkill"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14127",
@@ -15628,6 +15641,9 @@
       "links": {
         "关联链接": "https://allenai.github.io/RobotDLSS"
       },
+      "mentions": [
+        "SimplerEnv"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -15640,10 +15656,7 @@
           "我们完全用模拟数据来训练推广策略、0.5美元和莫莫博特。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "SimplerEnv"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.14008",
@@ -15862,6 +15875,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -15874,10 +15890,7 @@
           "我们的主要见解是，准确的进展估计需要从多个专门角度核查机器人运动的物理影响，而偏离预期效果则提供了诊断。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.13815",
@@ -15977,6 +15990,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -15989,10 +16005,7 @@
           "我们介绍Hy-Embodied-Apexio-1.0，这是一个分层的、有代表性的结构，通过自上而下的代表团和自下而上的升级，将按需的认知层次与始终对立的认知行动(PerAction)核心区分开来。"
         ]
       },
-      "first_seen": "2026-12-10",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-10"
     },
     {
       "id": "arxiv:2612.13645",
@@ -16017,6 +16030,9 @@
       "links": {
         "代码线索": "https://github.com/sweta-98/RSAI_VLA_interp"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -16029,10 +16045,7 @@
           "此外，机器人数据稀缺限制了常规解释方法。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.13613",
@@ -16121,6 +16134,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -16133,10 +16149,7 @@
           "我们推出速战车，即一个慢速、慢速的协议，取代未经修改的 7D OSC_POSE 控制，配对部署时间的非特权带与选用本地7B队列学习。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.13532",
@@ -16229,6 +16242,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -16241,10 +16257,7 @@
           "我们介绍CVI，一种接触型、不正规的维苏莫托界面，学会将强力和强力信息编码成RGB观测，以便在整个比武莫托尔策略中重新使用。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.13474",
@@ -16271,6 +16284,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -16283,10 +16299,7 @@
           "我们引入了欧高亚格格，这是一个代理性的跳板框架，它通过一个循环、教师和没有在线人监督的独立学生共同演变，解决了两个挑战。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.13438",
@@ -16310,6 +16323,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -16322,11 +16339,7 @@
           "一位当地行动专家与当前视觉和自觉投入相结合，以产生行动。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.13404",
@@ -16563,6 +16576,9 @@
       "links": {
         "关联链接": "https://vgthengane.github.io/clwams"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -16575,10 +16591,7 @@
           "因此，我们引入SPARK(稳定策略获取保留知识)来稳定这一界面的两侧:SPARK-Decoder通过一个冷冻的IDM后备箱从生存的想象未来中恢复行动，而SPARK-Prefix冻结WAM主干，通过轻度关注前缀学习新技能。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.13296",
@@ -16802,6 +16815,10 @@
       "links": {
         "关联链接": "https://robota-ai.github.io/robota-rsi/"
       },
+      "mentions": [
+        "RoboDojo",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -16814,11 +16831,7 @@
           "编码智能体利用执行反馈修订使用说明和可执行工具，而模型权重保持不变。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboDojo",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.13192",
@@ -17087,6 +17100,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "Habitat"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -17099,11 +17116,7 @@
           "基于这一观察，我们建议采用“结构化经验提炼”方法，将搜索经验转换为结构化监督，捕捉各种成功行为及其相对行动价值，以支持循环的VLA自我改进。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboTwin 2.0",
-        "Habitat"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.12919",
@@ -17124,6 +17137,11 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboCasa365",
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -17136,12 +17154,7 @@
           "我们介绍一个无训练界面的\"前光\" 即一对用工具定位的智能体空间推理与冷冻的VLA行动取样的夫妇。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboCasa365",
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.12911",
@@ -17160,6 +17173,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO",
+        "CALVIN"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -17172,11 +17189,7 @@
           "行动指导使语文计划固定不变，目标本身被挡时失败，而外部视觉规划者在没有检查低级别策略将执行的轨迹的情况下调换分任务。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "LIBERO",
-        "CALVIN"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.12818",
@@ -17204,6 +17217,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RLBench",
+        "ManiSkill"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -17216,11 +17233,7 @@
           "在这方面，我们提议建立机器人行动-世界VLA，这是一个加强行动生成的框架，它具有一种潜在的行动理解世界模型。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RLBench",
-        "ManiSkill"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.12812",
@@ -17552,6 +17565,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -17564,10 +17580,7 @@
           "我们引入了SqualtTex，这是一种分阶段制导的物体- 文质攻击，优化了在VLA模型中黑盒传输的白盒替代装置上，在任务完成所需的行为中，定位纹理优化 。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.12636",
@@ -17590,6 +17603,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -17602,11 +17619,7 @@
           "在抽样中，我们从当前机器人状态和今后行动序列中建立行为关系，并利用这些关系监督一组样本中的相似性，从而组织代表空间。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.12633",
@@ -17630,6 +17643,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -17642,10 +17658,7 @@
           "在六舍尔的基础上，我们引入了一种有声有色的代理执行手段，通过观察引导的搭配，协调几何工具以及地方的视觉语言动作策略。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.12622",
@@ -17883,6 +17896,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365",
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -17895,11 +17912,7 @@
           "我们介绍了Kinex智能体，它为任何基础模型配备了通用和自我改进机器人的利用，使其能够在模拟和现实世界中跨越不同的机器人形态运作。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboCasa365",
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.12431",
@@ -18059,6 +18072,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365",
+        "SimplerEnv"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -18071,11 +18088,7 @@
           "为了应对这些挑战，我们提议探索者组织，这是一个模拟器模拟测试时间强化学习框架，协调开发与探索，以产生行动池，推动策略优化，并带来物理场进程奖励。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboCasa365",
-        "SimplerEnv"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.12289",
@@ -18616,6 +18629,9 @@
       "links": {
         "关联链接": "https://gulucaptain.github.io/RoboKata/"
       },
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -18628,10 +18644,7 @@
           "为了测量示范用途，我们建造机器人- 邦希，修整查询场景，改变五个轴线的演示，并且将试验算作严格成功，只有当机器人通过示范路口时。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.11864",
@@ -18837,6 +18850,9 @@
       "links": {
         "关联链接": "https://blinleaf.github.io/spavla"
       },
+      "mentions": [
+        "SimplerEnv"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -18849,10 +18865,7 @@
           "为了提供与操作有关的空间监督，我们建造了ManiSpaceal-565K，这是一个轨迹一致的3D空间问题解答数据集，涵盖现场的几何学和目标对立的操作指令。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "SimplerEnv"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.11564",
@@ -19310,6 +19323,10 @@
         "Shanghai AI Lab": "https://openalex.org/W7248801134"
       },
       "links": {},
+      "mentions": [
+        "RoboDojo",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -19322,11 +19339,7 @@
           "光是优化利用该剂就无法提供可部署速度，而没有专门的低延迟服务。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboDojo",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.11098",
@@ -19507,6 +19520,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365",
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -19519,11 +19536,7 @@
           "我们提出2 000美元(递归机器人自我改进)，用于修订一个机器人智能体员在各项任务中使用的共同指示、Python工具和执行设置。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboCasa365",
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.11015",
@@ -19551,6 +19564,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO",
+        "CALVIN"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -19563,11 +19580,7 @@
           "我们介绍W-MoE(世界多层次专家混合)，它根据共同名义计划预期的后果作出两项决定。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO",
-        "CALVIN"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.11007",
@@ -19595,6 +19608,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -19607,10 +19623,7 @@
           "我们提出了ReEmbody，这是一个零点交叉填充数据传输的框架，它将源示威转化为实际准备就绪的培训数据，而没有收集具体任务的目标示威。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10961",
@@ -19837,6 +19850,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -19849,11 +19866,7 @@
           "横跨LibERO、LiberO-Plus、RoboCasa365和Franka FR3的物理实验显示，我们的框架消除了0.5美元、GR00T N1.7和OpenWAM的冻结陷阱，在严重的摄像转换下超过了本地基线，并在实际人类的远程操作和物理操作方面取得了持续的成果。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10741",
@@ -19956,6 +19969,10 @@
         "关联链接": "https://catherine-r-he.github.io/ActionCap",
         "代码线索": "https://github.com/Catherine-R-He/ActionCap"
       },
+      "mentions": [
+        "DROID",
+        "UMI"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -19968,11 +19985,7 @@
           "与通用视频字幕不同，运动字幕能够生成关于物体如何被操作和移动的详细描述。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "DROID",
-        "UMI"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10646",
@@ -20144,6 +20157,10 @@
         "Xiaomi Robotics": "https://openalex.org/W7248794845"
       },
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -20156,11 +20173,7 @@
           "为了应对这些挑战，我们引入了LinaarEWM，这是一个视频世界模型，可以作为快速、闭路模拟机器人操作的模拟器。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10550",
@@ -20338,6 +20351,9 @@
       "links": {
         "代码线索": "https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill"
       },
+      "mentions": [
+        "ManiSkill"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -20350,10 +20366,7 @@
           "因此，我们提议采用定位假标签，将图像定位器与Kalman滑动的IDM预测结合起来，将PickCube的成功率提高到76%，并保持其优势，在50和25个标有标签的示威中保持优势。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "ManiSkill"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10470",
@@ -20390,6 +20403,9 @@
       "links": {
         "关联链接": "https://adonis-galaxy.github.io/RoboCodeVerse/"
       },
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -20402,10 +20418,7 @@
           "首先，我们用模拟器标签的握手和部分动议来训练点心操作策略。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10458",
@@ -20681,6 +20694,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -20693,11 +20710,7 @@
           "因此，一步骤操作点将11.75%以上的成功率合在一起，平均潜伏率降低66.9%。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10335",
@@ -20753,6 +20766,9 @@
       "links": {
         "关联链接": "https://shunkaizhou.github.io/code-as-dagger/"
       },
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -20765,10 +20781,7 @@
           "然后，它综合了一个单一的方案，引进扰动性，以扩大策略遇到的国家范围，并开展恢复行动。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10326",
@@ -20900,6 +20913,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -20912,10 +20928,7 @@
           "因此，我们建议采用CoSTA，即《构成场景-任务适应》，以学习具体任务和具体地点的LORA银行。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10297",
@@ -20934,6 +20947,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -20946,10 +20962,7 @@
           "我们进一步引入RAMP，这是一项在行动状态记忆和高斯噪音的过滤混合体中初始化的可靠性意识运动，保留运动的连续性，并保留纠正陈旧历史的自由。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10255",
@@ -20972,6 +20985,10 @@
       "links": {
         "关联链接": "https://still-tech.github.io/fit/"
       },
+      "mentions": [
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -20984,11 +21001,7 @@
           "一致的推论与机器人执行相重叠，但它可能表现不佳，同步执行，更快的推论会进一步降低成功率。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10251",
@@ -21007,6 +21020,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "BEHAVIOR-1K"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -21019,10 +21035,7 @@
           "我们在BEHAVIOR-1K模拟中测试了以澄清为方向的指示如何影响调查和选择路线，并检查了由此而来的堆叠终端的准入情况。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "BEHAVIOR-1K"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10240",
@@ -21081,6 +21094,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -21093,10 +21109,7 @@
           "同时，通用的3D视频游戏基础代理 -- -- 通过键盘和动作控制，在几千小时的商业PC游戏中预先培训 -- -- 已经掌握了闭路3D空间对齐、多切片动作组合和适应系统1/系统2推理。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10197",
@@ -21121,6 +21134,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "ManiSkill"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -21133,11 +21150,7 @@
           "在本文中，我们介绍了NeuRobot，这是一种一般的范例，夫妇在一种提议的行动验证和完善的认知循环中负责自我发现、执行、自我核实和策略优化。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0",
-        "ManiSkill"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10186",
@@ -21163,6 +21176,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -21175,10 +21191,7 @@
           "基于这一分析，我们提议DexWavelet，将StarVLA-GR00T-Qwen3带入StarVLa-G800T-Quen3，并在其流动头上增加一个轻量级波子模块。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.10181",
@@ -21276,6 +21289,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -21288,10 +21304,7 @@
           "我们引入了国家妇联，这是一个通过互补的国家演变和保留国家来建立世界州行动模式的框架。"
         ]
       },
-      "first_seen": "2026-12-09",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-09"
     },
     {
       "id": "arxiv:2612.10080",
@@ -21520,6 +21533,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -21532,10 +21548,7 @@
           "一个低级控制器把它们变成机器人运动。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09957",
@@ -21556,6 +21569,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -21568,10 +21584,7 @@
           "我们介绍CARDPol，这是一个代表制学习目标，从对等观测中预测策略特征。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09925",
@@ -21702,6 +21715,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -21714,10 +21730,7 @@
           "为了应对这一挑战，我们提出了BO-VLA，这是一个以行为为中心的框架，共同学习分享行为参数和现场地面执行。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09771",
@@ -22009,6 +22022,9 @@
       "links": {
         "关联链接": "https://fateaxs.github.io/DEWM/"
       },
+      "mentions": [
+        "ManiSkill"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -22021,10 +22037,7 @@
           "我们推出“事件Manip”，操作数据集将相同机器人运动的5个阈值对齐，在100和1600赫兹与同一历史动作叉并列。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "ManiSkill"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09630",
@@ -22162,6 +22175,10 @@
       "links": {
         "关联链接": "https://jyugo-15.github.io/Every-Step-Counts/"
       },
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -22174,11 +22191,7 @@
           "具体地说,ESC将里程碑定义为可核查的中间成就，并调整一个里程碑核查器，以便根据多式联运推出的证据，确定完成的里程碑及其完成时间。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09558",
@@ -22382,6 +22395,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -22394,10 +22410,7 @@
           "我们介绍EVA，它根据RGB-D观测结果，将任务相关区域和机器人框架的参数坐标划入了任务相关区域和要点。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09386",
@@ -22500,6 +22513,9 @@
       "links": {
         "关联链接": "https://robo3dsg.github.io/"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -22512,10 +22528,7 @@
           "我们介绍机器人3DSG(机器人3D场景图)，这是一个数据集和基准，用来衡量在关系层面的空间理解。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09300",
@@ -22644,6 +22657,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "UMI"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -22656,10 +22672,7 @@
           "我们把只受过土地示范培训的UMI式策略与仅受过模拟培训的RL控制器结合起来，后者跟踪该策略在真正的ROV上的终端效应轨迹;既不使用水中数据。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "UMI"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09193",
@@ -22718,6 +22731,10 @@
       "links": {
         "关联链接": "https://zh-xinyu.github.io/robomopd-page"
       },
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -22730,11 +22747,7 @@
           "我们建议机械化项目，这是一个以流动为基础的VLA互动高效框架，将任务路径分析-KL流程蒸馏与两个补充机制相配。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09158",
@@ -22908,6 +22921,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -22920,10 +22936,7 @@
           "我们研究这个问题，作为在文字中模仿的交叉录入:一个光手录象带，一个拥有固定重量的机器人在自己的现场执行所展示的任务。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09076",
@@ -22998,6 +23011,10 @@
         "Shanghai AI Lab": "https://openalex.org/W7247812513"
       },
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23010,11 +23027,7 @@
           "我们的诊断表明，删除未来的模型几乎不会影响内地的性能，但会大大降低外地的概括性。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.09071",
@@ -23106,6 +23119,9 @@
       "links": {
         "关联链接": "https://baizey.rvosuke.com/kiwi/"
       },
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23118,10 +23134,7 @@
           "我们引入了KIWI(Key-Interval World Magination)，这是一种机器人策略，决定是否在每次动作块预测时使用世界想象力。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08960",
@@ -23335,6 +23348,10 @@
         "代码线索": "https://github.com/Sage-PhysicalAI/FACET",
         "关联链接": "https://sage-physicalai.github.io/FACET-HOMEPAGE/"
       },
+      "mentions": [
+        "AgiBot World Alpha",
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23347,11 +23364,7 @@
           "我们引入了FaceET，这是一个可合成的工具包，可以拆分过滤和多式批注，形成两个独立可配置的管道，以源代码记录不变的方式运作。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "AgiBot World Alpha",
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08833",
@@ -23415,6 +23428,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23427,10 +23443,7 @@
           "我们提出托波德克斯，这是一个由地形结构构成的关于超模手VLAs的行动框架。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08756",
@@ -23456,6 +23469,10 @@
       "links": {
         "关联链接": "https://rip4kobe.github.io/SteeringRSI/"
       },
+      "mentions": [
+        "RoboDojo",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23468,11 +23485,7 @@
           "总的来说, \" RSI \" 指导小组能够指导各种部署，并朝着长期使用通用机器人策略迈出了一步。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboDojo",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08689",
@@ -23533,6 +23546,9 @@
         "代码线索": "https://github.com/Aarav-111/Humanoid-Operating-System/tree/main/Benchmarks/LIBERO-PRO/K9D-v2",
         "数据线索": "https://huggingface.co/datasets/Aarav111/HOS-LIBERO-Pro-Results"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23545,10 +23561,7 @@
           "我们建议K9DV2，一个简单的建筑完全基于地基，完全不使用有学识的发动机策略。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08660",
@@ -23642,6 +23655,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23654,10 +23670,7 @@
           "基于这一观察，我们提议采用轻量级世界行动界面的RAPID-WAM，使用按任务要求的查询，在行动解码之前，从多个世界模型深度读取和压缩表述，将其压缩到紧凑的控制条件。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08624",
@@ -23676,6 +23689,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23688,10 +23704,7 @@
           "我们建议系统0.5，介于一个冷冻的VLA和0系统之间的一层，来纠正每个命令，使其块块的名义执行。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08621",
@@ -23806,6 +23819,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23818,10 +23834,7 @@
           "具体地说, \" 铺设地面 \" 将基础与控制之间的差距连接起来，共同优化广泛的机器人轨迹，在域间随机观测下限制目标演示，将视频前置位置置于目标行动空间，同时保留广泛的机器人行动监督。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08595",
@@ -23846,6 +23859,9 @@
         "Toyota Research Institute": "https://openalex.org/W7247812779"
       },
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23858,10 +23874,7 @@
           "我们引入混合-倡议理由和行动，这是一个等级框架，协调推理、行动和程序记忆。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08583",
@@ -23924,6 +23937,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -23936,11 +23953,7 @@
           "然而，全深度视频主干网占用了大量记忆，即使在一个前方之后，剩下的大部分延绳也是来自行动解码器的迭代去除，这使得几乎不可能部署低成本边缘装置。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08579",
@@ -24288,6 +24301,10 @@
       "links": {
         "关联链接": "https://mengmouxu.github.io/Jam/"
       },
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -24300,11 +24317,7 @@
           "我们介绍JAM，一种联合嵌入式预测行动模型，用于多视角、语言制导的机器人控制，将每次观测编码成一个单一的国家标志，用于对观测历史进行因果建模。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08422",
@@ -24669,6 +24682,9 @@
       "links": {
         "关联链接": "https://9r-song.github.io/aims-vla/"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -24681,10 +24697,7 @@
           "我们的方法使在模拟和在真正的机器人上的全部任务成功率分别提高56.00美元和52.22%，平均每件任务不到6次新的演示。"
         ]
       },
-      "first_seen": "2026-12-08",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-08"
     },
     {
       "id": "arxiv:2612.08181",
@@ -24740,6 +24753,9 @@
       "links": {
         "关联链接": "https://kristen-z.github.io/projects/stereovit"
       },
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -24752,10 +24768,7 @@
           "StereoViT 用精简的双目视觉 Transformer 同时提供精确视差和可迁移到机器人操作中的双目特征。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.07980",
@@ -24775,6 +24788,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -24787,10 +24803,7 @@
           "为了能够就这一无注释的数据集进行培训，我们建议采用 \" 辅助策略自我改进 \" (AOPSI)这一迭接管道，收集成功的推出，而不询问人的专家或教师模式。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.07966",
@@ -24820,6 +24833,10 @@
       "links": {
         "关联链接": "https://haodong2000.github.io/FAR/"
       },
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -24832,11 +24849,7 @@
           "我们引入了FAR(地对行动回归)，这是简单而快速的WAM配方，它直接从冷冻的视觉特征中倒退，只损失1美元。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.07934",
@@ -24926,6 +24939,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365",
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -24938,11 +24955,7 @@
           "我们引入了TemoLAM，这是一个由事件引导的操作框架，将稳定事件的内容与适应性时间调节结合起来。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "RoboCasa365",
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.07790",
@@ -25033,6 +25046,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -25045,10 +25061,7 @@
           "我们提出LiteVA，这是一种9.54M参数任务规定的视觉行动策略，它用一种卡通式任务标识取代了自由形式语言，并将能力用于感知和控制。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.07732",
@@ -25477,6 +25490,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "PushT",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -25489,11 +25506,7 @@
           "我们引入了MAD-WAM，这是一个统一遮蔽的隐蔽世界动作模型，作为有条件完成共享的视频动作序列来拟定这些用途。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "PushT",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.07087",
@@ -25517,6 +25530,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -25529,11 +25546,7 @@
           "在这项工作中，我们提议VLD-WAM，其特点是一个向外传送的视觉流，预测VLD，而不拆分和指导机器人动作学习。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.07080",
@@ -25560,6 +25573,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -25572,10 +25588,7 @@
           "我们花在开发时，代之以:编码智能体写机器人控制器，我们通过使用平行智能体会话来衡量每个任务的工作量。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.07064",
@@ -25632,6 +25645,9 @@
       "links": {
         "关联链接": "https://thesleepypig.github.io/Sight-RLT-web/"
       },
+      "mentions": [
+        "ManiSkill"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -25644,10 +25660,7 @@
           "为了能够有效地共同使用这些读出，我们开发了在演员和批评者中进行有条件的晚期融合。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "ManiSkill"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.07016",
@@ -25788,6 +25801,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -25800,10 +25816,7 @@
           "我们建议使用路由陷阱，一个路由识别的后门视觉框架，配有两个互补的设计。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.06981",
@@ -25969,6 +25982,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboDojo",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -25981,11 +25998,7 @@
           "我们介绍Genie Master-Harness，这是持续进行多机器人工作的一种持续手段。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "RoboDojo",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.06941",
@@ -26011,6 +26024,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -26023,10 +26039,7 @@
           "基于这一观察，我们提议使用TRACE(跟踪内部和内部演变)，即一个轻量级在线探测器，在每项行动中提取相关信息，并按因果模拟其时间变化，贯穿连续的重新规划步骤。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.06923",
@@ -26194,6 +26207,9 @@
       "links": {
         "关联链接": "https://sglab.kaist.ac.kr/CoRGI"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -26206,10 +26222,7 @@
           "我们提出CORGI，这是一个流动的VLA框架，它将生成过程中适应性碰撞校正与下一个重新规划步骤的尾尾矿潜在初始化联系起来。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.06836",
@@ -26232,6 +26245,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -26244,10 +26260,7 @@
           "具体地说，一个视觉语言模型预测，从目前的观察和语言指示中，将预测与控制相关的潜在过渡规格，指导一个潜在的世界模型，预测未来代表与下一个行动部分相一致，而没有重建RGB。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.06802",
@@ -26269,6 +26282,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -26281,10 +26297,7 @@
           "我们提议GRAMCE-VLA，这是一个统一的几何指导框架，它围绕一个与适应性地平线上界一致的单一观测专用前方皮肤学锚而建立起来。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.06775",
@@ -26471,6 +26484,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "PushT"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -26483,10 +26499,7 @@
           "通过联合培训一个具体任务适应器和一个无报酬互动数据的行动条件预测器 -- -- 同时使视觉主干完全冻结 -- -- 我们证明，有效的规划实际上不需要密集的空间补丁。"
         ]
       },
-      "first_seen": "2026-12-07",
-      "mentions": [
-        "PushT"
-      ]
+      "first_seen": "2026-12-07"
     },
     {
       "id": "arxiv:2612.06623",
@@ -26756,6 +26769,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -26768,10 +26784,7 @@
           "为了捕捉这些模式，我们引入了工技促委会的特征，即一套假设驱动的反省特征，围绕四类组织:世界敏感性、关注与归属协定、内部协调和时间一致性。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.06306",
@@ -26823,6 +26836,9 @@
       "links": {
         "关联链接": "https://agenticpolicies.org"
       },
+      "mentions": [
+        "PushT"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -26835,10 +26851,7 @@
           "其中一个途径是培训越大越多的机器人基建模型，尽可能多地使用机器人数据，如因特网规模的数据对语言模型所做的那样。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "PushT"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.06297",
@@ -27342,6 +27355,9 @@
       "links": {
         "关联链接": "https://jiahangbai.github.io/S2Mem/"
       },
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -27354,10 +27370,7 @@
           "为了应对这一双重挑战，我们建议提供2亿新元，这是一个记忆框架，使《伏地那法》策略能够保留、解释和积极处理过去的视觉证据。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.06111",
@@ -27433,6 +27446,9 @@
       "links": {
         "关联链接": "https://sage-physicalai.github.io/sagevla-a2"
       },
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -27445,10 +27461,7 @@
           "我们引入了SageVLA-A2，一种以任何到任何自动递减的统一推理为核心的集成基础模型。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.06076",
@@ -27466,6 +27479,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -27478,10 +27494,7 @@
           "我们建议建立无训练操作员的组合，切开几个他们相遇的采样路径，并加入模型从未采样过的新路径。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.06050",
@@ -27661,6 +27674,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -27673,10 +27689,7 @@
           "我们的做法有两个关键的设计选择。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.06007",
@@ -27780,6 +27793,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -27792,10 +27808,7 @@
           "我们的模型建在混合外向者(MOT)结构上，由理解、产生和行动专家组成，其参数脱节，有条不紊地共同关注。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05956",
@@ -27815,6 +27828,10 @@
       "links": {
         "关联链接": "https://vovantuan1999a.github.io/vicol-project/"
       },
+      "mentions": [
+        "RoboCasa365",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -27827,11 +27844,7 @@
           "他们模仿了各种观点，重塑了测试图像，或使各种观点或3D几何学的特征和行动保持一致，但根据一种新颖的观点，他们都无法判断该策略本身的行动是否仍然正确。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboCasa365",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05862",
@@ -28392,6 +28405,9 @@
       "links": {
         "代码线索": "https://github.com/nellopai/pusht-vla"
       },
+      "mentions": [
+        "PushT"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -28404,10 +28420,7 @@
           "我们发布代码、配置和每个元素的结果。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "PushT"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05638",
@@ -28852,6 +28865,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -28864,10 +28880,7 @@
           "我们介绍雪球，这个框架将过去的机器人处决变成冷冻的视觉语言模型(VLM)的可再使用经验。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05279",
@@ -28930,6 +28943,9 @@
         "Xiaomi Robotics": "https://openalex.org/W7242543057"
       },
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -28942,10 +28958,7 @@
           "因此，我们研究的是零射线交叉充气转移，在这种转移中，在单一来源化物方面受过训练的策略必须控制在训练期间从未见过的机器人，在摄像机配置下，也从未见过机器人，没有收集任何目标演示。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05265",
@@ -28971,6 +28984,9 @@
       "links": {
         "关联链接": "https://yfang777.github.io/UniKey_Blog"
       },
+      "mentions": [
+        "RoboTwin 2.0"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -28983,10 +28999,7 @@
           "我们把操作任务作为关系关键点的优化问题。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboTwin 2.0"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05230",
@@ -29009,6 +29022,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -29021,10 +29037,7 @@
           "CLOSURE-VLA 将全宽计算和关注存取分别分配。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05221",
@@ -29224,6 +29237,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -29236,11 +29253,7 @@
           "我们建议CARE-VLA，这是一个没有培训的框架，以便从环境角度对逐步执行经验进行检索。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboTwin 2.0",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05133",
@@ -29266,6 +29279,11 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboDojo",
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -29278,12 +29296,7 @@
           "使用此监管，我们训练 \\ textsc{ Robo Intervene-Base} 来进行干预判断和可执行的更正生成 。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboDojo",
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05117",
@@ -29306,6 +29319,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -29318,10 +29334,7 @@
           "我们建议采用未来世界变化的方法，在培训期间监督目前的行动观念，而不改变推论图。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05108",
@@ -29343,6 +29356,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -29355,10 +29371,7 @@
           "具体而言，我们利用上次观测的LLM关注地图，通过观察间视觉匹配，预测当前观测的补丁和象征性重要地图。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05107",
@@ -29376,6 +29389,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -29388,10 +29404,7 @@
           "我们引入了“交接选择”来应对这一选择。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05098",
@@ -29444,6 +29457,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -29456,10 +29472,7 @@
           "为了对目标的端对端进行培训，我们开发了一个梯度生成器，在不计算赫西恩或控制-赫西恩的垂直要求的情况下，有效地计算分析轨迹梯度。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.05027",
@@ -29621,6 +29634,9 @@
       "links": {
         "代码线索": "https://github.com/Harbara-Ai/ManipISA"
       },
+      "mentions": [
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -29633,10 +29649,7 @@
           "我们的系统ManipISA为智能体提供了一个互动的代码执行框架，使机器人能够用低成本的LLMS进行竞争性操作。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.04995",
@@ -29944,6 +29957,10 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboTwin 2.0",
+        "RoboDojo"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -29956,11 +29973,7 @@
           "我们提出SimWorld作为策略，一个在实施前评价重建世界中替代行动的框架。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RoboTwin 2.0",
-        "RoboDojo"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.04906",
@@ -30205,6 +30218,9 @@
       "links": {
         "关联链接": "https://yuxuan0607.github.io/0-Flow/"
       },
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -30217,10 +30233,7 @@
           "我们的主要见解是，在时间上一致的动议中，从最近的动议向未来行动的潜在转移，在接连不断的询问中可能仍然类似。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.04822",
@@ -30269,6 +30282,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RLBench"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -30281,10 +30297,7 @@
           "我们建议Wand3D，机器人通过一个任务独立的短臂扫描定位相机本身。"
         ]
       },
-      "first_seen": "2026-12-05",
-      "mentions": [
-        "RLBench"
-      ]
+      "first_seen": "2026-12-05"
     },
     {
       "id": "arxiv:2612.04796",
@@ -66336,7 +66349,8 @@
           "在人-机器人合作中，自然语言使人们能够在没有编程联合轨迹的情况下指挥人体整体运动。",
           "利用模拟处决的语义反馈来训练运动发电机。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24062",
@@ -66373,7 +66387,8 @@
       },
       "mentions": [
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24011",
@@ -66412,7 +66427,8 @@
           "没有机械臂的四足机器人可以用三条腿行走并用一条前腿操作物体，研究关注如何用语言指令控制这一过程。",
           "世界动作模型能根据语言条件控制操作，但通常针对机械臂预训练，且采样速度较慢。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24010",
@@ -66444,7 +66460,8 @@
           "现在对从日常智能玻璃使用到内含智能等各种情景的高度需求，是可穿戴以自我为中心的图像。",
           "此外，我们还介绍了HHW-Ego，这是一个多源配对数据集，与高光谱、高动力射程和易穿Ego-中心数据相结合，包括5 000个图像组，覆盖室内/室外和日/夜场。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.23974",
@@ -67212,6 +67229,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "LIBERO"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -67224,10 +67244,7 @@
           "我们引入了ScaleVLA，将552B DeepSeek-V4.1-Flash主干骨与可训练行动DIT连接起来。"
         ]
       },
-      "first_seen": "2026-12-01",
-      "mentions": [
-        "LIBERO"
-      ]
+      "first_seen": "2026-12-01"
     },
     {
       "id": "arxiv:2610.32965",
@@ -67268,6 +67285,9 @@
       ],
       "teams": {},
       "links": {},
+      "mentions": [
+        "RoboCasa365"
+      ],
       "source": "arXiv",
       "reading": {
         "original": [
@@ -67280,10 +67300,7 @@
           "在这些能力的基础上，我们通过强化学习，进一步发展一种代理延伸，有选择地使用视频预测来推理未观测状态和互动结果。"
         ]
       },
-      "first_seen": "2026-12-01",
-      "mentions": [
-        "RoboCasa365"
-      ]
+      "first_seen": "2026-12-01"
     }
   ],
   "news": [

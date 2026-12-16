@@ -10,11 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **1,824** | 107 | 65 | 10 | 10 | 5 榜 · 144 条 |
+| **1,824** | 108 | 65 | 10 | 10 | 5 榜 · 144 条 |
 
 **2026-12-16 北京时间**　新增 218 篇论文，其中 10 篇有关联机构，新增 51 条官方动态。按首次收录日统计，含历史补采。
-
-> 部分补充来源未完成，详见本页末尾的采集状态。
 
 [![论文检索与中文解读界面示例](assets/search.png)](https://gyongz.github.io/awesome-embodied-research/?q=HWM-0&team=Horizon+Robotics)
 
@@ -98,7 +96,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 830 |
-| OpenAlex | 失败（HTTP 429，OpenAlex 当日额度已用完） | 0 |
+| OpenAlex | 成功 | 30 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 7 |
 | Figure 官方动态 | 成功 | 2 |

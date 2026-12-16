@@ -532,7 +532,7 @@
 | 2026-12-11 | [RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures](<https://arxiv.org/abs/2612.18343>) | 操作 / 灵巧手、世界模型 / 仿真 | [Xiaomi Robotics](<https://openalex.org/W7251523857>) | [关联链接](<https://mlpchenxl.github.io/risc-3d/>) |
 | 2026-12-11 | [One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again](<https://arxiv.org/abs/2612.18240>) | 操作 / 灵巧手 | — | — |
 | 2026-12-11 | [Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery](<https://arxiv.org/abs/2612.18126>) | 操作 / 灵巧手 | — | — |
-| 2026-12-11 | [A Generalist via Latent Actions for Real-World Robot Manipulation](<https://arxiv.org/abs/2612.18079>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
+| 2026-12-11 | [A Generalist via Latent Actions for Real-World Robot Manipulation](<https://arxiv.org/abs/2612.18079>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Physical Intelligence](<https://arxiv.org/html/2612.18079v1>) | — |
 | 2026-12-11 | [DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training](<https://arxiv.org/abs/2612.18062>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/wmtlab/DexGS>) |
 | 2026-12-11 | [Learning Stable Visual Tokens for Predictive Robot Control](<https://arxiv.org/abs/2612.18040>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-11 | [ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](<https://arxiv.org/abs/2612.17848>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
