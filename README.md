@@ -4,6 +4,10 @@
 
 最新采集 **2026-12-16** · 论文 **1824** 篇 · 有关注机构署名线索 **105** 篇 · 官方动态 **65** 条
 
+[**打开论文检索网站**](https://gyongz.github.io/awesome-embodied-research/) · [查看每日新增](DAILY.md) · [厂商动态](https://gyongz.github.io/awesome-embodied-research/?tab=news)
+
+**2026-12-16 首次收录**　新增 218 篇论文，其中 9 篇有关联机构，新增 51 条官方动态。含历史补采。
+
 [完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)
 
 ## 最近的团队动态

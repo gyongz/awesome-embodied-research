@@ -18,6 +18,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 from http.client import HTTPException
 
 from evidence import check_authors, check_projects
+import readings
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent
@@ -114,6 +115,9 @@ def topic_tags(config, title, summary, robotics_category=False):
     combined = f'{heading} {normalized(summary)}'
     if DRIVING.search(heading) and not ROBOT_TASKS.search(heading):
         return []
+    if re.search(r'\bdriving (?:vlas?|vision language action|action models?|decisions?|models?)\b|'
+                 r'\b(?:automated|agentic|generative) driving\b', heading) and not ROBOT_TASKS.search(heading):
+        return ['自动驾驶（相邻方向）'] if ROBOT_DOMAIN.search(combined) else []
     if not ROBOT_DOMAIN.search(f'{heading} {opening}') and not (
         robotics_category and ROBOT_TASKS.search(combined)
     ):
@@ -162,6 +166,8 @@ def paper_links(summary, comments):
             links.setdefault('代码线索', url)
         elif host == 'huggingface.co' and path.startswith('datasets/'):
             links.setdefault('数据线索', url)
+        elif host == 'huggingface.co' and len(path.split('/')) >= 2 and not path.startswith(('spaces/', 'papers/', 'collections/', 'blog/')):
+            links.setdefault('模型线索', url)
         elif host not in {'arxiv.org', 'doi.org'}:
             links.setdefault('关联链接', url)
     return links
@@ -182,6 +188,8 @@ class Client:
     def get(self, endpoint, params=None, restricted=False):
         url = endpoint + ('?' + urlencode(params) if params else '')
         arxiv = endpoint == ARXIV or endpoint.startswith('https://arxiv.org/')
+        # Only attach the job token to a fixed GitHub API endpoint. Never forward it.
+        github_org = re.fullmatch(r'https://api\.github\.com/orgs/[A-Za-z0-9-]+/repos', endpoint)
         attempts = 2 if restricted else 3
         for attempt in range(attempts):
             if arxiv:
@@ -193,13 +201,17 @@ class Client:
                     'User-Agent': 'EmbodiedResearchRadar/1.0',
                     'Accept-Encoding': 'identity',
                 })
-                opener = build_opener(NoRedirect).open if restricted else urlopen
+                if github_org and os.environ.get('RADAR_GITHUB_TOKEN'):
+                    request.add_unredirected_header('Authorization', 'Bearer ' + os.environ['RADAR_GITHUB_TOKEN'])
+                opener = build_opener(NoRedirect).open if restricted or github_org else urlopen
                 with opener(request, timeout=35 if endpoint == ARXIV else 12) as response:
                     data = response.read(4_000_000) if restricted else response.read()
                     if data.startswith(b'\x1f\x8b'):
                         return gzip.decompress(data)
                     return data
             except HTTPError as error:
+                if github_org and error.code == 403 and error.headers.get('X-RateLimit-Remaining') == '0':
+                    raise ValueError('HTTP 403，GitHub API 本轮额度已用完') from None
                 if endpoint == OPENALEX and error.code == 429:
                     try:
                         reason = json.loads(error.read(8192)).get('reason')
@@ -248,7 +260,7 @@ def parse_arxiv(blob, config):
             'authors': [text(author.findtext(ATOM + 'name')) for author in authors],
             'tracks': tags, 'teams': team_evidence(config, affiliations, url),
             'links': paper_links(summary, text(entry.findtext(ARXIV_NS + 'comment'))),
-            'source': 'arXiv',
+            'source': 'arXiv', 'reading': {**readings.extract(summary), 'version': version},
         })
     return rows, int(total), len(root.findall(ATOM + 'entry'))
 
@@ -357,7 +369,7 @@ def openalex_paper(config, work):
         'date': str(date.fromisoformat(work['publication_date'])),
         'authors': [author['author']['display_name'] for author in work['authorships'] if author.get('author')],
         'tracks': tags, 'teams': teams, 'links': {'出版页': doi} if doi and doi != url and not paper_id(doi)[0] else {},
-        'source': 'OpenAlex',
+        'source': 'OpenAlex', 'reading': {**readings.extract(summary), 'version': 0},
     }
 
 
@@ -484,6 +496,16 @@ def merge_paper(old, new):
         **best, 'teams': {**other['teams'], **best['teams']},
         'links': {**other['links'], **best['links']},
     }
+    # Keep cached translations through repeated collection and metadata-only updates.
+    cached = old.get('reading', {})
+    fresh = new.get('reading', {})
+    if cached.get('original') and (not fresh.get('original') or
+            cached.get('version', 0) > fresh.get('version', 0) or
+            (cached.get('version') == fresh.get('version') and
+             (cached.get('edited') or cached.get('original') == fresh['original']))):
+        merged['reading'] = cached
+    if 'first_seen' in old:
+        merged['first_seen'] = old['first_seen']
     if other.get('author_check_version') == best['version']:
         merged['author_check_version'] = best['version']
     if 'ByteDance Seed' in merged['teams']:
@@ -494,6 +516,8 @@ def merge_paper(old, new):
 def collect(config, catalog, first, today, client):
     papers = {row['id']: row for row in catalog['papers']}
     news = {row['url']: row for row in catalog['news']}
+    known_papers = set(papers)
+    known_news = set(news)
     status = {}
 
     def run_source(name, update, rows):
@@ -521,7 +545,9 @@ def collect(config, catalog, first, today, client):
         rows = []
         kind = {'github': 'GitHub', 'models': 'Hugging Face'}.get(feed['adapter'], '官方动态')
         run_source(f"{feed['team']} {kind}", lambda result: official_news(client, feed, today, result), rows)
-        news.update((row['url'], row) for row in rows)
+        for row in rows:
+            prior = news.get(row['url'], {})
+            news[row['url']] = {**prior, **row}
 
     # Retry after collecting independent sources. Keep partial pages from both attempts.
     if client and status['arXiv']['state'] != 'ok':
@@ -534,6 +560,10 @@ def collect(config, catalog, first, today, client):
         for row in rows:
             papers[row['id']] = merge_paper(papers.get(row['id']), row)
 
+    for key in papers.keys() - known_papers:
+        papers[key]['first_seen'] = str(today)
+    for key in news.keys() - known_news:
+        news[key]['first_seen'] = str(today)
     ordered = sorted(papers.values(), key=lambda row: (row['date'], row['id']), reverse=True)
     if client:
         for label, check, fetch in [
@@ -559,6 +589,22 @@ def collect(config, catalog, first, today, client):
     }
 
 
+def paper_kind(title, reading=None):
+    if any(re.search(r'\b(?:this survey|we survey|this systematic review)\b', sentence, re.I)
+           for sentence in (reading or {}).get('original', [])):
+        return '综述'
+    heading = normalized(title)
+    for kind, pattern in [
+        ('综述', r'\b(?:survey|systematic review|literature review|a review of)\b'),
+        ('技术报告', r'\btechnical report\b'),
+        ('数据集', r'\bdatasets?\b'),
+        ('基准评测', r'\b(?:benchmarks?|benchmarking|evaluating)\b|\w+bench\b'),
+    ]:
+        if re.search(pattern, heading):
+            return kind
+    return ''
+
+
 def apply_curation(config, catalog):
     curated = config['curated']
     excluded = {f'arxiv:{key}' for key in curated['exclude_papers']}
@@ -568,11 +614,14 @@ def apply_curation(config, catalog):
             continue
         override = curated['papers'].get(row['id'].removeprefix('arxiv:'), {})
         papers.append({
-            **row, 'teams': {**row['teams'], **override.get('teams', {})},
+            **row, 'kind': paper_kind(row.get('title', ''), row.get('reading')),
+            'teams': {**row['teams'], **override.get('teams', {})},
             'links': {**row['links'], **override.get('links', {})},
         })
     news = {row['url']: row for row in catalog['news']}
-    news.update((row['url'], row) for row in curated['news'] if row['date'] <= catalog['as_of'])
+    for row in curated['news']:
+        if row['date'] <= catalog['as_of']:
+            news[row['url']] = {**news.get(row['url'], {}), **row}
     return papers, sorted(news.values(), key=lambda row: (row['date'], row['url']), reverse=True)
 
 
@@ -615,9 +664,42 @@ def news_table(rows):
     ))
 
 
+SITE = 'https://gyongz.github.io/awesome-embodied-research/'
+
+
+def daily_report(papers, news, day):
+    new = [p for p in papers if p.get('first_seen') == day]
+    updates = [n for n in news if n.get('first_seen') == day]
+    featured = [p for p in new if p['teams']]
+    counts = f"新增 {len(new)} 篇论文，其中 {len(featured)} 篇有关联机构，新增 {len(updates)} 条官方动态。"
+    sections = [
+        f'# 具身研究日报 · {day}', counts,
+        f'[按日检索]({SITE}?tab=daily&day={day}) · [返回首页](README.md)',
+        '按北京时间首次收录日统计，含补采。表中日期为论文首发、公告发布或仓库创建日期。',
+        '## 重点机构论文',
+    ]
+    for p in featured:
+        sections.append(f"### {link(p['title'], p['url'])}")
+        reading = p.get('reading', {})
+        lines = reading.get('zh', [])
+        sections.append(' · '.join([p['date'], *[link(k, v) for k, v in p['teams'].items()],
+                                    cell(p['tracks'][0]), '中文校订' if reading.get('edited') else '机器摘译' if lines else '待摘译']))
+        if lines:
+            sections.append(cell(lines[0]))
+            if len(lines) > 1:
+                sections.append('**方法与创新线索** ' + cell(lines[1]))
+    if not featured:
+        sections.append('本日没有新收录的机构论文。')
+    sections.extend(['## 新收录的厂商动态', news_table(updates) if updates else '本日没有新收录的官方动态。',
+                     '## 全部新增论文', paper_table(new) if new else '本日没有新收录的论文。'])
+    return counts, '\n\n'.join(sections) + '\n'
+
+
 def render(config, catalog):
     papers, news = apply_curation(config, catalog)
     industry = [row for row in papers if row['teams']]
+    counts, daily = daily_report(papers, news, catalog['as_of'])
+    atomic_write(ROOT / 'DAILY.md', daily)
     notice = ''
     if catalog['sources']['arXiv']['state'] != 'ok':
         notice = '> **arXiv 采集未完成**，已保留历史论文，下一轮将自动补采。'
@@ -627,6 +709,8 @@ def render(config, catalog):
         '# 具身研究雷达',
         '跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。',
         f'最新采集 **{catalog["as_of"]}** · 论文 **{len(papers)}** 篇 · 有关注机构署名线索 **{len(industry)}** 篇 · 官方动态 **{len(news)}** 条',
+        f'[**打开论文检索网站**]({SITE}) · [查看每日新增](DAILY.md) · [厂商动态]({SITE}?tab=news)',
+        f"**{catalog['as_of']} 首次收录**　{counts}含历史补采。",
         '[完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)',
         *([notice] if notice else []),
         '## 最近的团队动态', news_table(news[:14]),
@@ -651,6 +735,7 @@ def render(config, catalog):
         f'[返回首页](README.md) · 共 {len(papers)} 篇，按论文日期倒序。标签可重叠。',
     ]
     groups = {track: [] for track in config['tracks']}
+    groups['自动驾驶（相邻方向）'] = []
     for row in papers:
         track = next((tag for tag in row['tracks'] if tag in groups), '其他')
         groups.setdefault(track, []).append(row)
@@ -668,6 +753,8 @@ def updated_today(catalog):
     return (
         catalog.get('arxiv_last_success') == today
         and not catalog.get('arxiv_pending_from')
+        and not any(p.get('reading', {}).get('original') and not p['reading'].get('zh')
+                    for p in catalog.get('papers', []))
         and all(item['state'] == 'ok' for item in catalog['sources'].values())
     )
 

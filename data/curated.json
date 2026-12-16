@@ -52,7 +52,8 @@
       "links": {
         "报告": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
         "发布日期": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
-      }
+      },
+      "first_seen": "2026-12-01"
     },
     {
       "date": "2026-09-28",
@@ -60,7 +61,8 @@
       "kind": "代码与权重",
       "title": "UnifoLM-WLA-1.0-Base 发布",
       "note": "官方仓库记录了基础权重及微调代码的发布。",
-      "url": "https://github.com/unitreerobotics/unifolm-wla"
+      "url": "https://github.com/unitreerobotics/unifolm-wla",
+      "first_seen": "2026-12-01"
     }
   ],
   "exclude_papers": []

@@ -41,7 +41,7 @@ class RadarTests(unittest.TestCase):
             radar, 'openalex_papers', side_effect=ValueError('unavailable')
         ):
             catalog = radar.collect(config, {'papers': [previous], 'news': []}, date(2026, 11, 18), date(2026, 12, 1), None)
-        self.assertEqual(catalog['papers'], [recent, previous])
+        self.assertEqual(catalog['papers'], [{**recent, 'first_seen': '2026-12-01'}, previous])
         self.assertEqual(catalog['sources']['arXiv']['state'], 'partial')
         self.assertEqual(catalog['sources']['OpenAlex']['state'], 'error')
 

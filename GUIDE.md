@@ -2,7 +2,7 @@
 
 ## 本地运行
 
-使用 Python 3.10 或更新版本，仅依赖标准库。进入仓库根目录后，按需运行以下命令。
+使用 Python 3.10 或更新版本，基础采集只依赖标准库。进入仓库根目录后，按需运行以下命令。
 
 ```bash
 python3 radar.py                    # 采集近 14 天的论文，更新目录
@@ -40,3 +40,26 @@ python3 -m unittest discover -s tests
 ## 编辑目录
 
 修改 [sources.json](sources.json) 中的团队别名、机构编号、官方域名、账号和方向词表。在 [data/curated.json](data/curated.json) 用无版本号的 arXiv 编号补充证据、修正链接、排除条目或添加人工核实的动态。修改后运行 `python3 radar.py --render-only`。新增历史论文时需联网运行一次以取回元数据。
+
+## 论文检索与日报
+
+进入[检索网站](https://gyongz.github.io/awesome-embodied-research/)可搜索中文机构名、标题、作者、论文编号、中英文摘句，空格分开的多个关键词需同时匹配。方向、团队、日期与资源筛选可以组合使用。研究方向下拉框还可按综述、技术报告、数据集、基准评测筛选，类型由标题和摘要线索识别。部分偏自动驾驶的历史论文单独标记为相邻方向。网址保留当前筛选条件，收藏仅存在当前浏览器。资源类型按原始链接判断，不能证明权重、数据或代码仍可下载。
+
+[每日新增](DAILY.md) 展示最近采集日的新增论文、重点机构解读与新收录的官方动态。在网页「每日新增」中可以切换历史收录日。首次收录日期按北京时间记入 `first_seen`，历史数据根据历次 Git 提交里的目录日期还原。当天重复运行时保留早先收录的条目，补采论文计入实际收录日。新建人工动态时也请注明 `first_seen`。页面中的发表日期、公告日期和仓库创建日期保持来源原值。
+
+## 中文摘译与本地建站
+
+采集、渲染及建站只用 Python 标准库。若要为新论文生成中文摘译，在 Python 3.12 虚拟环境中运行以下命令。
+
+```bash
+python -m pip install -r requirements-reading.txt
+python radar.py
+python readings.py
+python radar.py --render-only
+python build_site.py
+python -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
+
+- 从原始摘要选取研究问题、作者提出的方法或细节，优先选用明确介绍贡献的句子。机器摘译采用 [OPUS-MT 英中模型](https://huggingface.co/Helsinki-NLP/opus-mt-en-zh) 的 [CTranslate2 转换版](https://huggingface.co/gaudi/opus-mt-en-zh-ctranslate2)。首次下载约 160 MB，固定版本并核对 SHA-256，之后在本机或 Actions 运行器推理，无需外部翻译 API 密钥。可用 `RADAR_MODEL` 指定缓存目录。
+- 每轮默认最多处理 160 篇未翻译论文，可通过 `--limit` 调整。同版本复用已有译文，新版本重新提取。校订时在对应论文的 `reading` 内维护原句 `original`、中文 `zh` 和 `edited: true`。若无法取得摘要或翻译失败，保留论文入口和可用原句。机器摘译可能误译技术名词、否定词或数值，创新点来自作者陈述，需以论文原文为准。
+- GitHub Pages 选择 GitHub Actions 作为发布来源。更新工作流完成采集后生成并提交日报和目录，再发布 `_site` 中的四个静态文件。翻译失败不阻塞目录发布。若上午有未翻译的英文摘句，下午会再检查一次。可手动运行更新工作流发布网页修改。

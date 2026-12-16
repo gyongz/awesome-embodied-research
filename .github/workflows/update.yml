@@ -16,7 +16,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    outputs:
+      uploaded: ${{ steps.pages.outcome }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -42,6 +44,7 @@ jobs:
         id: collect
         if: steps.plan.outputs.run == 'yes'
         env:
+          RADAR_GITHUB_TOKEN: ${{ github.token }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
           status=0
@@ -49,15 +52,58 @@ jobs:
           if [ "$status" -ne 0 ] && [ "$status" -ne 2 ]; then exit "$status"; fi
           echo "status=$status" >> "$GITHUB_OUTPUT"
           sed -n '/^## 本轮采集状态/,$p' README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: 缓存离线翻译模型
+        if: steps.plan.outputs.run == 'yes'
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ~/.cache/embodied-opus
+          key: opus-en-zh-dcd22168
+      - name: 生成中文解读
+        if: steps.plan.outputs.run == 'yes'
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          python -m pip install -r requirements-reading.txt
+          python readings.py
+      - name: 生成日报和检索网站
+        if: steps.plan.outputs.run == 'yes'
+        run: |
+          python radar.py --render-only
+          python build_site.py
+          node --check web/app.js
+          head -n 5 DAILY.md >> "$GITHUB_STEP_SUMMARY"
       - name: 保存采集结果
         if: steps.plan.outputs.run == 'yes'
         run: |
-          git add README.md PAPERS.md data/catalog.json
+          git add README.md PAPERS.md DAILY.md data/catalog.json
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m '更新具身研究目录'
           git push
+      - name: 上传网站
+        id: pages
+        if: steps.plan.outputs.run == 'yes'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
       - name: 报告主来源故障
         if: steps.collect.outputs.status == '2'
         run: |
           echo "::error::arXiv 采集未完成，已保存补采起点。"
           exit 1
+
+  deploy:
+    needs: update
+    if: ${{ !cancelled() && needs.update.outputs.uploaded == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: 发布 GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@v4
