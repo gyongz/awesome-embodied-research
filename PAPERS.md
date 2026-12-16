@@ -523,7 +523,7 @@
 | 2026-12-11 | [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](<https://arxiv.org/abs/2612.19034>) | 操作 / 灵巧手、机器人基础模型 / VLA | — | [关联链接](<https://www.di.ens.fr/willow/research/plami/>) |
 | 2026-12-11 | [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](<https://arxiv.org/abs/2612.19032>) | 操作 / 灵巧手、机器人基础模型 / VLA | [ByteDance Seed](<https://openalex.org/W7252030433>) | [关联链接](<https://visual-thought-action-model.github.io/>) |
 | 2026-12-11 | [Simulation and Planning of Soft Growing Robots with Movable Objects](<https://arxiv.org/abs/2612.18926>) | 操作 / 灵巧手 | — | — |
-| 2026-12-11 | [DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids](<https://arxiv.org/abs/2612.18819>) | 操作 / 灵巧手、人形 / 全身控制 | — | [关联链接](<https://leggedrobotics.github.io/dexanchor/>) |
+| 2026-12-11 | [DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids](<https://arxiv.org/abs/2612.18819>) | 操作 / 灵巧手、人形 / 全身控制 | [NVIDIA](<https://arxiv.org/html/2612.18819v1>) | [关联链接](<https://leggedrobotics.github.io/dexanchor/>) |
 | 2026-12-11 | [Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems](<https://arxiv.org/abs/2612.18760>) | 操作 / 灵巧手 | — | — |
 | 2026-12-11 | [Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization](<https://arxiv.org/abs/2612.18632>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-11 | [Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations](<https://arxiv.org/abs/2612.18506>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |

@@ -2,13 +2,15 @@
 
 跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。
 
-最新采集 **2026-12-16** · 论文 **1824** 篇 · 有关注机构署名线索 **106** 篇 · 官方动态 **65** 条
+最新采集 **2026-12-16** · 论文 **1824** 篇 · 有关注机构署名线索 **107** 篇 · 官方动态 **65** 条
 
 [**打开论文检索网站**](https://gyongz.github.io/awesome-embodied-research/) · [查看每日新增](DAILY.md) · [厂商动态](https://gyongz.github.io/awesome-embodied-research/?tab=news)
 
 **2026-12-16 首次收录**　新增 218 篇论文，其中 10 篇有关联机构，新增 51 条官方动态。含历史补采。
 
 [完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)
+
+> 部分补充来源未完成，详见本页末尾的采集状态。
 
 ## 最近的团队动态
 
@@ -46,10 +48,10 @@
 | 2026-12-12 | [Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19798>) | 机器人基础模型 / VLA、操作 / 灵巧手 | [NVIDIA](<https://openalex.org/W7252307671>) | — |
 | 2026-12-12 | [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](<https://arxiv.org/abs/2612.19715>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Alibaba](<https://openalex.org/W7252307145>) | — |
 | 2026-12-11 | [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](<https://arxiv.org/abs/2612.19032>) | 操作 / 灵巧手、机器人基础模型 / VLA | [ByteDance Seed](<https://openalex.org/W7252030433>) | [关联链接](<https://visual-thought-action-model.github.io/>) |
+| 2026-12-11 | [DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids](<https://arxiv.org/abs/2612.18819>) | 操作 / 灵巧手、人形 / 全身控制 | [NVIDIA](<https://arxiv.org/html/2612.18819v1>) | [关联链接](<https://leggedrobotics.github.io/dexanchor/>) |
 | 2026-12-11 | [RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures](<https://arxiv.org/abs/2612.18343>) | 操作 / 灵巧手、世界模型 / 仿真 | [Xiaomi Robotics](<https://openalex.org/W7251523857>) | [关联链接](<https://mlpchenxl.github.io/risc-3d/>) |
 | 2026-12-10 | [EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work](<https://arxiv.org/abs/2612.17667>) | 机器人学习 / 数据与评测、操作 / 灵巧手、世界模型 / 仿真 | [NVIDIA](<https://openalex.org/W7251523732>) | [关联链接](<https://irvlutd.github.io/EgoREACH/>) |
 | 2026-12-10 | [CDO: Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Generation](<https://arxiv.org/abs/2612.16581>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7250338242>) | — |
-| 2026-12-10 | [LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories](<https://arxiv.org/abs/2612.16223>) | 操作 / 灵巧手 | [Shanghai AI Lab](<https://openalex.org/W7250276829>) | — |
 
 机构链接指向论文署名、OpenAlex 的作者机构记录或团队发布页。联合署名按实际证据标注。
 
@@ -98,7 +100,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 830 |
-| OpenAlex | 成功 | 30 |
+| OpenAlex | 失败（HTTP 429，OpenAlex 当日额度已用完） | 0 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 7 |
 | Figure 官方动态 | 成功 | 2 |
