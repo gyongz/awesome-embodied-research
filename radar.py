@@ -19,6 +19,7 @@ from http.client import HTTPException
 
 from evidence import check_authors, check_projects
 import readings
+import benchmarks
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent
@@ -260,6 +261,7 @@ def parse_arxiv(blob, config):
             'authors': [text(author.findtext(ATOM + 'name')) for author in authors],
             'tracks': tags, 'teams': team_evidence(config, affiliations, url),
             'links': paper_links(summary, text(entry.findtext(ARXIV_NS + 'comment'))),
+            **benchmarks.mentions(config.get('resource_patterns', {}), title, summary),
             'source': 'arXiv', 'reading': {**readings.extract(summary), 'version': version},
         })
     return rows, int(total), len(root.findall(ATOM + 'entry'))
@@ -369,6 +371,7 @@ def openalex_paper(config, work):
         'date': str(date.fromisoformat(work['publication_date'])),
         'authors': [author['author']['display_name'] for author in work['authorships'] if author.get('author')],
         'tracks': tags, 'teams': teams, 'links': {'出版页': doi} if doi and doi != url and not paper_id(doi)[0] else {},
+        **benchmarks.mentions(config.get('resource_patterns', {}), title, summary),
         'source': 'OpenAlex', 'reading': {**readings.extract(summary), 'version': 0},
     }
 
@@ -506,6 +509,8 @@ def merge_paper(old, new):
             (cached.get('version') == fresh.get('version') and
              (cached.get('edited') or cached.get('original') == fresh['original']))):
         merged['reading'] = cached
+    if old.get('mentions') and cached.get('version', 0) >= fresh.get('version', 0):
+        merged['mentions'] = old['mentions']
     if 'first_seen' in old:
         merged['first_seen'] = old['first_seen']
     if other.get('author_check_version') == best['version']:
@@ -697,6 +702,51 @@ def daily_report(papers, news, day):
     return counts, '\n\n'.join(sections) + '\n'
 
 
+def sync_boards(catalog, client):
+    path = ROOT / 'data/boards.json'
+    snapshots = benchmarks.refresh(read_json(path) if path.exists() else {}, client.get, catalog['as_of'])
+    atomic_write(path, json.dumps(snapshots, ensure_ascii=False, indent=2) + '\n')
+    for name, snapshot in snapshots.items():
+        status = dict(state=snapshot['state'], count=sum(len(b['rows']) for b in snapshot['boards']))
+        if status['state'] != 'ok':
+            status.update(count=0, error=snapshot['error'] + '，上次成功 ' + snapshot.get('success', '暂无'))
+        catalog['sources'][name + ' 排行榜'] = status
+
+
+def research_index(root, papers):
+    resources = root / 'data/resources.json'
+    boards = root / 'data/boards.json'
+    return (benchmarks.related(read_json(resources), papers) if resources.exists() else {},
+            benchmarks.flatten(read_json(boards)) if boards.exists() else [])
+
+
+def write_resources(resources, boards):
+    directory = ['# 数据集与评测基准', f'[打开检索网站]({SITE}?tab=datasets) · [分项排行榜](LEADERBOARDS.md)',
+                 '精选项目由维护者整理。相关论文按标题和英文摘要中的名称匹配，可能包含同名项目。使用前请查阅各项目的许可与访问要求。']
+    for section, title in [('datasets', '数据集'), ('benchmarks', '评测基准')]:
+        directory.extend(['## ' + title, table(['项目', '环境和方向', '用途', '入口'], (
+            [link(r['name'], r['url']), r['environment'] + ' · ' + r['domain'], cell(r['description']),
+             ' · '.join(filter(None, [
+                 link('使用说明', r['access']) if r.get('access') else '',
+                 link(f"{len(r['papers'])} 篇相关论文", SITE + '?' + urlencode({'ref': r['name']})) if r['papers'] else '',
+                 link('看榜单', SITE + '?tab=boards&board=' + r['boards'][0]) if r.get('boards') else '',
+             ])) or '见项目页'] for r in resources.get(section, [])
+        ))])
+    atomic_write(ROOT / 'RESOURCES.md', '\n\n'.join(directory) + '\n')
+    scores = ['# 具身评测排行榜', f'[切换指标与搜索方法]({SITE}?tab=boards) · [数据集与评测基准](RESOURCES.md)',
+              '本站按各分榜首列指标降序排列，同分并列。任务、训练方式和硬件不同的结果不能直接横比。自报指提交方提供的结果，特殊评测条件可在网页查看。']
+    for b in boards:
+        scores.extend(['## ' + b['name'], b['protocol'],
+                       link('官方来源', b['source']) + ' · 来源更新 ' + b['updated'] +
+                       ' · 最近采集成功 ' + b['success'] + (' · **沿用上次结果**' if b['stale'] else ''),
+                       table(['排名', '方法', '提交方', '条件', *b['metrics']], (
+                           [str(rank), link(row['name'], row['url']), cell(row['team']),
+                            cell(row['tag']) or '—', *[f'{v:.2f}' for v in row['values']]]
+                           for rank, row in benchmarks.ranked(b['rows'])
+                       ))])
+    atomic_write(ROOT / 'LEADERBOARDS.md', '\n\n'.join(scores) + '\n')
+
+
 def render(config, catalog):
     papers, news = apply_curation(config, catalog)
     industry = [row for row in papers if row['teams']]
@@ -707,21 +757,50 @@ def render(config, catalog):
         notice = '> **arXiv 采集未完成**，已保留历史论文，下一轮将自动补采。'
     elif any(item['state'] != 'ok' for item in catalog['sources'].values()):
         notice = '> 部分补充来源未完成，详见本页末尾的采集状态。'
+    resources, boards = research_index(ROOT, papers)
+    write_resources(resources, boards)
+    dataset_count = len(resources.get('datasets', []))
+    benchmark_count = len(resources.get('benchmarks', []))
+    score_count = sum(len(b['rows']) for b in boards)
     report = [
-        '# 具身研究雷达',
-        '跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。',
-        f'最新采集 **{catalog["as_of"]}** · 论文 **{len(papers)}** 篇 · 有关注机构署名线索 **{len(industry)}** 篇 · 官方动态 **{len(news)}** 条',
-        f'[**打开论文检索网站**]({SITE}) · [查看每日新增](DAILY.md) · [厂商动态]({SITE}?tab=news)',
-        f"**{catalog['as_of']} 首次收录**　{counts}含历史补采。",
-        '[完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)',
+        f'[![具身研究雷达 · Embodied Research Radar](assets/banner.png)]({SITE})',
+        '<div align="center">\n\n'
+        f'**[🔎 论文检索]({SITE})　·　[🗓️ 每日新增](DAILY.md)　·　[🏢 厂商动态]({SITE}?tab=news)　·　'
+        f'[🗂️ 数据集]({SITE}?tab=datasets)　·　[🧪 评测基准]({SITE}?tab=benchmarks)　·　[🏆 排行榜]({SITE}?tab=boards)**'
+        '\n\n</div>',
+        '追踪具身智能与机器人学习的新论文、技术报告和开源发布。按机构查工作，读中英文摘句，再回到原始数据和评测协议核对结果。',
+        table(['📄 论文', '🏢 机构论文', '📢 官方动态', '🗂️ 数据集', '🧪 基准', '🏆 分榜成绩'], [
+            [f"**{len(papers):,}**", str(len(industry)), str(len(news)), str(dataset_count),
+             str(benchmark_count), f"{len(boards)} 榜 · {score_count} 条"]]),
+        f"**{catalog['as_of']} 北京时间**　{counts}按首次收录日统计，含历史补采。",
         *([notice] if notice else []),
-        '## 最近的团队动态', news_table(news[:14]),
-        '仓库创建日期取自 GitHub 和 Hugging Face。模型与论文的发布日期以原始公告为准。',
-        '## 最近的产业研究论文', paper_table(industry[:15]),
-        '机构链接指向论文署名、OpenAlex 的作者机构记录或团队发布页。联合署名按实际证据标注。',
-        '## 最新论文', paper_table(papers[:20]),
-        '## 数据集与评测',
-        '\n'.join(f'- {cell(note)}。{link(name, url)}' for name, note, url in config['resources']),
+        f'[![论文检索与中文解读界面示例](assets/search.png)]({SITE}?q=HWM-0&team=Horizon+Robotics)',
+        '## 🧭 从问题开始',
+        f'- **某家公司最近做了什么？** 试试 [小米机器人]({SITE}?team=Xiaomi+Robotics)、[地平线]({SITE}?team=Horizon+Robotics) 或 [英伟达]({SITE}?team=NVIDIA)，再按方向、日期或代码线索筛选。\n'
+        f'- **一篇论文提出了什么？** 打开 [HWM-0]({SITE}?q=HWM-0&team=Horizon+Robotics)，展开解读，对照方法、英文原句和署名证据。摘译含机器翻译，请回看论文核实。\n'
+        f'- **复现实验从哪里开始？** 查看 [数据集与基准目录](RESOURCES.md)，比较数据类型、任务与环境，顺着项目名称查找相关论文。\n'
+        f'- **哪些成绩能一起比较？** 打开 [分项排行榜]({SITE}?tab=boards)，选定评测协议再切换指标。分享地址会保留筛选条件，收藏仅保存在当前浏览器。',
+        '<details>\n<summary>📱 查看手机端与评测目录截图</summary>\n\n'
+        '<img src="assets/directory.png" width="72%" alt="评测基准与相关论文"> '
+        '<img src="assets/mobile.png" width="24%" alt="手机端排行榜">\n\n</details>',
+        '## 🏆 评测速览',
+        table(['分榜', '方法数', '首位方法', '排序指标', '成绩', '来源更新'], (
+            [link(b['name'], SITE + '?tab=boards&board=' + b['id']), str(len(b['rows'])),
+             cell(b['rows'][0]['name']) + ('（自报）' if '自报' in b['rows'][0]['tag'] else ''),
+             b['metrics'][0], format(b['rows'][0]['values'][0], '.2f'),
+             link(b['updated'], b['source']) + ('（缓存）' if b['stale'] else '')] for b in boards
+        )),
+        f'[![网页排行榜与分项成绩示例](assets/ranking.png)]({SITE}?tab=boards)',
+        '截图为界面示例，数字以最新目录为准。分榜按各自协议排序，请勿跨榜比较分数。[查看完整成绩与协议](LEADERBOARDS.md)',
+        '## 📢 最近的团队动态', news_table(news[:6]),
+        '仓库日期取自 GitHub 和 Hugging Face 的创建时间。正式发布日期以原始公告为准。',
+        '## 📚 近期机构论文', paper_table(industry[:6]),
+        '机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。',
+        '## 📖 最新论文', paper_table(papers[:6]),
+        f'[全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站]({SITE}) · [原始目录](data/catalog.json)',
+        '## ⚙️ 自动更新与维护',
+        '北京时间每天 08:27 计划采集，15:43 检查是否需要补采。GitHub 可能延迟调度。'
+        '[运行记录](https://github.com/gyongz/awesome-embodied-research/actions/workflows/update.yml) · [本地运行与收录规则](GUIDE.md) · [提交修正](https://github.com/gyongz/awesome-embodied-research/issues)',
         '## 关注团队',
         ' · '.join(map(cell, config['teams'])),
         '## 本轮采集状态',
@@ -774,9 +853,13 @@ def main():
     catalog = read_json(CATALOG) if CATALOG.exists() else {'papers': [], 'news': []}
     if not args.render_only:
         today = datetime.now(BEIJING).date()
+        if (ROOT / 'data/resources.json').exists():
+            config['resource_patterns'] = benchmarks.patterns(read_json(ROOT / 'data/resources.json'))
         catalog = collect(config, catalog, today - timedelta(days=args.days - 1), today, Client())
         if not catalog['papers'] and all(catalog['sources'][source]['state'] == 'error' for source in ('arXiv', 'OpenAlex')):
             parser.exit(1, '论文来源均不可用，且当前无历史论文。\n')
+        if (ROOT / 'data/resources.json').exists():
+            sync_boards(catalog, Client())
         atomic_write(CATALOG, json.dumps(catalog, ensure_ascii=False, indent=2) + '\n')
     elif 'as_of' not in catalog:
         parser.error('请先运行采集，生成 data/catalog.json')

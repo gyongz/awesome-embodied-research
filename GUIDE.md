@@ -62,4 +62,24 @@ python -m http.server 8000 --bind 127.0.0.1 --directory _site
 
 - 从原始摘要选取研究问题、作者提出的方法或细节，优先选用明确介绍贡献的句子。机器摘译采用 [OPUS-MT 英中模型](https://huggingface.co/Helsinki-NLP/opus-mt-en-zh) 的 [CTranslate2 转换版](https://huggingface.co/gaudi/opus-mt-en-zh-ctranslate2)。首次下载约 160 MB，固定版本并核对 SHA-256，之后在本机或 Actions 运行器推理，无需外部翻译 API 密钥。可用 `RADAR_MODEL` 指定缓存目录。
 - 每轮默认最多处理 160 篇未翻译论文，可通过 `--limit` 调整。同版本复用已有译文，新版本重新提取。校订时在对应论文的 `reading` 内维护原句 `original`、中文 `zh` 和 `edited: true`。若无法取得摘要或翻译失败，保留论文入口和可用原句。机器摘译可能误译技术名词、否定词或数值，创新点来自作者陈述，需以论文原文为准。
-- GitHub Pages 选择 GitHub Actions 作为发布来源。更新工作流完成采集后生成并提交日报和目录，再发布 `_site` 中的四个静态文件。翻译失败不阻塞目录发布。若上午有未翻译的英文摘句，下午会再检查一次。可手动运行更新工作流发布网页修改。
+- GitHub Pages 选择 GitHub Actions 作为发布来源。更新工作流完成采集后生成并提交日报和目录，再发布 `_site` 中的五个静态文件。翻译失败不阻塞目录发布。若上午有未翻译的英文摘句，下午会再检查一次。可手动运行更新工作流发布网页修改。
+
+## 数据集、评测基准与分榜
+
+[项目目录](RESOURCES.md) 和网页共用 [data/resources.json](data/resources.json)。精选项目的说明、入口和别名由维护者整理。采集时按标题与英文摘要中的项目名匹配关联论文，标记存入 `mentions`。对于历史记录，离线重建会额外匹配标题和已有英文摘句。名称可能碰巧相同，论文提及项目也不意味着提交了评测成绩。新论文随日常采集进入检索库，资源页也可以按论文类型查看近期工作。
+
+[完整分榜](LEADERBOARDS.md) 和 [网站排行榜](https://gyongz.github.io/awesome-embodied-research/?tab=boards) 从 [data/boards.json](data/boards.json) 生成。每轮联网采集会同时刷新以下来源。
+
+| 来源 | 评测范围 | 默认排序 |
+| --- | --- | --- |
+| [RoboTwin 2.0](https://robotwin-platform.github.io/leaderboard.html) | 联合训练和单任务微调分别展示，保留深度输入、提交方自报和特殊条件 | 标准与随机环境两项成功率的算术平均 |
+| [RoboCasa365](https://robocasa.ai/leaderboard.html) | 多任务学习，列出原子任务、已见组合、未见组合 | 官方 Overall |
+| [RoboDojo](https://robodojo-benchmark.com/leaderboard) | 仿真完整评测、真机分开展示。仿真侧仅纳入包含 Open 的结果 | 官方 Score，另列成功率 |
+
+本站按所选指标降序计算分榜名次，同分并列，后续名次跳过相应位置。搜索仅隐藏不匹配的行，保留原名次。分数条按 0 到 100 展示。请以官方最新协议、发布条件和原始记录为准。来源更新日由榜单给出，最近核对日代表程序成功读取并校验的北京时间日期。
+
+若榜单不可用、关键字段缺失、分数越界、更新时间回退或行数骤减超过 20%，程序保留该来源上次成功的快照并给出警告。出现协议变更时需先核对 [benchmarks.py](benchmarks.py) 的解析和筛选规则。
+
+## 更新仓库介绍页
+
+首页、日报、论文归档、资源目录和排行榜由 `python3 radar.py --render-only` 生成。介绍文字与布局在 [radar.py](radar.py) 的 `render` 函数维护。横幅和界面截图位于 [assets](assets/)，随仓库发布。截图展示操作方式，动态表格和网站提供最新数据。网页改版后可在本地构建并重新截取示例图。

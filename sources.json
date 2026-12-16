@@ -314,48 +314,6 @@
       "post training"
     ]
   },
-  "resources": [
-    [
-      "Open X-Embodiment",
-      "跨机器人真实操作数据",
-      "https://robotics-transformer-x.github.io/"
-    ],
-    [
-      "DROID",
-      "真实场景机器人操作数据",
-      "https://droid-dataset.github.io/"
-    ],
-    [
-      "Agibot World",
-      "真实机器人操作数据",
-      "https://agibot-world.com/"
-    ],
-    [
-      "LIBERO",
-      "语言条件操作与持续学习评测",
-      "https://libero-project.github.io/"
-    ],
-    [
-      "RoboTwin 2.0",
-      "双臂操作与环境扰动评测",
-      "https://robotwin-platform.github.io/"
-    ],
-    [
-      "RoboCasa365",
-      "厨房场景与长程移动操作评测",
-      "https://robocasa.ai/"
-    ],
-    [
-      "BEHAVIOR-1K",
-      "家庭场景长程活动仿真评测",
-      "https://behavior.stanford.edu/"
-    ],
-    [
-      "Habitat",
-      "具身导航与交互仿真平台",
-      "https://aihabitat.org/"
-    ]
-  ],
   "project_hosts": {
     "research.nvidia.com": "NVIDIA",
     "nvidia-isaac.github.io": "NVIDIA",

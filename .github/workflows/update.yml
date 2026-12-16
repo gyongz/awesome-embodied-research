@@ -72,11 +72,12 @@ jobs:
           python radar.py --render-only
           python build_site.py
           node --check web/app.js
+          node --check web/explore.js
           head -n 5 DAILY.md >> "$GITHUB_STEP_SUMMARY"
       - name: 保存采集结果
         if: steps.plan.outputs.run == 'yes'
         run: |
-          git add README.md PAPERS.md DAILY.md data/catalog.json
+          git add README.md PAPERS.md DAILY.md RESOURCES.md LEADERBOARDS.md data/catalog.json data/boards.json
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m '更新具身研究目录'
           git push

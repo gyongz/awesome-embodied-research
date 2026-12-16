@@ -20,9 +20,10 @@ def build(root, target):
     catalog = radar.read_json(root / 'data/catalog.json')
     papers, news = radar.apply_curation(config, catalog)
     target.mkdir(parents=True, exist_ok=True)
-    for asset in ('index.html', 'app.js', 'style.css'):
+    for asset in ('index.html', 'app.js', 'explore.js', 'style.css'):
         shutil.copyfile(root / 'web' / asset, target / asset)
-    data = dict(papers=papers, news=news, aliases=ALIASES, as_of=catalog['as_of'],
+    resources, boards = radar.research_index(root, papers)
+    data = dict(resources=resources, boards=boards, papers=papers, news=news, aliases=ALIASES, as_of=catalog['as_of'],
                 issues=[k for k, v in catalog['sources'].items() if v['state'] != 'ok'])
     (target / 'index.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf8')
     print(f"{len(papers)} papers, {len(news)} updates → {target}")

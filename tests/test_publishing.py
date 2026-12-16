@@ -96,7 +96,7 @@ class PublishingTests(TestCase):
             self.assertEqual(data['news'], news)
             self.assertEqual(len(rows), len(set(p['id'] for p in rows)))
             self.assertTrue(all(p['first_seen'] <= data['as_of'] for p in rows + news))
-            self.assertEqual({p.name for p in target.iterdir()}, {'index.html','index.json','style.css','app.js'})
+            self.assertEqual({p.name for p in target.iterdir()}, {'index.html','index.json','style.css','app.js','explore.js'})
 
 
 class GitHubQuotaTests(TestCase):

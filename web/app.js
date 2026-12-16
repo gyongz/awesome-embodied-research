@@ -6,7 +6,7 @@ const params = new URLSearchParams(location.search);
 const storage = 'embodied-research-favorites-v1';
 const size = 20;
 let tab = tabs.some(b=>b.value===params.get('tab')) ? params.get('tab') : 'all';
-let page = 1, saved = new Set(), data, papers, news;
+let reference=null, page = 1, saved = new Set(), data, papers, news;
 try { saved = new Set(JSON.parse(localStorage.getItem(storage) || '[]')); } catch {}
 function node(tag, cls, value) {
   const el = document.createElement(tag);
@@ -105,6 +105,14 @@ function article(item) {
       ' · 摘要原句'+(reading.version?' · arXiv v'+reading.version:'')));
     for(const s of reading.original) details.append(node('p','',s));
   }
+  if(r.mentions?.length){
+    const refs=node('p','refs','提及项目　');
+    for(const name of r.mentions){
+      const kind=Object.keys(data.resources).find(k=>data.resources[k].some(item=>item.name===name));
+      if(kind) refs.append(internal(name+'　',{tab:kind,q:name}));
+    }
+    details.append(refs);
+  }
   if(r.authors?.length) details.append(node('small','','作者　'+r.authors.join('、')));
   details.append(node('small','',[r.id,r.first_seen && r.first_seen+' 首次收录'].filter(Boolean).join(' · ')));
   for (const [k,v] of Object.entries(r.links)) details.append(link(k+' ↗　',v));
@@ -131,14 +139,16 @@ function render() {
   const v=Object.fromEntries(controls.map(id=>[id,$(id).value]));
   const query=new URLSearchParams();
   if(tab!=='all') query.set('tab',tab);
+  if(reference) query.set('ref',reference.name);
   for(const id of controls) if(v[id] && (daily||id!=='day') && (!$('range').hidden||!['from','to'].includes(id))) query.set(id,v[id]);
   history.replaceState(null,'',location.pathname+(query.size?'?'+query:''));
-  $('clear').hidden=!(v.q||v.team||v.track||v.period||v.resource||v.order);
+  $('clear').hidden=!(reference||v.q||v.team||v.track||v.period||v.resource||v.order);
   const keywords=v.q.trim().split(/\s+/).map(normal);
   const from=v.period==='custom'?v.from:v.period?dayOffset(Number(v.period)-1):'';
   const to=v.period==='custom'?v.to:data.as_of;
   let rows=tab==='all'?papers:newsOnly?news:[...papers,...news];
   rows=rows.filter(({r,teams,resources,key,text})=>
+    (!reference || reference.papers.includes(r.id)) &&
     (!daily || r.first_seen===v.day) && (tab!=='saved'||saved.has(key)) &&
     (!v.team || (v.team==='*'?teams.length:teams.includes(v.team))) &&
     (!v.track || r.tracks?.includes(v.track) || r.kind===v.track) && (!v.resource || resources.has(v.resource)) &&
@@ -146,7 +156,7 @@ function render() {
   rows.sort((a,b)=>(v.order==='industry'?(+!!b.teams.length)-(+!!a.teams.length):0) ||
     (v.order==='early'?1:-1)*a.r.date.localeCompare(b.r.date));
   const length=rows.length, n=rows.filter(x=>x.r.team).length;
-  const context=daily?'首次收录 '+(length-n)+' 篇论文、'+n+' 条动态，含补采。下方显示原始日期。':
+  const context=reference?'标题或摘要提及 '+reference.name+' 的论文，提及不代表参加过该项评测。':daily?'首次收录 '+(length-n)+' 篇论文、'+n+' 条动态，含补采。下方显示原始日期。':
     newsOnly?'仓库日期为平台创建时间，正式发布以团队公告为准。':
     tab==='saved'?'收藏保存在当前浏览器中。':'';
   $('context').hidden=!context;
@@ -174,6 +184,14 @@ function init(json) {
   news=data.news.map(prepare);
   $('stats').textContent='收录 '+papers.length.toLocaleString('en-US')+' 篇论文 · '+papers.filter(p=>p.teams.length).length+' 篇机构论文 · '+news.length+' 条官方动态';
   $('date').textContent='更新于 '+data.as_of+' · 北京时间';
+  const section=params.get('tab');
+  const explore=['datasets','benchmarks','boards'].includes(section);
+  document.querySelector('[data-section="'+(explore?section:'all')+'"]').setAttribute('aria-current','page');
+  document.addEventListener('keydown',e=>{
+    if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,select')){e.preventDefault();$('q').focus();}
+  });
+  if(explore){initExplorer(section);return;}
+  if(tab==='all') reference=Object.values(data.resources).flat().find(r=>r.name===params.get('ref'));
   if(data.issues.length) {
     $('warning').hidden=false;
     $('warning').textContent='本次未完成采集或核验的来源有 '+data.issues.join('、')+'，已保留历史数据。';
@@ -194,14 +212,11 @@ function init(json) {
   }
   if(tab==='news') $('track').value='';
   for(const btn of tabs) btn.onclick=()=>{
-    tab=btn.value;
+    reference=null;tab=btn.value;
     if(tab==='news') $('track').value='';
     page=1;render();
   };
-  $('clear').onclick=()=>{for(const id of controls) if(id!=='day') $(id).value='';page=1;render();};
-  document.addEventListener('keydown',e=>{
-    if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,select')){e.preventDefault();$('q').focus();}
-  });
+  $('clear').onclick=()=>{reference=null;for(const id of controls) if(id!=='day') $(id).value='';page=1;render();};
   render();
 }
 fetch('index.json').then(r=>{if(!r.ok) throw new Error(r.status);return r.json();}).then(init).catch(e=>{
