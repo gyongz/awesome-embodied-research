@@ -54,7 +54,7 @@
 | 2026-12-12 | [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](<https://arxiv.org/abs/2612.19715>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Alibaba](<https://openalex.org/W7252307145>) | — |
 | 2026-12-12 | [Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation](<https://arxiv.org/abs/2612.19612>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
 | 2026-12-11 | [Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines](<https://arxiv.org/abs/2612.19468>) | 机器人基础模型 / VLA | — | — |
-| 2026-12-11 | [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](<https://arxiv.org/abs/2612.19314>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://huggingface.co/pkulium/RoboReward-R1>) · [模型线索](<https://huggingface.co/pkulium/RoboReward-R1>) |
+| 2026-12-11 | [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](<https://arxiv.org/abs/2612.19314>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [模型线索](<https://huggingface.co/pkulium/RoboReward-R1>) |
 | 2026-12-11 | [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](<https://arxiv.org/abs/2612.18627>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-11 | [EmbodiChain: Generative Simulation and Model Learning for Physical AI](<https://arxiv.org/abs/2612.18550>) | 机器人基础模型 / VLA、操作 / 灵巧手、人形 / 全身控制、具身导航 / 空间推理、机器人学习 / 数据与评测 | — | — |
 | 2026-12-11 | [Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations](<https://arxiv.org/abs/2612.18383>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
@@ -90,7 +90,7 @@
 | 2026-12-09 | [GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models](<https://arxiv.org/abs/2612.14599>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-09 | [Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation](<https://arxiv.org/abs/2612.14495>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
 | 2026-12-09 | [ViewLA: Recovering Frozen VLA Performance through Active Camera Control](<https://arxiv.org/abs/2612.14488>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
-| 2026-12-09 | [Dynamics-Supervised Continuous Action Learning](<https://arxiv.org/abs/2612.14443>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7250142528>) | [代码线索](<https://github.com/Wang-qishen/DSAL>) · [关联链接](<https://huggingface.co/shmooWang/DSAL>) · [模型线索](<https://huggingface.co/shmooWang/DSAL>) |
+| 2026-12-09 | [Dynamics-Supervised Continuous Action Learning](<https://arxiv.org/abs/2612.14443>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7250142528>) | [代码线索](<https://github.com/Wang-qishen/DSAL>) · [模型线索](<https://huggingface.co/shmooWang/DSAL>) |
 | 2026-12-09 | [Large Language Models Can Edit Robot Policies in Weight Space](<https://arxiv.org/abs/2612.14417>) | 机器人基础模型 / VLA、人形 / 全身控制 | — | — |
 | 2026-12-09 | [Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers](<https://arxiv.org/abs/2612.14407>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
 | 2026-12-09 | [RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies](<https://arxiv.org/abs/2612.14388>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | — |

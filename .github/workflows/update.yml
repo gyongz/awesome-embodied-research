@@ -54,7 +54,7 @@ jobs:
           sed -n '/^## 本轮采集状态/,$p' README.md >> "$GITHUB_STEP_SUMMARY"
       - name: 缓存离线翻译模型
         if: steps.plan.outputs.run == 'yes'
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         continue-on-error: true
         with:
           path: ~/.cache/embodied-opus
@@ -83,7 +83,7 @@ jobs:
       - name: 上传网站
         id: pages
         if: steps.plan.outputs.run == 'yes'
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - name: 报告主来源故障
@@ -106,4 +106,4 @@ jobs:
     steps:
       - name: 发布 GitHub Pages
         id: publish
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

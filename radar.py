@@ -496,6 +496,8 @@ def merge_paper(old, new):
         **best, 'teams': {**other['teams'], **best['teams']},
         'links': {**other['links'], **best['links']},
     }
+    if merged['links'].get('关联链接') and merged['links']['关联链接'] == merged['links'].get('模型线索'):
+        del merged['links']['关联链接']
     # Keep cached translations through repeated collection and metadata-only updates.
     cached = old.get('reading', {})
     fresh = new.get('reading', {})

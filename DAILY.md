@@ -66,11 +66,11 @@ COG4D 利用部分可见的物体表面恢复完整几何，并在四维场景�
 
 ### [AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](<https://arxiv.org/abs/2612.21728>)
 
-2026-12-14 · [Microsoft Research](<https://arxiv.org/html/2612.21728v1>) · 世界模型 / 仿真 · 机器摘译
+2026-12-14 · [Microsoft Research](<https://arxiv.org/html/2612.21728v1>) · 世界模型 / 仿真 · 中文校订
 
-我们以高质量的几何监督为基础，研究其对策略学习的贡献，同时限制估计错误的影响。
+AuxGeoWAM 在训练世界动作模型时增加几何去噪任务，利用视觉特征恢复当前和未来的三维点图，帮助策略理解夹爪、物体与放置目标的相对位置。
 
-**方法与创新线索** 在模拟中，我们从地面的真相深处建造这些目标。
+**方法与创新线索** 用单向注意力让几何分支读取视觉特征，策略无需读取几何词元。训练时通过梯度获得几何监督，推理时可以移除辅助分支。
 
 ### [Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19798>)
 
@@ -362,7 +362,7 @@ EASE 研究如何降低视觉语言动作模型的部署成本，重点关注模
 | 2026-12-11 | [3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion](<https://arxiv.org/abs/2612.19342>) | 人形 / 全身控制 | — | — |
 | 2026-12-11 | [Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics](<https://arxiv.org/abs/2612.19325>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-11 | [Action-Free Spatial Supervision Boosts Hand-Eye Generalization](<https://arxiv.org/abs/2612.19323>) | 操作 / 灵巧手 | — | — |
-| 2026-12-11 | [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](<https://arxiv.org/abs/2612.19314>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://huggingface.co/pkulium/RoboReward-R1>) · [模型线索](<https://huggingface.co/pkulium/RoboReward-R1>) |
+| 2026-12-11 | [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](<https://arxiv.org/abs/2612.19314>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [模型线索](<https://huggingface.co/pkulium/RoboReward-R1>) |
 | 2026-12-11 | [Online RL Must Earn Control of the Robot](<https://arxiv.org/abs/2612.19296>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/ShayManor/EARN>) |
 | 2026-12-10 | [Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models](<https://arxiv.org/abs/2612.19197>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://robot-learning-failure-analysis.therarelab.com/>) |
 | 2026-12-08 | [JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards](<https://arxiv.org/abs/2612.19163>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |

@@ -46,6 +46,12 @@ class ReadingTests(TestCase):
         self.assertNotEqual(radar.topic_tags(CONFIG, 'Driving Frozen Vision-Based Robot Policies by Active Touch',
                                              'A robot manipulation system.'), ['自动驾驶（相邻方向）'])
 
+    def test_old_project_link_upgraded_to_weight_link(self):
+        url = 'https://huggingface.co/org/model'
+        old = dict(paper(), links={'关联链接': url})
+        new = dict(paper(), links={'模型线索': url})
+        self.assertEqual(radar.merge_paper(old, new)['links'], new['links'])
+
     def test_links_distinguish_weights_and_data(self):
         links = radar.paper_links('https://huggingface.co/org/model https://huggingface.co/datasets/org/data', '')
         self.assertEqual(set(links), {'模型线索', '数据线索'})
