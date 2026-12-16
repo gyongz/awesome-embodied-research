@@ -3,12 +3,13 @@
   "window_start": "2026-12-03",
   "sources": {
     "arXiv": {
-      "state": "ok",
-      "count": 753
+      "state": "error",
+      "count": 0,
+      "error": "连接失败或超时"
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 27
+      "count": 30
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -24,6 +25,34 @@
     }
   },
   "papers": [
+    {
+      "id": "arxiv:2612.23627",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2612.23627",
+      "title": "Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering",
+      "date": "2026-12-15",
+      "authors": [
+        "WenQi WANG",
+        "Runze Li",
+        "Sergio Arnaud",
+        "Yuwen Tan",
+        "Yunhan Zhao",
+        "Yilin Wang",
+        "Franziska Meier",
+        "Yuchi Liu",
+        "Kate Saenko",
+        "Boqing Gong"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "世界模型 / 仿真"
+      ],
+      "teams": {
+        "Google DeepMind": "https://openalex.org/W7252495877"
+      },
+      "links": {},
+      "source": "OpenAlex"
+    },
     {
       "id": "arxiv:2612.22962",
       "version": 1,
@@ -456,7 +485,9 @@
         "机器人学习 / 数据与评测",
         "机器人基础模型 / VLA"
       ],
-      "teams": {},
+      "teams": {
+        "NVIDIA": "https://openalex.org/W7252490762"
+      },
       "links": {},
       "source": "arXiv"
     },
@@ -550,7 +581,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Xiaomi Robotics": "https://openalex.org/W7252414807"
+      },
       "links": {
         "关联链接": "https://yanglei18.github.io/COG4D-project/",
         "代码线索": "https://github.com/yanglei18/COG4D"

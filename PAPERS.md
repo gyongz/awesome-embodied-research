@@ -1,6 +1,6 @@
 # 具身研究论文目录
 
-[返回首页](README.md) · 共 1748 篇，按论文日期倒序。标签可重叠。
+[返回首页](README.md) · 共 1749 篇，按论文日期倒序。标签可重叠。
 
 ## 机器人基础模型 / VLA（435 篇）
 
@@ -442,15 +442,16 @@
 | 2026-11-18 | [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](<https://arxiv.org/abs/2611.23676>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-11-16 | [ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters](<https://arxiv.org/abs/2611.21607>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [Galbot](<https://galaxygeneralrobotics.github.io/scalevla/>) | [项目](<https://galaxygeneralrobotics.github.io/scalevla/>) |
 
-## 操作 / 灵巧手（541 篇）
+## 操作 / 灵巧手（542 篇）
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | [Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering](<https://arxiv.org/abs/2612.23627>) | 操作 / 灵巧手、世界模型 / 仿真 | [Google DeepMind](<https://openalex.org/W7252495877>) | — |
 | 2026-12-14 | [Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation](<https://arxiv.org/abs/2612.22905>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://gtk-lab-sw.github.io/SpotlightWAM/>) |
 | 2026-12-14 | [Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](<https://arxiv.org/abs/2612.22791>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/DataArcTech/Bayesian-RUA>) |
 | 2026-12-14 | [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](<https://arxiv.org/abs/2612.22658>) | 操作 / 灵巧手、机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://vlar-group.github.io/ScaleMore.html>) |
 | 2026-12-14 | [Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents](<https://arxiv.org/abs/2612.22483>) | 操作 / 灵巧手 | — | — |
-| 2026-12-14 | [Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction](<https://arxiv.org/abs/2612.22443>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://yanglei18.github.io/COG4D-project/>) · [代码线索](<https://github.com/yanglei18/COG4D>) |
+| 2026-12-14 | [Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction](<https://arxiv.org/abs/2612.22443>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Xiaomi Robotics](<https://openalex.org/W7252414807>) | [关联链接](<https://yanglei18.github.io/COG4D-project/>) · [代码线索](<https://github.com/yanglei18/COG4D>) |
 | 2026-12-14 | [Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform](<https://arxiv.org/abs/2612.22352>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-14 | [SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning](<https://arxiv.org/abs/2612.22349>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://superdexgen-project.pages.dev/>) |
 | 2026-12-14 | [More Tasks, Less Signal: Generalizing Interaction Feedback for Success Tracking in Adaptive Curricula](<https://arxiv.org/abs/2612.22333>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | [关联链接](<https://gist-rl.github.io/>) · [代码线索](<https://github.com/chao142857/GIST>) |
@@ -1501,7 +1502,7 @@
 | 2026-12-14 | [Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment](<https://arxiv.org/abs/2612.22941>) | 机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/manyuan97/spar>) |
 | 2026-12-14 | [ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting](<https://arxiv.org/abs/2612.22931>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | [关联链接](<https://vr-impress.github.io/>) |
 | 2026-12-14 | [TTRG-Planner: A Robust Multi-Story Global Path Planner](<https://arxiv.org/abs/2612.22667>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://eth-pbl.github.io/TTRG-Planner/>) |
-| 2026-12-14 | [Collective Robot Learning through Shared Motor Experience](<https://arxiv.org/abs/2612.22644>) | 机器人学习 / 数据与评测、机器人基础模型 / VLA | — | — |
+| 2026-12-14 | [Collective Robot Learning through Shared Motor Experience](<https://arxiv.org/abs/2612.22644>) | 机器人学习 / 数据与评测、机器人基础模型 / VLA | [NVIDIA](<https://openalex.org/W7252490762>) | — |
 | 2026-12-14 | [EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos](<https://arxiv.org/abs/2612.22525>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://narusuzuki.github.io/projects/egowrist/>) |
 | 2026-12-14 | [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets](<https://arxiv.org/abs/2612.22023>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-14 | [FunFrame: Function-Centric Role Frames for Embodied Interaction](<https://arxiv.org/abs/2612.21997>) | 机器人学习 / 数据与评测 | — | — |
