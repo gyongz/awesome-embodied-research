@@ -1,6 +1,6 @@
 # 具身研究日报 · 2026-12-16
 
-新增 218 篇论文，其中 9 篇有关联机构，新增 51 条官方动态。
+新增 218 篇论文，其中 10 篇有关联机构，新增 51 条官方动态。
 
 [按日检索](https://gyongz.github.io/awesome-embodied-research/?tab=daily&day=2026-12-16) · [返回首页](README.md)
 
@@ -63,6 +63,14 @@ COG4D 利用部分可见的物体表面恢复完整几何，并在四维场景�
 智元的 SuperDexGen 从第一视角人类视频生成灵巧操作示范，重点解决遮挡导致的手物跟踪漂移。
 
 **方法与创新线索** 将几何对齐和考虑遮挡的时序补全结合，再用接触信息指导动力学优化，保持手与物体轨迹连贯。
+
+### [AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](<https://arxiv.org/abs/2612.21728>)
+
+2026-12-14 · [Microsoft Research](<https://arxiv.org/html/2612.21728v1>) · 世界模型 / 仿真 · 机器摘译
+
+我们以高质量的几何监督为基础，研究其对策略学习的贡献，同时限制估计错误的影响。
+
+**方法与创新线索** 在模拟中，我们从地面的真相深处建造这些目标。
 
 ### [Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19798>)
 
@@ -271,7 +279,7 @@ EASE 研究如何降低视觉语言动作模型的部署成本，重点关注模
 | 2026-12-14 | [Real-Time Underwater Object Detection: A Rigorous Benchmark of Onboard vs. Offboard Deployment for Autonomous Robots](<https://arxiv.org/abs/2612.21759>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-14 | [GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies](<https://arxiv.org/abs/2612.21757>) | 机器人基础模型 / VLA | — | — |
 | 2026-12-14 | [STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds](<https://arxiv.org/abs/2612.21739>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | [关联链接](<https://tianyuzhang503.github.io/STREAM-Nav/>) |
-| 2026-12-14 | [AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](<https://arxiv.org/abs/2612.21728>) | 世界模型 / 仿真、操作 / 灵巧手 | — | — |
+| 2026-12-14 | [AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](<https://arxiv.org/abs/2612.21728>) | 世界模型 / 仿真、操作 / 灵巧手 | [Microsoft Research](<https://arxiv.org/html/2612.21728v1>) | — |
 | 2026-12-14 | [SHARK: Shape- and History-Aware Reduced-Order Kinematics with Residual Transport for a Spiral Continuum Robot](<https://arxiv.org/abs/2612.21715>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-14 | [ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models](<https://arxiv.org/abs/2612.21677>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
 | 2026-12-14 | [CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models](<https://arxiv.org/abs/2612.21666>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
@@ -354,7 +362,7 @@ EASE 研究如何降低视觉语言动作模型的部署成本，重点关注模
 | 2026-12-11 | [3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion](<https://arxiv.org/abs/2612.19342>) | 人形 / 全身控制 | — | — |
 | 2026-12-11 | [Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics](<https://arxiv.org/abs/2612.19325>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-11 | [Action-Free Spatial Supervision Boosts Hand-Eye Generalization](<https://arxiv.org/abs/2612.19323>) | 操作 / 灵巧手 | — | — |
-| 2026-12-11 | [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](<https://arxiv.org/abs/2612.19314>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://huggingface.co/pkulium/RoboReward-R1>) |
+| 2026-12-11 | [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](<https://arxiv.org/abs/2612.19314>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://huggingface.co/pkulium/RoboReward-R1>) · [模型线索](<https://huggingface.co/pkulium/RoboReward-R1>) |
 | 2026-12-11 | [Online RL Must Earn Control of the Robot](<https://arxiv.org/abs/2612.19296>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/ShayManor/EARN>) |
 | 2026-12-10 | [Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models](<https://arxiv.org/abs/2612.19197>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://robot-learning-failure-analysis.therarelab.com/>) |
 | 2026-12-08 | [JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards](<https://arxiv.org/abs/2612.19163>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
