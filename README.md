@@ -2,11 +2,9 @@
 
 跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。
 
-最新采集 **2026-12-16** · 论文 **1824** 篇 · 有关注机构署名线索 **104** 篇 · 官方动态 **65** 条
+最新采集 **2026-12-16** · 论文 **1824** 篇 · 有关注机构署名线索 **105** 篇 · 官方动态 **65** 条
 
 [完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)
-
-> 部分补充来源未完成，详见本页末尾的采集状态。
 
 ## 最近的团队动态
 
@@ -39,15 +37,15 @@
 | 2026-12-14 | [SceneFields: Fast Scene Representation for Robotic Manipulation](<https://arxiv.org/abs/2612.23382>) | 操作 / 灵巧手 | [NVIDIA](<https://research.nvidia.com/labs/lpr/scenefields/>) | [关联链接](<https://research.nvidia.com/labs/lpr/scenefields/>) |
 | 2026-12-14 | [Collective Robot Learning through Shared Motor Experience](<https://arxiv.org/abs/2612.22644>) | 机器人学习 / 数据与评测、机器人基础模型 / VLA | [NVIDIA](<https://openalex.org/W7252490762>) | — |
 | 2026-12-14 | [Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction](<https://arxiv.org/abs/2612.22443>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Xiaomi Robotics](<https://openalex.org/W7252414807>) | [关联链接](<https://yanglei18.github.io/COG4D-project/>) · [代码线索](<https://github.com/yanglei18/COG4D>) |
+| 2026-12-14 | [SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning](<https://arxiv.org/abs/2612.22349>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [AgiBot](<https://arxiv.org/html/2612.22349v1>) | [关联链接](<https://superdexgen-project.pages.dev/>) |
 | 2026-12-12 | [Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19798>) | 机器人基础模型 / VLA、操作 / 灵巧手 | [NVIDIA](<https://openalex.org/W7252307671>) | — |
 | 2026-12-12 | [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](<https://arxiv.org/abs/2612.19715>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Alibaba](<https://openalex.org/W7252307145>) | — |
-| 2026-12-11 | [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](<https://arxiv.org/abs/2612.19032>) | 操作 / 灵巧手、机器人基础模型 / VLA | [ByteDance](<https://openalex.org/W7252030433>) | [关联链接](<https://visual-thought-action-model.github.io/>) |
+| 2026-12-11 | [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](<https://arxiv.org/abs/2612.19032>) | 操作 / 灵巧手、机器人基础模型 / VLA | [ByteDance Seed](<https://openalex.org/W7252030433>) | [关联链接](<https://visual-thought-action-model.github.io/>) |
 | 2026-12-11 | [RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures](<https://arxiv.org/abs/2612.18343>) | 操作 / 灵巧手、世界模型 / 仿真 | [Xiaomi Robotics](<https://openalex.org/W7251523857>) | [关联链接](<https://mlpchenxl.github.io/risc-3d/>) |
 | 2026-12-10 | [EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work](<https://arxiv.org/abs/2612.17667>) | 机器人学习 / 数据与评测、操作 / 灵巧手、世界模型 / 仿真 | [NVIDIA](<https://openalex.org/W7251523732>) | [关联链接](<https://irvlutd.github.io/EgoREACH/>) |
 | 2026-12-10 | [CDO: Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Generation](<https://arxiv.org/abs/2612.16581>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7250338242>) | — |
 | 2026-12-10 | [LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories](<https://arxiv.org/abs/2612.16223>) | 操作 / 灵巧手 | [Shanghai AI Lab](<https://openalex.org/W7250276829>) | — |
 | 2026-12-10 | [Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models](<https://arxiv.org/abs/2612.15996>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [Meta](<https://openalex.org/W7250277179>) | — |
-| 2026-12-09 | [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](<https://arxiv.org/abs/2612.15683>) | 机器人学习 / 数据与评测、操作 / 灵巧手、人形 / 全身控制 | [NVIDIA](<https://nvidia-isaac.github.io/FORM-HOI/>) | [关联链接](<https://nvidia-isaac.github.io/FORM-HOI/>) |
 
 机构链接指向论文署名、OpenAlex 的作者机构记录或团队发布页。联合署名按实际证据标注。
 
@@ -96,7 +94,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 830 |
-| OpenAlex | 失败（HTTP 429，OpenAlex 当日额度已用完） | 0 |
+| OpenAlex | 成功 | 30 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 7 |
 | Figure 官方动态 | 成功 | 2 |
@@ -114,6 +112,6 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | AgiBot Hugging Face | 成功 | 0 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 0 |
+| 论文署名区 | 成功 | 1 |
 
 署名和项目回链统计本轮新增核验数。各来源匹配数在去重前统计。自动分类基于标题和摘要，关联链接由论文元数据提取。

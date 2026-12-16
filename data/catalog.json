@@ -8,9 +8,8 @@
       "count": 830
     },
     "OpenAlex": {
-      "state": "error",
-      "count": 0,
-      "error": "HTTP 429，OpenAlex 当日额度已用完"
+      "state": "ok",
+      "count": 30
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -83,7 +82,7 @@
     },
     "论文署名区": {
       "state": "ok",
-      "count": 0,
+      "count": 1,
       "checked": 16
     }
   },
@@ -2519,7 +2518,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22352",
@@ -2562,11 +2562,14 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "AgiBot": "https://arxiv.org/html/2612.22349v1"
+      },
       "links": {
         "关联链接": "https://superdexgen-project.pages.dev/"
       },
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22333",
@@ -2681,7 +2684,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22294",
@@ -2713,7 +2717,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22290",
@@ -2780,7 +2785,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22199",
@@ -2837,7 +2843,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22108",
@@ -2878,7 +2885,8 @@
         "代码线索": "https://github.com/lzrbit/opal-vla-study",
         "数据线索": "https://huggingface.co/datasets/lzrbit/opal-vla-study"
       },
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.22048",
@@ -2962,7 +2970,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21962",
@@ -3139,7 +3148,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21807",
@@ -3190,7 +3200,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21781",
@@ -3251,7 +3262,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21739",
@@ -3276,7 +3288,8 @@
       "links": {
         "关联链接": "https://tianyuzhang503.github.io/STREAM-Nav/"
       },
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.21728",
@@ -5219,7 +5232,7 @@
         "机器人基础模型 / VLA"
       ],
       "teams": {
-        "ByteDance": "https://openalex.org/W7252030433"
+        "ByteDance Seed": "https://openalex.org/W7252030433"
       },
       "links": {
         "关联链接": "https://visual-thought-action-model.github.io/"
@@ -43428,7 +43441,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.23867",
@@ -43445,7 +43459,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.23858",
@@ -43467,7 +43482,8 @@
       ],
       "teams": {},
       "links": {},
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.23855",
@@ -43488,7 +43504,8 @@
       "links": {
         "关联链接": "https://ghadinehme.com/robobuilder.github.io/"
       },
-      "source": "arXiv"
+      "source": "arXiv",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.23843",
