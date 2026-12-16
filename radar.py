@@ -12,9 +12,12 @@ import re
 import sys
 import tempfile
 import time
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 from urllib.parse import urlencode, urljoin, urlsplit
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
+from http.client import HTTPException
+
+from evidence import check_authors, check_projects
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent
@@ -50,7 +53,7 @@ ROBOT_TASKS = re.compile(
     r'quadruped\w*|embodied navigation|bimanual|robot control)\b'
 )
 URLS = re.compile(r'''https?://[^\s<>"'{}\\]+''')
-COLLECTION_ERRORS = (ValueError, KeyError, OSError, ET.ParseError)
+COLLECTION_ERRORS = (ValueError, KeyError, OSError, HTTPException, ET.ParseError)
 PAPER_TYPES = {'article', 'preprint', 'proceedings-article', 'journal-article', 'posted-content'}
 
 
@@ -141,6 +144,8 @@ def team_evidence(config, affiliations, evidence_url, institution_ids=()):
             team.get('openalex', ())
         ).intersection(institution_ids):
             matches[name] = evidence_url
+    if 'ByteDance Seed' in matches:
+        matches.pop('ByteDance', None)
     return matches
 
 
@@ -162,14 +167,24 @@ def paper_links(summary, comments):
     return links
 
 
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
 class Client:
     def __init__(self):
         self.arxiv_request = None
 
-    def get(self, endpoint, params=None):
+    def project(self, endpoint):
+        return self.get(endpoint, restricted=True)
+
+    def get(self, endpoint, params=None, restricted=False):
         url = endpoint + ('?' + urlencode(params) if params else '')
-        for attempt in range(3):
-            if endpoint == ARXIV:
+        arxiv = endpoint == ARXIV or endpoint.startswith('https://arxiv.org/')
+        attempts = 2 if restricted else 3
+        for attempt in range(attempts):
+            if arxiv:
                 if self.arxiv_request is not None:
                     time.sleep(max(0, 3.2 - (time.monotonic() - self.arxiv_request)))
                 self.arxiv_request = time.monotonic()
@@ -178,25 +193,30 @@ class Client:
                     'User-Agent': 'EmbodiedResearchRadar/1.0',
                     'Accept-Encoding': 'identity',
                 })
-                with urlopen(request, timeout=20) as response:
-                    data = response.read()
+                opener = build_opener(NoRedirect).open if restricted else urlopen
+                with opener(request, timeout=35 if endpoint == ARXIV else 12) as response:
+                    data = response.read(4_000_000) if restricted else response.read()
                     if data.startswith(b'\x1f\x8b'):
                         return gzip.decompress(data)
                     return data
             except HTTPError as error:
-                if error.code not in {429, 500, 502, 503, 504} or attempt == 2:
-                    raise ValueError(f'HTTP {error.code}') from None
-                # OpenAlex has a small shared daily quota without a key.
                 if endpoint == OPENALEX and error.code == 429:
-                    raise ValueError('HTTP 429，OpenAlex 额度已达上限') from None
+                    try:
+                        reason = json.loads(error.read(8192)).get('reason')
+                    except (ValueError, AttributeError):
+                        reason = None
+                    if reason == 'daily_budget':
+                        raise ValueError('HTTP 429，OpenAlex 当日额度已用完') from None
+                if error.code not in {429, 500, 502, 503, 504} or attempt == attempts - 1:
+                    raise ValueError(f'HTTP {error.code}') from None
                 retry = error.headers.get('Retry-After', '')
                 if retry.isdecimal() and int(retry) > 30:
                     raise ValueError(f'HTTP {error.code}，来源要求稍后重试') from None
-                time.sleep(max(2 ** attempt, int(retry) if retry.isdecimal() else 0))
-            except (URLError, TimeoutError):
-                if attempt == 2:
+                time.sleep(max(3 ** (attempt + 1), int(retry) if retry.isdecimal() else 0))
+            except (OSError, HTTPException, EOFError):
+                if attempt == attempts - 1:
                     raise ValueError('连接失败或超时') from None
-                time.sleep(2 ** attempt)
+                time.sleep(3 ** (attempt + 1))
 
 
 def parse_arxiv(blob, config):
@@ -233,25 +253,37 @@ def parse_arxiv(blob, config):
     return rows, int(total), len(root.findall(ATOM + 'entry'))
 
 
-def arxiv_papers(client, config, first, today, papers):
+def arxiv_window(client, config, first, last, papers):
     query = (
         f'({ARXIV_QUERY}) AND submittedDate:'
-        f'[{first:%Y%m%d}0000 TO {today:%Y%m%d}2359]'
+        f'[{first:%Y%m%d}0000 TO {last:%Y%m%d}2359]'
     )
-    count = 0
-    for start in range(0, 1500, 150):
+    start = 0
+    while start < 1500:
         rows, total, received = parse_arxiv(client.get(ARXIV, {
             'search_query': query, 'start': start, 'max_results': 150,
             'sortBy': 'submittedDate', 'sortOrder': 'descending',
         }), config)
-        papers.extend(row for row in rows if str(first) <= row['date'] <= str(today))
-        count += received
-        if count >= total:
-            break
+        if total > 1500 and first < last:
+            middle = first + (last - first) // 2
+            arxiv_window(client, config, middle + timedelta(days=1), last, papers)
+            arxiv_window(client, config, first, middle, papers)
+            return
+        papers.extend(row for row in rows if str(first) <= row['date'] <= str(last))
+        start += received
+        if start >= total:
+            return
         if not received:
-            raise ValueError('arXiv 分页提前结束，已保留取得的结果')
-    else:
-        raise ValueError('arXiv 本轮达到 1500 条上限，请缩短 --days 后补抓')
+            raise ValueError('arXiv 分页提前结束')
+    raise ValueError('arXiv 单日超过检索上限')
+
+
+def arxiv_papers(client, config, first, today, papers):
+    last = today
+    while last >= first:
+        start = max(first, last - timedelta(days=13))
+        arxiv_window(client, config, start, last, papers)
+        last = start - timedelta(days=1)
 
     # Include reviewed papers on a fresh checkout even if outside the rolling window.
     known = {row['id'] for row in papers}
@@ -276,7 +308,7 @@ def openalex_papers(client, config, first, today, papers):
     }
     if key:
         params['api_key'] = key
-    for _ in range(5 if key else 1):
+    for page in range(5 if key else 1):
         feed = json.loads(client.get(OPENALEX, params))
         for work in feed['results']:
             row = openalex_paper(config, work)
@@ -284,6 +316,8 @@ def openalex_papers(client, config, first, today, papers):
                 papers.append(row)
         cursor = feed['meta'].get('next_cursor')
         if not cursor or len(feed['results']) < params['per_page']:
+            if feed['meta'].get('count', 0) > page * params['per_page'] + len(feed['results']):
+                raise ValueError('OpenAlex 分页未完成，请检查额度和密钥')
             return
         params['cursor'] = cursor
     raise ValueError('达到 OpenAlex 请求上限，已保留取得的结果')
@@ -364,10 +398,60 @@ def figure_index(blob):
             yield heading[1], urljoin('https://www.figure.ai/', path), str(date.fromisoformat(published[1][:10])), ''
 
 
+RESEARCH_RELEASE = re.compile(
+    r'\b(?:robot\w*|humanoid\w*|gr00t\w*|embodied|lerobot\w*|manipulation|grasping|bimanual|'
+    r'locomotion|teleoperation|vla\w*|dexter\w*|dexrl|dexscale|unifolm|holobrain|hwm|'
+    r'openpi|wall wm|xrzero|robotwin|world action|physiomniduplex|any2act|dynamimic|mc rl)\b'
+)
+
+
+def official_releases(client, feed, today, news):
+    account = feed['account']
+    github = feed['adapter'] == 'github'
+    if github:
+        url = f'https://api.github.com/orgs/{account}/repos'
+        params = {'sort': 'created', 'direction': 'desc', 'per_page': 100, 'type': 'sources'}
+    else:
+        url = 'https://huggingface.co/api/models'
+        params = {'author': account, 'sort': 'createdAt', 'direction': -1, 'limit': 100}
+    entries = json.loads(client.get(url, params))
+    if not isinstance(entries, list):
+        raise ValueError('官方发布索引格式异常')
+    for item in entries:
+        if item.get('fork') or item.get('private') or item.get('archived') or item.get('disabled'):
+            continue
+        name = item['full_name'] if github else item['id']
+        owner, _, title = name.partition('/')
+        if owner.casefold() != account.casefold() or not re.fullmatch(r'[\w.-]+', title):
+            continue
+        timestamp = item['created_at'] if github else item['createdAt']
+        day = publication_day(datetime.fromisoformat(timestamp.replace('Z', '+00:00')))
+        if day < str(today - timedelta(days=119)) or day > str(today):
+            continue
+        content = normalized(f"{title} {item.get('description') or ''}")
+        if github and (not RESEARCH_RELEASE.search(content) or DRIVING.search(content)
+                       or 'alpamayo' in content or title.casefold().endswith('-homepage')):
+            continue
+        if not github and account == 'HorizonRobotics' and not RESEARCH_RELEASE.search(content):
+            continue
+        host = 'github.com' if github else 'huggingface.co'
+        news.append({
+            'team': feed['team'], 'title': title, 'date': day,
+            'kind': 'GitHub 仓库创建' if github else '模型仓库创建',
+            'url': f'https://{host}/{name}',
+        })
+
+
 def official_news(client, feed, today, news):
+    if feed['adapter'] in ('github', 'models'):
+        return official_releases(client, feed, today, news)
+    if feed['adapter'] not in ('feed', 'figure'):
+        raise ValueError('未知动态来源')
     blob = client.get(feed['url'])
     items = news_feed(blob) if feed['adapter'] == 'feed' else figure_index(blob)
+    received = 0
     for title, url, published, summary in items:
+        received += 1
         title, url, summary = text(title), safe_url(url), text(summary)
         heading = normalized(title)
         if not url or not (str(today - timedelta(days=119)) <= published <= str(today)):
@@ -377,7 +461,7 @@ def official_news(client, feed, today, news):
         if feed['adapter'] == 'figure':
             relevant = re.search(r'\b(?:helix|introducing index|training|research|dexterous)\b', heading)
         else:
-            relevant = ROBOTICS.search(heading) or (
+            relevant = ROBOTICS.search(heading) or 'lerobot' in heading or (
                 ROBOTICS.search(normalized(summary)) and re.search(
                     r'\b(?:simulation|model|control|train\w*|policy|policies|data|navigation)\b', heading
                 )
@@ -388,16 +472,23 @@ def official_news(client, feed, today, news):
             'date': published, 'team': feed['team'], 'kind': '官方动态',
             'title': title, 'url': url,
         })
+    if not received:
+        raise ValueError('新闻索引未解析出条目')
 
 
 def merge_paper(old, new):
     if not old:
         return new
     best, other = (new, old) if new['version'] >= old['version'] else (old, new)
-    return {
+    merged = {
         **best, 'teams': {**other['teams'], **best['teams']},
         'links': {**other['links'], **best['links']},
     }
+    if other.get('author_check_version') == best['version']:
+        merged['author_check_version'] = best['version']
+    if 'ByteDance Seed' in merged['teams']:
+        merged['teams'].pop('ByteDance', None)
+    return merged
 
 
 def collect(config, catalog, first, today, client):
@@ -413,20 +504,57 @@ def collect(config, catalog, first, today, client):
             status[name] = {'state': 'partial' if rows else 'error', 'count': len(rows), 'error': str(error)[:180]}
         print(f'{name}: {status[name]}', file=sys.stderr)
 
-    for name, fetch in [('arXiv', arxiv_papers), ('OpenAlex', openalex_papers)]:
+    previous = catalog.get('sources', {}).get('arXiv', {})
+    pending = catalog.get('arxiv_pending_from')
+    if previous.get('state') in ('partial', 'error') and not pending:
+        pending = catalog.get('window_start')
+    arxiv_first = min(first, date.fromisoformat(pending)) if pending else first
+    if catalog.get('as_of'):
+        arxiv_first = min(arxiv_first, date.fromisoformat(catalog['as_of']))
+    for name, fetch, since in [('arXiv', arxiv_papers, arxiv_first), ('OpenAlex', openalex_papers, first)]:
         rows = []
-        run_source(name, lambda result: fetch(client, config, first, today, result), rows)
+        run_source(name, lambda result: fetch(client, config, since, today, result), rows)
         for row in rows:
             papers[row['id']] = merge_paper(papers.get(row['id']), row)
 
     for feed in config['news']:
         rows = []
-        run_source(feed['team'] + ' 官方动态', lambda result: official_news(client, feed, today, result), rows)
+        kind = {'github': 'GitHub', 'models': 'Hugging Face'}.get(feed['adapter'], '官方动态')
+        run_source(f"{feed['team']} {kind}", lambda result: official_news(client, feed, today, result), rows)
         news.update((row['url'], row) for row in rows)
 
+    # Retry after collecting independent sources. Keep partial pages from both attempts.
+    if client and status['arXiv']['state'] != 'ok':
+        first_attempt = status['arXiv']
+        rows = []
+        run_source('arXiv', lambda result: arxiv_papers(client, config, arxiv_first, today, result), rows)
+        status['arXiv']['retried'] = True
+        if first_attempt['count'] and not rows and status['arXiv']['state'] != 'ok':
+            status['arXiv'].update(state='partial', count=first_attempt['count'])
+        for row in rows:
+            papers[row['id']] = merge_paper(papers.get(row['id']), row)
+
+    ordered = sorted(papers.values(), key=lambda row: (row['date'], row['id']), reverse=True)
+    if client:
+        for label, check, fetch in [
+            ('官方项目回链', check_projects, client.project),
+            ('论文署名区', check_authors, client.get),
+        ]:
+            checked, hits, errors = check(config, ordered, fetch)
+            status[label] = {'state': 'partial' if errors else 'ok', 'count': hits, 'checked': checked}
+            if errors:
+                status[label]['error'] = f'{errors} 个页面未能读取'
+
+    recovery = {}
+    if status['arXiv']['state'] != 'ok':
+        recovery['arxiv_pending_from'] = str(arxiv_first)
+    else:
+        recovery['arxiv_last_success'] = str(today)
+    if 'arxiv_last_success' not in recovery and catalog.get('arxiv_last_success'):
+        recovery['arxiv_last_success'] = catalog['arxiv_last_success']
     return {
-        'as_of': str(today), 'window_start': str(first), 'sources': status,
-        'papers': sorted(papers.values(), key=lambda row: (row['date'], row['id']), reverse=True),
+        **recovery, 'as_of': str(today), 'window_start': str(first), 'sources': status,
+        'papers': ordered,
         'news': sorted(news.values(), key=lambda row: (row['date'], row['url']), reverse=True),
     }
 
@@ -490,12 +618,19 @@ def news_table(rows):
 def render(config, catalog):
     papers, news = apply_curation(config, catalog)
     industry = [row for row in papers if row['teams']]
+    notice = ''
+    if catalog['sources']['arXiv']['state'] != 'ok':
+        notice = '> **arXiv 采集未完成**，已保留历史论文，下一轮将自动补采。'
+    elif any(item['state'] != 'ok' for item in catalog['sources'].values()):
+        notice = '> 部分补充来源未完成，详见本页末尾的采集状态。'
     report = [
         '# 具身研究雷达',
         '跟踪具身智能与机器人学习的新论文、厂商技术报告和开源发布。',
         f'最新采集 **{catalog["as_of"]}** · 论文 **{len(papers)}** 篇 · 有关注机构署名线索 **{len(industry)}** 篇 · 官方动态 **{len(news)}** 条',
         '[完整论文目录](PAPERS.md) · [采集记录与原始目录](data/catalog.json) · [运行与维护](GUIDE.md)',
+        *([notice] if notice else []),
         '## 最近的团队动态', news_table(news[:14]),
+        '仓库创建日期取自 GitHub 和 Hugging Face。模型与论文的发布日期以原始公告为准。',
         '## 最近的产业研究论文', paper_table(industry[:15]),
         '机构链接指向论文署名、OpenAlex 的作者机构记录或团队发布页。联合署名按实际证据标注。',
         '## 最新论文', paper_table(papers[:20]),
@@ -509,7 +644,7 @@ def render(config, catalog):
              + (f'（{cell(status["error"])}）' if status.get('error') else ''), str(status['count'])]
             for name, status in catalog['sources'].items()
         )),
-        '各来源匹配数在去重前统计。自动分类基于标题和摘要，关联链接由论文元数据提取。',
+        '署名和项目回链统计本轮新增核验数。各来源匹配数在去重前统计。自动分类基于标题和摘要，关联链接由论文元数据提取。',
     ]
     archive = [
         '# 具身研究论文目录',
@@ -526,6 +661,15 @@ def render(config, catalog):
     archive.extend(['## 官方动态归档', news_table(news)])
     atomic_write(ROOT / 'README.md', '\n\n'.join(report) + '\n')
     atomic_write(ROOT / 'PAPERS.md', '\n\n'.join(archive) + '\n')
+
+
+def updated_today(catalog):
+    today = datetime.now(BEIJING).date().isoformat()
+    return (
+        catalog.get('arxiv_last_success') == today
+        and not catalog.get('arxiv_pending_from')
+        and all(item['state'] == 'ok' for item in catalog['sources'].values())
+    )
 
 
 def main():
@@ -548,10 +692,13 @@ def main():
     elif 'as_of' not in catalog:
         parser.error('请先运行采集，生成 data/catalog.json')
     render(config, catalog)
-    if not args.render_only and any(
-        status['state'] != 'ok' for status in catalog['sources'].values()
-    ):
-        print('部分来源存在异常，已保存现有记录和本轮可用结果。', file=sys.stderr)
+    if not args.render_only:
+        for name, status in catalog['sources'].items():
+            if status['state'] != 'ok':
+                level = 'error' if name == 'arXiv' else 'warning'
+                print(f'::{level}::{name} 采集未完成，请查看采集状态', file=sys.stderr)
+        if catalog['sources']['arXiv']['state'] != 'ok':
+            parser.exit(2, 'arXiv 采集未完成，已保存本轮结果和补采起点。\n')
 
 
 if __name__ == '__main__':

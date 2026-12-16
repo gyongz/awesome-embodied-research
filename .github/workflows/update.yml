@@ -3,6 +3,7 @@ name: 更新具身研究雷达
 on:
   schedule:
     - cron: '27 0 * * *'
+    - cron: '43 7 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,7 +16,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
         with:
@@ -25,13 +26,38 @@ jobs:
           python-version: '3.12'
       - name: 检查采集逻辑
         run: python -m unittest discover -s tests
+      - name: 判断是否需要补采
+        id: plan
+        env:
+          TRIGGER: ${{ github.event.schedule }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import os
+          import radar
+          catalog = radar.read_json(radar.CATALOG)
+          skip = os.environ["TRIGGER"] == "43 7 * * *" and radar.updated_today(catalog)
+          print("run=" + ("no" if skip else "yes"))
+          PY
       - name: 采集并生成目录
+        id: collect
+        if: steps.plan.outputs.run == 'yes'
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: python radar.py
-      - name: 提交更新
+        run: |
+          status=0
+          python radar.py || status=$?
+          if [ "$status" -ne 0 ] && [ "$status" -ne 2 ]; then exit "$status"; fi
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          sed -n '/^## 本轮采集状态/,$p' README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: 保存采集结果
+        if: steps.plan.outputs.run == 'yes'
         run: |
           git add README.md PAPERS.md data/catalog.json
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m '更新具身研究目录'
           git push
+      - name: 报告主来源故障
+        if: steps.collect.outputs.status == '2'
+        run: |
+          echo "::error::arXiv 采集未完成，已保存补采起点。"
+          exit 1

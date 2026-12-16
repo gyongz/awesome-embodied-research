@@ -31,6 +31,14 @@
         "项目": "https://microsoft.github.io/CogACT2/",
         "代码": "https://github.com/microsoft/cogact2"
       }
+    },
+    "2611.34449": {
+      "teams": {
+        "Horizon Robotics": "https://arxiv.org/html/2611.34449v1"
+      },
+      "links": {
+        "关联链接": "https://github.com/HorizonRobotics/HoloBrain"
+      }
     }
   },
   "news": [

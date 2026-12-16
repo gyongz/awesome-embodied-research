@@ -20,7 +20,8 @@ class RadarTests(unittest.TestCase):
         url = 'https://openalex.org/W1'
         self.assertEqual(radar.team_evidence(CONFIG, ['A NVIDIA-funded workshop'], url), {})
         self.assertEqual(radar.team_evidence(CONFIG, ['NVIDIA, USA'], url), {'NVIDIA': url})
-        self.assertEqual(radar.team_evidence(CONFIG, [], url, ['I4405256866']), {'ByteDance Seed': url})
+        self.assertEqual(radar.team_evidence(CONFIG, [], url, ['I4405256866']), {'ByteDance': url})
+        self.assertEqual(radar.team_evidence(CONFIG, ['ByteDance Seed'], url, ['I4405256866']), {'ByteDance Seed': url})
 
     def test_driving_only_and_ambiguous_generic_terms_are_filtered(self):
         self.assertEqual(radar.topic_tags(CONFIG, 'VLA for autonomous driving', 'A vision-language-action robot policy.'), [])

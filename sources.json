@@ -59,11 +59,8 @@
     },
     "ByteDance Seed": {
       "aliases": [
-        "ByteDance",
-        "ByteDance Seed"
-      ],
-      "openalex": [
-        "I4405256866"
+        "ByteDance Seed",
+        "Seed Robotics Team"
       ]
     },
     "Alibaba": {
@@ -131,7 +128,8 @@
     "Horizon Robotics": {
       "aliases": [
         "Horizon Robotics",
-        "Horizon Robotics HoloMotion Team"
+        "Horizon Robotics HoloMotion Team",
+        "Horizon Robotics HoloBrain Team"
       ]
     },
     "Microsoft Research": {
@@ -139,6 +137,27 @@
         "Microsoft Research",
         "Microsoft Research Asia",
         "Microsoft"
+      ]
+    },
+    "X Square Robot": {
+      "aliases": [
+        "X Square Robot",
+        "X Square Robot Inc",
+        "X Square Robotics"
+      ]
+    },
+    "Hugging Face": {
+      "aliases": [
+        "Hugging Face",
+        "HuggingFace"
+      ]
+    },
+    "ByteDance": {
+      "aliases": [
+        "ByteDance"
+      ],
+      "openalex": [
+        "I4405256866"
       ]
     }
   },
@@ -157,6 +176,71 @@
       "team": "Figure",
       "adapter": "figure",
       "url": "https://www.figure.ai/news"
+    },
+    {
+      "team": "Xiaomi Robotics",
+      "adapter": "github",
+      "account": "XiaomiRobotics"
+    },
+    {
+      "team": "Unitree",
+      "adapter": "github",
+      "account": "unitreerobotics"
+    },
+    {
+      "team": "AgiBot",
+      "adapter": "github",
+      "account": "AgibotTech"
+    },
+    {
+      "team": "Horizon Robotics",
+      "adapter": "github",
+      "account": "horizonrobotics"
+    },
+    {
+      "team": "Galbot",
+      "adapter": "github",
+      "account": "GalaxyGeneralRobotics"
+    },
+    {
+      "team": "X Square Robot",
+      "adapter": "github",
+      "account": "X-Square-Robot"
+    },
+    {
+      "team": "Physical Intelligence",
+      "adapter": "github",
+      "account": "Physical-Intelligence"
+    },
+    {
+      "team": "NVIDIA",
+      "adapter": "github",
+      "account": "NVlabs"
+    },
+    {
+      "team": "Xiaomi Robotics",
+      "adapter": "models",
+      "account": "XiaomiRobotics"
+    },
+    {
+      "team": "Unitree",
+      "adapter": "models",
+      "account": "unitreerobotics"
+    },
+    {
+      "team": "Horizon Robotics",
+      "adapter": "models",
+      "account": "HorizonRobotics"
+    },
+    {
+      "team": "AgiBot",
+      "adapter": "models",
+      "account": "agibot-world"
+    },
+    {
+      "team": "Hugging Face",
+      "adapter": "feed",
+      "url": "https://huggingface.co/blog/feed.xml"
     }
   ],
   "tracks": {
@@ -271,5 +355,20 @@
       "具身导航与交互仿真平台",
       "https://aihabitat.org/"
     ]
-  ]
+  ],
+  "project_hosts": {
+    "research.nvidia.com": "NVIDIA",
+    "nvidia-isaac.github.io": "NVIDIA",
+    "nvlabs.github.io": "NVIDIA",
+    "robotics.xiaomi.com": "Xiaomi Robotics",
+    "horizonrobotics.github.io": "Horizon Robotics",
+    "galaxygeneralrobotics.github.io": "Galbot",
+    "alibaba-damo-academy.github.io": "Alibaba",
+    "microsoft.github.io": "Microsoft Research",
+    "deepmind.google": "Google DeepMind",
+    "unitreerobotics.github.io": "Unitree",
+    "www.pi.website": "Physical Intelligence",
+    "agibot-world.com": "AgiBot",
+    "x-square-robot.github.io": "X Square Robot"
+  }
 }
