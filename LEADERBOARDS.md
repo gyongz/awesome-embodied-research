@@ -8,7 +8,7 @@
 
 50 项双臂任务，每项在标准和随机化环境各测 100 次。均值取两组成功率的算术平均。一个策略覆盖全部任务。
 
-[官方来源](<https://robotwin-platform.github.io/leaderboard.html>) · 来源更新 2026-12-02 · 最近采集成功 2026-12-16
+[官方来源](<https://robotwin-platform.github.io/leaderboard.html>) · 来源更新 2026-12-02 · 最近采集成功 2026-12-17
 
 | 排名 | 方法 | 提交方 | 条件 | 平均成功率 % | 标准环境 % | 随机环境 % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -51,7 +51,7 @@
 
 50 项双臂任务，每项在标准和随机化环境各测 100 次。均值取两组成功率的算术平均。每个任务单独微调。
 
-[官方来源](<https://robotwin-platform.github.io/leaderboard.html>) · 来源更新 2026-12-02 · 最近采集成功 2026-12-16
+[官方来源](<https://robotwin-platform.github.io/leaderboard.html>) · 来源更新 2026-12-02 · 最近采集成功 2026-12-17
 
 | 排名 | 方法 | 提交方 | 条件 | 平均成功率 % | 标准环境 % | 随机环境 % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -65,11 +65,11 @@
 
 多任务学习榜共 50 项任务。综合分沿用官方 Overall，分项为原子任务、已见组合和未见组合的成功率。
 
-[官方来源](<https://robocasa.ai/leaderboard.html>) · 来源更新 2026-12-15 · 最近采集成功 2026-12-16
+[官方来源](<https://robocasa.ai/leaderboard.html>) · 来源更新 2026-12-17 · 最近采集成功 2026-12-17
 
 | 排名 | 方法 | 提交方 | 条件 | 综合分 | 原子任务 % | 已见组合 % | 未见组合 % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [HexaShell](<https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/HexaShell-1.5_2026_10_31.md>) | HexaFuture | Agent | 72.30 | 84.40 | 70.00 | 61.00 |
+| 1 | [HexaShell](<https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/HexaShell-1.5_2026_10_31.md>) | HexaFuture | Agent | 77.10 | 84.40 | 70.00 | 76.10 |
 | 2 | [Cog-WM LHMM](<https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/Cog-WM-LHMM_2026_11_04.md>) | Cog-WM Team | Agent + WAM | 65.20 | 87.30 | 65.40 | 40.00 |
 | 3 | [Motubrain 2.0](<https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/motubrain2_2026_11_10.md>) | Motubrain team | WAM | 62.10 | 83.50 | 64.80 | 35.20 |
 | 4 | [Axiom-0](<https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/Axiom-0_2026_10_01.md>) | 4Axiom Robotics | VLA | 61.60 | 86.50 | 59.40 | 35.80 |
@@ -98,83 +98,82 @@
 
 仅统计包含 Open 的完整仿真评测。分项展示 Score，成功率单独列出。不混入缺少开放任务的 Agent 赛道。
 
-[官方来源](<https://robodojo-benchmark.com/leaderboard?bench=sim>) · 来源更新 2026-12-15 · 最近采集成功 2026-12-16
+[官方来源](<https://robodojo-benchmark.com/leaderboard?bench=sim>) · 来源更新 2026-12-16 · 最近采集成功 2026-12-17
 
 | 排名 | 方法 | 提交方 | 条件 | 综合分 | 成功率 % | 泛化 | 精度 | 长程 | 记忆 | 开放任务 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | PhysBrain-1.5-VLA-3B | DeepCybo | — | 50.47 | 45.78 | 51.71 | 52.25 | 55.78 | 64.25 | 28.35 |
-| 2 | Logic-S0.5 | LogicOrigin | — | 48.40 | 42.35 | 45.65 | 44.37 | 60.61 | 67.38 | 23.98 |
-| 3 | GigaBrain-0.8-WAM-Preview | GigaAI | — | 45.38 | 39.43 | 53.51 | 42.82 | 52.04 | 55.28 | 23.25 |
-| 4 | WALL-WM-2.0-Preview | X Square Robot | — | 44.80 | 38.51 | 46.01 | 44.70 | 57.58 | 69.68 | 6.02 |
-| 5 | Era0 | RobotEra | — | 43.80 | 38.58 | 47.87 | 43.26 | 50.16 | 57.70 | 20.03 |
-| 6 | WorldScape Policy 2.5-Preview | Manifold AI | — | 42.45 | 36.05 | 42.47 | 44.26 | 44.55 | 62.94 | 18.03 |
-| 7 | Motubrain 2.0 | Motubrain | — | 41.28 | 33.91 | 46.62 | 44.90 | 55.06 | 53.23 | 6.61 |
-| 8 | VPP2 | RobotEra | — | 39.26 | 32.26 | 36.38 | 43.03 | 56.28 | 56.01 | 4.61 |
-| 9 | Bagel-Robotics-1 | Bagel Labs | — | 38.65 | 31.91 | 35.52 | 42.65 | 53.94 | 57.21 | 3.93 |
-| 10 | Era0-Preview | RobotEra | — | 38.63 | 33.52 | 42.55 | 38.23 | 48.98 | 55.17 | 8.21 |
-| 11 | WALL-OSS-1.0-lite | X Square Robot | — | 37.78 | 30.42 | 46.66 | 38.16 | 49.94 | 33.39 | 20.76 |
-| 12 | Awomo-0.5 | Awomo | — | 35.34 | 29.64 | 30.31 | 39.65 | 40.36 | 42.27 | 24.09 |
-| 13 | SANA-Robot | NVIDIA | — | 34.31 | 27.09 | 26.61 | 38.33 | 48.68 | 52.73 | 5.21 |
-| 14 | Simate-beta | Simate | — | 33.95 | 27.96 | 35.09 | 34.35 | 57.84 | 33.33 | 9.12 |
-| 15 | Rex-M1 Preview | FT Lab &amp; VisIncept | — | 33.79 | 27.44 | 34.05 | 32.82 | 46.89 | 48.53 | 6.67 |
-| 16 | HWM-0 Preview | Horizon Robotics | — | 32.81 | 27.17 | 26.99 | 37.60 | 46.02 | 46.91 | 6.55 |
-| 17 | VPP2-Preview | RobotEra | — | 31.40 | 25.62 | 31.34 | 33.75 | 35.31 | 50.78 | 5.83 |
-| 18 | InternW0-Δ | Shanghai AI Lab | — | 30.77 | 23.91 | 30.09 | 31.98 | 46.29 | 34.67 | 10.84 |
-| 19 | Liber-0 Preview | LiberAI | — | 30.74 | 25.52 | 24.99 | 38.28 | 45.98 | 37.77 | 6.68 |
-| 20 | Liber-0 Lite | LiberAI | — | 29.24 | 24.23 | 25.36 | 36.60 | 45.50 | 35.68 | 3.06 |
-| 21 | DM0.5 | Dexmal | — | 24.90 | 19.34 | 15.77 | 24.82 | 33.70 | 47.74 | 2.43 |
-| 22 | Meituan-Robotics-0 | Meituan Robotics | — | 21.68 | 15.73 | 16.30 | 21.24 | 27.07 | 39.52 | 4.28 |
-| 23 | ME-Brain-1.0 | Li Auto Inc. | — | 21.67 | 15.99 | 21.81 | 24.23 | 32.96 | 23.53 | 5.83 |
-| 24 | GalaxeaVLA (G0.5) | Galaxea AI | — | 20.23 | 14.88 | 18.46 | 28.25 | 44.12 | 8.61 | 1.73 |
-| 25 | Xiaomi-Robotics-1 | Xiaomi Robotics | — | 20.07 | 13.93 | 23.54 | 26.69 | 38.39 | 7.81 | 3.94 |
-| 26 | MachEmbodied-U0 | Li Auto Inc. | — | 17.78 | 11.51 | 16.07 | 24.20 | 36.66 | 8.16 | 3.78 |
-| 27 | OpenWAM-α | OpenWAM Team | — | 17.18 | 11.92 | 20.71 | 18.45 | 34.93 | 10.41 | 1.41 |
-| 28 | EWAM | EWAM Team | — | 15.20 | 9.37 | 15.12 | 22.15 | 30.23 | 7.39 | 1.12 |
-| 29 | HWM-CogWAM | Horizon Robotics | — | 14.34 | 10.34 | 12.78 | 20.54 | 27.35 | 8.18 | 2.86 |
-| 30 | Hy-Embodied-0.5-VLA | Tencent Robotics X | — | 13.07 | 8.80 | 11.78 | 13.81 | 25.74 | 13.37 | 0.65 |
-| 31 | KinRT | IIGroup | — | 13.02 | 8.80 | 14.02 | 15.65 | 26.40 | 4.82 | 4.23 |
-| 32 | ResWAM | OPTML | — | 12.67 | 8.87 | 8.12 | 19.03 | 25.78 | 8.93 | 1.48 |
-| 33 | SimpleMemVLA | SimpleMemVLA Team | — | 12.58 | 9.27 | 6.36 | 7.42 | 14.58 | 33.71 | 0.85 |
-| 34 | Spatial Forcing | OpenHelix Robotics | — | 12.38 | 8.04 | 14.12 | 17.32 | 23.26 | 5.43 | 1.78 |
-| 35 | Pi-05 | RoboDojo Team | — | 11.44 | 6.93 | 13.38 | 12.40 | 23.54 | 5.89 | 1.98 |
-| 36 | InternVLA-A1.5 | InternVLA Team | — | 11.15 | 7.14 | 10.35 | 15.23 | 23.80 | 4.93 | 1.43 |
-| 37 | StarVLA-PI\_v3 | StarVLA Team | — | 10.81 | 7.51 | 11.22 | 17.77 | 18.46 | 4.59 | 2.03 |
-| 38 | VLAct | StarVLA Team | — | 10.65 | 7.58 | 9.54 | 20.57 | 20.12 | 0.66 | 2.37 |
-| 39 | X-VLA | RoboDojo Team | — | 10.13 | 6.52 | 10.47 | 18.32 | 16.53 | 4.76 | 0.55 |
-| 40 | MolmoAct2 | MolmoAct2 Team | — | 8.99 | 5.03 | 8.53 | 10.92 | 15.20 | 5.53 | 4.75 |
-| 41 | StarVLA-GR00T | StarVLA Team | — | 8.25 | 4.67 | 7.96 | 9.56 | 16.18 | 5.60 | 1.95 |
-| 42 | StarVLA-OFT | StarVLA Team | — | 8.18 | 4.82 | 7.41 | 16.08 | 14.28 | 1.74 | 1.41 |
-| 43 | X-WAM | X-WAM Team | — | 7.69 | 3.83 | 7.39 | 6.72 | 17.47 | 6.32 | 0.57 |
-| 44 | Xiaomi-Robotics-0 | RoboDojo Team | — | 6.93 | 4.18 | 7.43 | 8.42 | 13.51 | 5.07 | 0.22 |
-| 45 | StarVLA | RoboDojo Team | — | 6.40 | 3.24 | 3.94 | 9.90 | 14.15 | 3.34 | 0.67 |
-| 46 | GigaWorld-Policy-0 | RoboDojo Team | — | 6.20 | 3.27 | 5.34 | 6.15 | 15.51 | 3.46 | 0.54 |
-| 47 | GalaxeaVLA (G0) | RoboDojo Team | — | 5.82 | 2.96 | 4.54 | 8.10 | 12.60 | 3.17 | 0.70 |
-| 48 | LingBot-VLA | RoboDojo Team | — | 5.50 | 2.96 | 6.71 | 5.33 | 10.89 | 3.82 | 0.72 |
-| 49 | EventVLA | SJTU ScaleLab | — | 4.97 | 2.81 | 3.95 | 10.13 | 5.05 | 4.92 | 0.80 |
-| 50 | AHA-WAM | SJTU ScaleLab | — | 4.82 | 2.39 | 5.79 | 5.86 | 8.61 | 2.97 | 0.88 |
-| 51 | ABot-M0 | RoboDojo Team | — | 3.67 | 1.73 | 5.73 | 5.50 | 3.96 | 2.44 | 0.72 |
-| 52 | Fast-WAM | RoboDojo Team | — | 3.48 | 2.03 | 2.33 | 1.96 | 9.14 | 3.55 | 0.42 |
-| 52 | Pi-0 | RoboDojo Team | — | 3.48 | 1.53 | 3.94 | 3.56 | 6.19 | 3.47 | 0.25 |
-| 54 | GROOT-N1.7 | RoboDojo Team | — | 2.85 | 1.31 | 2.16 | 2.54 | 8.30 | 1.06 | 0.18 |
-| 55 | InternVLA-A1 | RoboDojo Team | — | 2.48 | 1.08 | 2.86 | 3.00 | 4.79 | 1.58 | 0.17 |
-| 56 | SmolVLA (Single Task) | RoboDojo Team | — | 1.82 | 0.85 | 1.68 | 2.87 | 1.22 | 3.35 | 0.00 |
-| 57 | LDA-1B | RoboDojo Team | — | 1.66 | 0.54 | 0.81 | 3.33 | 1.98 | 2.11 | 0.08 |
-| 58 | ACT (Single Task) | RoboDojo Team | — | 1.08 | 0.47 | 0.69 | 0.85 | 1.73 | 2.15 | 0.00 |
-| 59 | GO-1 | RoboDojo Team | — | 0.99 | 0.53 | 1.58 | 1.45 | 1.13 | 0.70 | 0.08 |
-| 60 | H-RDT | RoboDojo Team | — | 0.67 | 0.12 | 0.49 | 0.41 | 2.23 | 0.12 | 0.08 |
-| 61 | RDT | RoboDojo Team | — | 0.51 | 0.13 | 0.55 | 0.38 | 1.13 | 0.49 | 0.00 |
-| 62 | DM0 | RoboDojo Team | — | 0.45 | 0.05 | 0.49 | 0.61 | 0.97 | 0.20 | 0.00 |
-| 63 | Dexora-1B | RoboDojo Team | — | 0.38 | 0.02 | 0.49 | 0.49 | 0.82 | 0.12 | 0.01 |
-| 64 | A1 | RoboDojo Team | — | 0.28 | 0.02 | 0.16 | 0.09 | 1.07 | 0.00 | 0.08 |
-| 65 | Spirit v1.5 | RoboDojo Team | — | 0.23 | 0.14 | 0.80 | 0.03 | 0.11 | 0.22 | 0.00 |
-| 66 | TinyVLA | RoboDojo Team | — | 0.22 | 0.07 | 0.03 | 0.05 | 0.67 | 0.11 | 0.25 |
-| 67 | OpenVLA-OFT | RoboDojo Team | — | 0.21 | 0.02 | 0.04 | 0.20 | 0.70 | 0.00 | 0.08 |
+| 2 | GigaBrain-0.8-WAM-Preview | GigaAI | — | 45.38 | 39.43 | 53.51 | 42.82 | 52.04 | 55.28 | 23.25 |
+| 3 | WALL-WM-2.0-Preview | X Square Robot | — | 44.80 | 38.51 | 46.01 | 44.70 | 57.58 | 69.68 | 6.02 |
+| 4 | Era0 | RobotEra | — | 43.80 | 38.58 | 47.87 | 43.26 | 50.16 | 57.70 | 20.03 |
+| 5 | WorldScape Policy 2.5-Preview | Manifold AI | — | 42.45 | 36.05 | 42.47 | 44.26 | 44.55 | 62.94 | 18.03 |
+| 6 | Motubrain 2.0 | Motubrain | — | 41.28 | 33.91 | 46.62 | 44.90 | 55.06 | 53.23 | 6.61 |
+| 7 | VPP2 | RobotEra | — | 39.26 | 32.26 | 36.38 | 43.03 | 56.28 | 56.01 | 4.61 |
+| 8 | Bagel-Robotics-1 | Bagel Labs | — | 38.65 | 31.91 | 35.52 | 42.65 | 53.94 | 57.21 | 3.93 |
+| 9 | Era0-Preview | RobotEra | — | 38.63 | 33.52 | 42.55 | 38.23 | 48.98 | 55.17 | 8.21 |
+| 10 | WALL-OSS-1.0-lite | X Square Robot | — | 37.78 | 30.42 | 46.66 | 38.16 | 49.94 | 33.39 | 20.76 |
+| 11 | Awomo-0.5 | Awomo | — | 35.34 | 29.64 | 30.31 | 39.65 | 40.36 | 42.27 | 24.09 |
+| 12 | SANA-Robot | NVIDIA | — | 34.31 | 27.09 | 26.61 | 38.33 | 48.68 | 52.73 | 5.21 |
+| 13 | Simate-beta | Simate | — | 33.95 | 27.96 | 35.09 | 34.35 | 57.84 | 33.33 | 9.12 |
+| 14 | Rex-M1 Preview | FT Lab &amp; VisIncept | — | 33.79 | 27.44 | 34.05 | 32.82 | 46.89 | 48.53 | 6.67 |
+| 15 | HWM-0 Preview | Horizon Robotics | — | 32.81 | 27.17 | 26.99 | 37.60 | 46.02 | 46.91 | 6.55 |
+| 16 | VPP2-Preview | RobotEra | — | 31.40 | 25.62 | 31.34 | 33.75 | 35.31 | 50.78 | 5.83 |
+| 17 | InternW0-Δ | Shanghai AI Lab | — | 30.77 | 23.91 | 30.09 | 31.98 | 46.29 | 34.67 | 10.84 |
+| 18 | Liber-0 Preview | LiberAI | — | 30.74 | 25.52 | 24.99 | 38.28 | 45.98 | 37.77 | 6.68 |
+| 19 | Liber-0 Lite | LiberAI | — | 29.24 | 24.23 | 25.36 | 36.60 | 45.50 | 35.68 | 3.06 |
+| 20 | DM0.5 | Dexmal | — | 24.90 | 19.34 | 15.77 | 24.82 | 33.70 | 47.74 | 2.43 |
+| 21 | Meituan-Robotics-0 | Meituan Robotics | — | 21.68 | 15.73 | 16.30 | 21.24 | 27.07 | 39.52 | 4.28 |
+| 22 | ME-Brain-1.0 | Li Auto Inc. | — | 21.67 | 15.99 | 21.81 | 24.23 | 32.96 | 23.53 | 5.83 |
+| 23 | GalaxeaVLA (G0.5) | Galaxea AI | — | 20.23 | 14.88 | 18.46 | 28.25 | 44.12 | 8.61 | 1.73 |
+| 24 | Xiaomi-Robotics-1 | Xiaomi Robotics | — | 20.07 | 13.93 | 23.54 | 26.69 | 38.39 | 7.81 | 3.94 |
+| 25 | MachEmbodied-U0 | Li Auto Inc. | — | 17.78 | 11.51 | 16.07 | 24.20 | 36.66 | 8.16 | 3.78 |
+| 26 | OpenWAM-α | OpenWAM Team | — | 17.18 | 11.92 | 20.71 | 18.45 | 34.93 | 10.41 | 1.41 |
+| 27 | EWAM | EWAM Team | — | 15.20 | 9.37 | 15.12 | 22.15 | 30.23 | 7.39 | 1.12 |
+| 28 | HWM-CogWAM | Horizon Robotics | — | 14.34 | 10.34 | 12.78 | 20.54 | 27.35 | 8.18 | 2.86 |
+| 29 | Hy-Embodied-0.5-VLA | Tencent Robotics X | — | 13.07 | 8.80 | 11.78 | 13.81 | 25.74 | 13.37 | 0.65 |
+| 30 | KinRT | IIGroup | — | 13.02 | 8.80 | 14.02 | 15.65 | 26.40 | 4.82 | 4.23 |
+| 31 | ResWAM | OPTML | — | 12.67 | 8.87 | 8.12 | 19.03 | 25.78 | 8.93 | 1.48 |
+| 32 | SimpleMemVLA | SimpleMemVLA Team | — | 12.58 | 9.27 | 6.36 | 7.42 | 14.58 | 33.71 | 0.85 |
+| 33 | Spatial Forcing | OpenHelix Robotics | — | 12.38 | 8.04 | 14.12 | 17.32 | 23.26 | 5.43 | 1.78 |
+| 34 | Pi-05 | RoboDojo Team | — | 11.44 | 6.93 | 13.38 | 12.40 | 23.54 | 5.89 | 1.98 |
+| 35 | InternVLA-A1.5 | InternVLA Team | — | 11.15 | 7.14 | 10.35 | 15.23 | 23.80 | 4.93 | 1.43 |
+| 36 | StarVLA-PI\_v3 | StarVLA Team | — | 10.81 | 7.51 | 11.22 | 17.77 | 18.46 | 4.59 | 2.03 |
+| 37 | VLAct | StarVLA Team | — | 10.65 | 7.58 | 9.54 | 20.57 | 20.12 | 0.66 | 2.37 |
+| 38 | X-VLA | RoboDojo Team | — | 10.13 | 6.52 | 10.47 | 18.32 | 16.53 | 4.76 | 0.55 |
+| 39 | MolmoAct2 | MolmoAct2 Team | — | 8.99 | 5.03 | 8.53 | 10.92 | 15.20 | 5.53 | 4.75 |
+| 40 | StarVLA-GR00T | StarVLA Team | — | 8.25 | 4.67 | 7.96 | 9.56 | 16.18 | 5.60 | 1.95 |
+| 41 | StarVLA-OFT | StarVLA Team | — | 8.18 | 4.82 | 7.41 | 16.08 | 14.28 | 1.74 | 1.41 |
+| 42 | X-WAM | X-WAM Team | — | 7.69 | 3.83 | 7.39 | 6.72 | 17.47 | 6.32 | 0.57 |
+| 43 | Xiaomi-Robotics-0 | RoboDojo Team | — | 6.93 | 4.18 | 7.43 | 8.42 | 13.51 | 5.07 | 0.22 |
+| 44 | StarVLA | RoboDojo Team | — | 6.40 | 3.24 | 3.94 | 9.90 | 14.15 | 3.34 | 0.67 |
+| 45 | GigaWorld-Policy-0 | RoboDojo Team | — | 6.20 | 3.27 | 5.34 | 6.15 | 15.51 | 3.46 | 0.54 |
+| 46 | GalaxeaVLA (G0) | RoboDojo Team | — | 5.82 | 2.96 | 4.54 | 8.10 | 12.60 | 3.17 | 0.70 |
+| 47 | LingBot-VLA | RoboDojo Team | — | 5.50 | 2.96 | 6.71 | 5.33 | 10.89 | 3.82 | 0.72 |
+| 48 | EventVLA | SJTU ScaleLab | — | 4.97 | 2.81 | 3.95 | 10.13 | 5.05 | 4.92 | 0.80 |
+| 49 | AHA-WAM | SJTU ScaleLab | — | 4.82 | 2.39 | 5.79 | 5.86 | 8.61 | 2.97 | 0.88 |
+| 50 | ABot-M0 | RoboDojo Team | — | 3.67 | 1.73 | 5.73 | 5.50 | 3.96 | 2.44 | 0.72 |
+| 51 | Fast-WAM | RoboDojo Team | — | 3.48 | 2.03 | 2.33 | 1.96 | 9.14 | 3.55 | 0.42 |
+| 51 | Pi-0 | RoboDojo Team | — | 3.48 | 1.53 | 3.94 | 3.56 | 6.19 | 3.47 | 0.25 |
+| 53 | GROOT-N1.7 | RoboDojo Team | — | 2.85 | 1.31 | 2.16 | 2.54 | 8.30 | 1.06 | 0.18 |
+| 54 | InternVLA-A1 | RoboDojo Team | — | 2.48 | 1.08 | 2.86 | 3.00 | 4.79 | 1.58 | 0.17 |
+| 55 | SmolVLA (Single Task) | RoboDojo Team | — | 1.82 | 0.85 | 1.68 | 2.87 | 1.22 | 3.35 | 0.00 |
+| 56 | LDA-1B | RoboDojo Team | — | 1.66 | 0.54 | 0.81 | 3.33 | 1.98 | 2.11 | 0.08 |
+| 57 | ACT (Single Task) | RoboDojo Team | — | 1.08 | 0.47 | 0.69 | 0.85 | 1.73 | 2.15 | 0.00 |
+| 58 | GO-1 | RoboDojo Team | — | 0.99 | 0.53 | 1.58 | 1.45 | 1.13 | 0.70 | 0.08 |
+| 59 | H-RDT | RoboDojo Team | — | 0.67 | 0.12 | 0.49 | 0.41 | 2.23 | 0.12 | 0.08 |
+| 60 | RDT | RoboDojo Team | — | 0.51 | 0.13 | 0.55 | 0.38 | 1.13 | 0.49 | 0.00 |
+| 61 | DM0 | RoboDojo Team | — | 0.45 | 0.05 | 0.49 | 0.61 | 0.97 | 0.20 | 0.00 |
+| 62 | Dexora-1B | RoboDojo Team | — | 0.38 | 0.02 | 0.49 | 0.49 | 0.82 | 0.12 | 0.01 |
+| 63 | A1 | RoboDojo Team | — | 0.28 | 0.02 | 0.16 | 0.09 | 1.07 | 0.00 | 0.08 |
+| 64 | Spirit v1.5 | RoboDojo Team | — | 0.23 | 0.14 | 0.80 | 0.03 | 0.11 | 0.22 | 0.00 |
+| 65 | TinyVLA | RoboDojo Team | — | 0.22 | 0.07 | 0.03 | 0.05 | 0.67 | 0.11 | 0.25 |
+| 66 | OpenVLA-OFT | RoboDojo Team | — | 0.21 | 0.02 | 0.04 | 0.20 | 0.70 | 0.00 | 0.08 |
 
 ## RoboDojo · 真机
 
 在三种机械臂上开展实机评测。各机型展示 Score，成功率单独列出。
 
-[官方来源](<https://robodojo-benchmark.com/leaderboard>) · 来源更新 2026-12-15 · 最近采集成功 2026-12-16
+[官方来源](<https://robodojo-benchmark.com/leaderboard>) · 来源更新 2026-12-16 · 最近采集成功 2026-12-17
 
 | 排名 | 方法 | 提交方 | 条件 | 综合分 | 成功率 % | ARX X5 | Piper | Piper X |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

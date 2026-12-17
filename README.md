@@ -10,9 +10,11 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **1,824** | 108 | 65 | 10 | 10 | 5 榜 · 144 条 |
+| **1,887** | 109 | 66 | 10 | 10 | 5 榜 · 143 条 |
 
-**2026-12-16 北京时间**　新增 218 篇论文，其中 10 篇有关联机构，新增 51 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-17 北京时间**　新增 63 篇论文，其中 1 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
+
+> 部分补充来源未完成，详见本页末尾的采集状态。
 
 [![论文检索与中文解读界面示例](assets/search.png)](https://gyongz.github.io/awesome-embodied-research/?q=HWM-0&team=Horizon+Robotics)
 
@@ -36,9 +38,9 @@
 | --- | --- | --- | --- | --- | --- |
 | [RoboTwin 2.0 · 联合训练](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=twin>) | 34 | Noe-0-Preview（自报） | 平均成功率 % | 90.87 | [2026-12-02](<https://robotwin-platform.github.io/leaderboard.html>) |
 | [RoboTwin 2.0 · 单任务微调](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=single>) | 5 | π0 | 平均成功率 % | 31.38 | [2026-12-02](<https://robotwin-platform.github.io/leaderboard.html>) |
-| [RoboCasa365 · 多任务](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=casa>) | 24 | HexaShell | 综合分 | 72.30 | [2026-12-15](<https://robocasa.ai/leaderboard.html>) |
-| [RoboDojo · 仿真](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=sim>) | 67 | PhysBrain-1.5-VLA-3B | 综合分 | 50.47 | [2026-12-15](<https://robodojo-benchmark.com/leaderboard?bench=sim>) |
-| [RoboDojo · 真机](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=real>) | 14 | SLA-Preview | 综合分 | 42.33 | [2026-12-15](<https://robodojo-benchmark.com/leaderboard>) |
+| [RoboCasa365 · 多任务](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=casa>) | 24 | HexaShell | 综合分 | 77.10 | [2026-12-17](<https://robocasa.ai/leaderboard.html>) |
+| [RoboDojo · 仿真](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=sim>) | 66 | PhysBrain-1.5-VLA-3B | 综合分 | 50.47 | [2026-12-16](<https://robodojo-benchmark.com/leaderboard?bench=sim>) |
+| [RoboDojo · 真机](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=real>) | 14 | SLA-Preview | 综合分 | 42.33 | [2026-12-16](<https://robodojo-benchmark.com/leaderboard>) |
 
 [![网页排行榜与分项成绩示例](assets/ranking.png)](https://gyongz.github.io/awesome-embodied-research/?tab=boards)
 
@@ -48,12 +50,12 @@
 
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
+| 2026-12-17 | AgiBot | GitHub 仓库创建 | [X2-PNC](<https://github.com/AgibotTech/X2-PNC>) |
 | 2026-12-16 | Horizon Robotics | 模型仓库创建 | [HWM-0-HandsOn](<https://huggingface.co/HorizonRobotics/HWM-0-HandsOn>) |
 | 2026-12-16 | Horizon Robotics | 模型仓库创建 | [HWM-0-DexJoCo](<https://huggingface.co/HorizonRobotics/HWM-0-DexJoCo>) |
 | 2026-12-16 | Horizon Robotics | 模型仓库创建 | [HWM-0-Bench2Dex](<https://huggingface.co/HorizonRobotics/HWM-0-Bench2Dex>) |
 | 2026-12-16 | AgiBot | GitHub 仓库创建 | [mc-rl](<https://github.com/AgibotTech/mc-rl>) |
 | 2026-12-15 | Hugging Face | 官方动态 | [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](<https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm>) |
-| 2026-12-15 | Horizon Robotics | 模型仓库创建 | [HWM-0-RoboLab](<https://huggingface.co/HorizonRobotics/HWM-0-RoboLab>) |
 
 仓库日期取自 GitHub 和 Hugging Face 的创建时间。正式发布日期以原始公告为准。
 
@@ -61,12 +63,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | [Extending Behavior Foundation Models for Interaction-Aware Humanoid Control](<https://arxiv.org/abs/2612.26057>) | 人形 / 全身控制、世界模型 / 仿真 | [Shanghai AI Lab](<https://arxiv.org/html/2612.26057v1>) | — |
 | 2026-12-15 | [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](<https://arxiv.org/abs/2612.24999>) | 操作 / 灵巧手、机器人基础模型 / VLA、人形 / 全身控制、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://arxiv.org/html/2612.24999v1>) | [关联链接](<https://sage-physicalai.github.io/dexmanip_survey.github.io/>) |
 | 2026-12-15 | [HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](<https://arxiv.org/abs/2612.24933>) | 世界模型 / 仿真、机器人学习 / 数据与评测、机器人基础模型 / VLA、操作 / 灵巧手 | [Horizon Robotics](<https://arxiv.org/html/2612.24933v1>) | — |
 | 2026-12-15 | [Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering](<https://arxiv.org/abs/2612.23627>) | 操作 / 灵巧手、世界模型 / 仿真 | [Google DeepMind](<https://openalex.org/W7252495877>) | — |
 | 2026-12-14 | [SceneFields: Fast Scene Representation for Robotic Manipulation](<https://arxiv.org/abs/2612.23382>) | 操作 / 灵巧手 | [NVIDIA](<https://research.nvidia.com/labs/lpr/scenefields/>) | [关联链接](<https://research.nvidia.com/labs/lpr/scenefields/>) |
 | 2026-12-14 | [Collective Robot Learning through Shared Motor Experience](<https://arxiv.org/abs/2612.22644>) | 机器人学习 / 数据与评测、机器人基础模型 / VLA | [NVIDIA](<https://openalex.org/W7252490762>) | — |
-| 2026-12-14 | [Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction](<https://arxiv.org/abs/2612.22443>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Xiaomi Robotics](<https://openalex.org/W7252414807>) | [关联链接](<https://yanglei18.github.io/COG4D-project/>) · [代码线索](<https://github.com/yanglei18/COG4D>) |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -74,12 +76,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-15 | [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](<https://arxiv.org/abs/2612.25144>) | 操作 / 灵巧手 | — | [关联链接](<https://poke-it-bot.github.io/>) · [代码线索](<https://github.com/curryabalone/PokeBot-Code>) |
-| 2026-12-15 | [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](<https://arxiv.org/abs/2612.25122>) | 具身导航 / 空间推理、操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://scalelab-evolve.github.io/roborsibench.github.io>) |
-| 2026-12-15 | [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](<https://arxiv.org/abs/2612.25045>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | — | [关联链接](<https://navmoments.github.io>) |
-| 2026-12-15 | [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](<https://arxiv.org/abs/2612.24999>) | 操作 / 灵巧手、机器人基础模型 / VLA、人形 / 全身控制、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://arxiv.org/html/2612.24999v1>) | [关联链接](<https://sage-physicalai.github.io/dexmanip_survey.github.io/>) |
-| 2026-12-15 | [Grounding Dexterous World Action Models in Physical Representations](<https://arxiv.org/abs/2612.24998>) | 操作 / 灵巧手、世界模型 / 仿真、机器人基础模型 / VLA | — | — |
-| 2026-12-15 | [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](<https://arxiv.org/abs/2612.24939>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-16 | [Cardea: Learning How Much Robot Policies Should Rely on Imagination](<https://arxiv.org/abs/2612.27229>) | 世界模型 / 仿真 | — | [关联链接](<https://orangesodahub.github.io/Cardea/>) |
+| 2026-12-16 | [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](<https://arxiv.org/abs/2612.27226>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-16 | [You Only Denoise Once: $L\_1$ Fine-Tuning for One-Step Action Prediction in World Action Models](<https://arxiv.org/abs/2612.27170>) | 世界模型 / 仿真 | — | [关联链接](<https://haodong2000.github.io/L1FT>) |
+| 2026-12-16 | [Act to See: Evolving Articulated Memory for Vision-Language Manipulation](<https://arxiv.org/abs/2612.27082>) | 操作 / 灵巧手 | — | [关联链接](<https://lauyihong.github.io/act2see/>) |
+| 2026-12-16 | [Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems](<https://arxiv.org/abs/2612.27056>) | 操作 / 灵巧手 | — | — |
+| 2026-12-16 | [Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations](<https://arxiv.org/abs/2612.27036>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -95,14 +97,14 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 830 |
-| OpenAlex | 成功 | 30 |
+| arXiv | 成功 | 789 |
+| OpenAlex | 成功 | 23 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 7 |
 | Figure 官方动态 | 成功 | 2 |
 | Xiaomi Robotics GitHub | 成功 | 1 |
 | Unitree GitHub | 成功 | 6 |
-| AgiBot GitHub | 成功 | 6 |
+| AgiBot GitHub | 成功 | 7 |
 | Horizon Robotics GitHub | 成功 | 3 |
 | Galbot GitHub | 成功 | 3 |
 | X Square Robot GitHub | 成功 | 6 |
@@ -113,10 +115,10 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | Horizon Robotics Hugging Face | 成功 | 12 |
 | AgiBot Hugging Face | 成功 | 0 |
 | Hugging Face 官方动态 | 成功 | 1 |
-| 官方项目回链 | 成功 | 0 |
+| 官方项目回链 | 部分完成（1 个页面未能读取） | 0 |
 | 论文署名区 | 成功 | 1 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 成功 | 24 |
-| RoboDojo 排行榜 | 成功 | 81 |
+| RoboDojo 排行榜 | 成功 | 80 |
 
 署名和项目回链统计本轮新增核验数。各来源匹配数在去重前统计。自动分类基于标题和摘要，关联链接由论文元数据提取。

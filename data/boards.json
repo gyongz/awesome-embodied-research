@@ -1,7 +1,7 @@
 {
   "RoboTwin": {
-    "checked": "2026-12-16",
-    "success": "2026-12-16",
+    "checked": "2026-12-17",
+    "success": "2026-12-17",
     "state": "ok",
     "boards": [
       {
@@ -503,15 +503,15 @@
     ]
   },
   "RoboCasa": {
-    "checked": "2026-12-16",
-    "success": "2026-12-16",
+    "checked": "2026-12-17",
+    "success": "2026-12-17",
     "state": "ok",
     "boards": [
       {
         "id": "casa",
         "name": "RoboCasa365 · 多任务",
         "source": "https://robocasa.ai/leaderboard.html",
-        "updated": "2026-12-15",
+        "updated": "2026-12-17",
         "protocol": "多任务学习榜共 50 项任务。综合分沿用官方 Overall，分项为原子任务、已见组合和未见组合的成功率。",
         "metrics": [
           "综合分",
@@ -524,10 +524,10 @@
             "name": "HexaShell",
             "team": "HexaFuture",
             "values": [
-              72.3,
+              77.1,
               84.4,
               70.0,
-              61.0
+              76.1
             ],
             "tag": "Agent",
             "note": "",
@@ -837,15 +837,15 @@
     ]
   },
   "RoboDojo": {
-    "checked": "2026-12-16",
-    "success": "2026-12-16",
+    "checked": "2026-12-17",
+    "success": "2026-12-17",
     "state": "ok",
     "boards": [
       {
         "id": "sim",
         "name": "RoboDojo · 仿真",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "protocol": "仅统计包含 Open 的完整仿真评测。分项展示 Score，成功率单独列出。不混入缺少开放任务的 Agent 赛道。",
         "metrics": [
           "综合分",
@@ -868,22 +868,6 @@
               55.78,
               64.25,
               28.35
-            ],
-            "tag": "",
-            "note": "",
-            "url": ""
-          },
-          {
-            "name": "Logic-S0.5",
-            "team": "LogicOrigin",
-            "values": [
-              48.4,
-              42.35,
-              45.65,
-              44.37,
-              60.61,
-              67.38,
-              23.98
             ],
             "tag": "",
             "note": "",
@@ -1935,7 +1919,7 @@
         "id": "real",
         "name": "RoboDojo · 真机",
         "source": "https://robodojo-benchmark.com/leaderboard",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "protocol": "在三种机械臂上开展实机评测。各机型展示 Score，成功率单独列出。",
         "metrics": [
           "综合分",
