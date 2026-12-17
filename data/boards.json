@@ -845,7 +845,7 @@
         "id": "sim",
         "name": "RoboDojo · 仿真",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-        "updated": "2026-12-16",
+        "updated": "2026-12-17",
         "protocol": "仅统计包含 Open 的完整仿真评测。分项展示 Score，成功率单独列出。不混入缺少开放任务的 Agent 赛道。",
         "metrics": [
           "综合分",
@@ -1919,7 +1919,7 @@
         "id": "real",
         "name": "RoboDojo · 真机",
         "source": "https://robodojo-benchmark.com/leaderboard",
-        "updated": "2026-12-16",
+        "updated": "2026-12-17",
         "protocol": "在三种机械臂上开展实机评测。各机型展示 Score，成功率单独列出。",
         "metrics": [
           "综合分",

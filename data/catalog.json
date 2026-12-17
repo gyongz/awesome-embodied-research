@@ -9,7 +9,7 @@
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 23
+      "count": 31
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -76,14 +76,13 @@
       "count": 1
     },
     "官方项目回链": {
-      "state": "partial",
+      "state": "ok",
       "count": 0,
-      "checked": 1,
-      "error": "1 个页面未能读取"
+      "checked": 1
     },
     "论文署名区": {
       "state": "ok",
-      "count": 1,
+      "count": 0,
       "checked": 16
     },
     "RoboTwin 排行榜": {
@@ -1946,7 +1945,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "ByteDance": "https://openalex.org/W7252633054"
+      },
       "links": {
         "关联链接": "https://fffstrong.github.io/Web-VLA/"
       },
@@ -1989,7 +1990,9 @@
         "机器人基础模型 / VLA",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7252632914"
+      },
       "links": {
         "关联链接": "https://ru-arcl.github.io/ADAPT-M/"
       },
@@ -2277,7 +2280,8 @@
         ],
         "version": 1
       },
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-17",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.25689",
@@ -2410,7 +2414,9 @@
         "世界模型 / 仿真",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7252632130"
+      },
       "links": {},
       "source": "arXiv",
       "reading": {
@@ -2569,7 +2575,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7252619404"
+      },
       "links": {
         "关联链接": "https://scalelab-evolve.github.io/roborsibench.github.io"
       },
@@ -2727,7 +2735,8 @@
           "我们展示了Sage-Dexman，一种有物理基础的灵巧操作世界行动模型，共同预测了这些通信的连锁媒介: 视频,3D点点手物体互动，运动定义的手表和机器人动作。"
         ]
       },
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.24939",
@@ -3190,7 +3199,9 @@
         "世界模型 / 仿真",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Tencent": "https://openalex.org/W7252549123"
+      },
       "links": {},
       "mentions": [
         "LIBERO"
@@ -3466,6 +3477,40 @@
         ]
       },
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "arxiv:2612.24503",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2612.24503",
+      "title": "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching",
+      "date": "2026-12-15",
+      "authors": [
+        "Shengyu Guo",
+        "Geshan Xu",
+        "Tongrui Ye",
+        "Jianbo Zhang",
+        "Chunyi Li"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7252618651"
+      },
+      "links": {},
+      "source": "OpenAlex",
+      "reading": {
+        "original": [
+          "Recent advances in Multimodal Large Language Models (MLLMs) have enabled increasingly sophisticated perception, reasoning, and embodied interaction.",
+          "Inspired by developmental psychology, we introduce an operational definition of MLLM self-awareness termed Sensorimotor Agency Matching: the capability to infer both who am I and how do I act by aligning internal intentions with their externally observable consequences."
+        ],
+        "version": 0,
+        "zh": [
+          "多式联运大语言模式(MLLM)最近的进展使得人们能够越来越深入地认识、推理和体现互动。",
+          "在发展心理学的启发下，我们引入了MLLM自我意识的操作定义，称为“感知运动机构匹配”:即能够推断我是谁，以及我如何行动，使内部意图与其外部可见的后果保持一致。"
+        ]
+      },
+      "first_seen": "2026-12-17"
     },
     {
       "id": "arxiv:2612.24500",
@@ -9585,7 +9630,8 @@
           "为此，我们介绍Ego-MINT，接受11,128小时的异式机器人和人类数据培训。"
         ]
       },
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.19876",
@@ -11017,7 +11063,8 @@
           "遵循这些调查结果，我们介绍Lento 1.0，这是在Quen3.8-27B号混凝土Min ARI号水泥上建造的开放重量的RUA，在无RL或真机器人数据的6.6k轨轨迹上，通过纯模拟闭路SFT模拟。"
         ]
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.18550",
@@ -13844,7 +13891,8 @@
           "我们根据我们的知识，首次对加权空间编程进行了研究，以便不断学习VLA操作策略，其中一名语言模范代理直接阅读和编辑网络加权。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16671",
@@ -13879,7 +13927,8 @@
           "为此，我们建议BriLL，一种人类的感知动动动框架，将高度-参考- 差异地区代表与机载绘图结合起来。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16642",
@@ -14174,7 +14223,8 @@
           "具体而言，我们通过因果干预确定和定位关键内部国家，并通过拟议的剩余部分分析(包括剩余预测和剩余清除)恢复各州。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16464",
@@ -14424,7 +14474,8 @@
           "我们引入Chack，这是一种轻量级精细模块，通过一个不同的世界模型，反向对闭路跟踪动态进行反射，来改善人体参考动作的物理可执行性。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16356",
@@ -14565,7 +14616,8 @@
           "我们从成功的轨道上建立假相不一致的样本，以学习联合执行的一致性，同时独立地模拟从因素角度出发的边际偏差。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16277",
@@ -14689,7 +14741,8 @@
           "在人类撤离反应的启发下，我们把一个知识丰富的安全层加到一项行动策略上，同时使名义策略冻结。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16256",
@@ -14730,7 +14783,8 @@
           "我们介绍GeoAliign-WAM，这是一个几何世界行动模型，它把一个事先训练过的视频与机器人基框中的像素结盟点图结合起来。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16244",
@@ -14878,7 +14932,8 @@
           "与只对结果进行过滤不同，严格的程序检查可以防止步态退化，并保持交叉模拟器的转移，而扩散世界行动探险家则加快OOD的发现。"
         ]
       },
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.16165",
@@ -68463,7 +68518,8 @@
           "以此为动力，我们引入了一个新的任务环境，即3D人对机器人的支付能力转移，以解决因不同化体结构造成的配对不当问题。",
           "为了支持这项任务，我们建造了人类机器人买得起数据集(HPAD)，这是第一个大型3D供货基准，其中每个对象都附加了人类前置标签和模拟验证机器人标签。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24178",
@@ -68498,7 +68554,8 @@
       "mentions": [
         "RoboCasa365",
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24155",
@@ -68532,7 +68589,8 @@
           "机器人导航既需要了解现场，也需要有效地适应新的机器人，而目前的方法依赖昂贵的激光雷达传感器、长期测绘和模块化管道。",
           "我们展示BEV-Dive，一种只摄像头的模型，学习鸟眼的可穿行性地图，其不确定性和路径在一个网络中。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24146",
@@ -68564,7 +68622,8 @@
           "为了解决这一问题，我们提出对用于预测机器人故障的VLMs的实证评估。",
           "具体而言，我们评价他们在将局势归类为安全、潜在不安全和不安全方面的表现，以及使用各种计量标准量化的不确定性，并研究不确定性与绩效之间的关系。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24142",

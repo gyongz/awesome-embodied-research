@@ -1,6 +1,6 @@
 # 具身研究日报 · 2026-12-17
 
-新增 63 篇论文，其中 1 篇有关联机构，新增 1 条官方动态。
+新增 64 篇论文，其中 5 篇有关联机构，新增 1 条官方动态。
 
 [按日检索](https://gyongz.github.io/awesome-embodied-research/?tab=daily&day=2026-12-17) · [返回首页](README.md)
 
@@ -15,6 +15,38 @@
 在此工作中，我们提出\\ textbf{ExtendBFM}，这是一个新的培训前框架，将BFM扩展至互动意识人类物种控制。
 
 **方法与创新线索** 我们的方法在移动和互动任务方面都取得了优异的业绩，建立了扩展型FM，作为实现一般用途人体全体控制的一个有希望的步骤。
+
+### [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](<https://arxiv.org/abs/2612.25745>)
+
+2026-12-16 · [ByteDance](<https://openalex.org/W7252633054>) · 机器人基础模型 / VLA · 机器摘译
+
+我们介绍Web-VLA，系统调查第三者富足的网络视频是否为VLA行动前培训提供有效、互补的监督。
+
+**方法与创新线索** 我们建造了一条自动曲线管道，将粗体到细体操作剪辑提取、3D手动估计、质量过滤和分配再抽样结合起来，从1.5M小时的原始视频中进行明确行动监督，以蒸馏85K小时的培训前数据。
+
+### [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](<https://arxiv.org/abs/2612.25728>)
+
+2026-12-16 · [Shanghai AI Lab](<https://openalex.org/W7252632914>) · 操作 / 灵巧手 · 机器摘译
+
+有条件的变式自动编码器(CVAE)行动负责人能够使单行连续生成行动，但在最近的视觉-语言行动系统中，大部分已被扩散、流动匹配或离散式头顶取代。
+
+**方法与创新线索** 我们建议ADAPT-M，是一个CVAE行动负责人，具有适应性，预先预测从可部署的观测得出的潜在统计数据。
+
+### [EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations](<https://arxiv.org/abs/2612.25410>)
+
+2026-12-15 · [Shanghai AI Lab](<https://openalex.org/W7252632130>) · 操作 / 灵巧手 · 机器摘译
+
+我们提出EgoTrack，这是一个两阶段框架，用于学习人类类人 Loco 管理，从以自我为中心的人类演示中学习，但远程操作有限。
+
+**方法与创新线索** 我们使用由此而来的308K事件来预演一个6B参数的世界行动模型，共同预测未来的视频和运动。
+
+### [Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching](<https://arxiv.org/abs/2612.24503>)
+
+2026-12-15 · [Shanghai AI Lab](<https://openalex.org/W7252618651>) · 机器人学习 / 数据与评测 · 机器摘译
+
+多式联运大语言模式(MLLM)最近的进展使得人们能够越来越深入地认识、推理和体现互动。
+
+**方法与创新线索** 在发展心理学的启发下，我们引入了MLLM自我意识的操作定义，称为“感知运动机构匹配”:即能够推断我是谁，以及我如何行动，使内部意图与其外部可见的后果保持一致。
 
 ## 新收录的厂商动态
 
@@ -75,8 +107,8 @@
 | 2026-12-16 | [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](<https://arxiv.org/abs/2612.25825>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-16 | [RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents](<https://arxiv.org/abs/2612.25795>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | — | — |
 | 2026-12-16 | [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++](<https://arxiv.org/abs/2612.25782>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | [关联链接](<https://irmvlab.github.io/fetchbench-leaderboard/>) · [代码线索](<https://github.com/IRMVLab/fetchbench-protocol>) |
-| 2026-12-16 | [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](<https://arxiv.org/abs/2612.25745>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://fffstrong.github.io/Web-VLA/>) |
-| 2026-12-16 | [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](<https://arxiv.org/abs/2612.25728>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | [关联链接](<https://ru-arcl.github.io/ADAPT-M/>) |
+| 2026-12-16 | [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](<https://arxiv.org/abs/2612.25745>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [ByteDance](<https://openalex.org/W7252633054>) | [关联链接](<https://fffstrong.github.io/Web-VLA/>) |
+| 2026-12-16 | [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](<https://arxiv.org/abs/2612.25728>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7252632914>) | [关联链接](<https://ru-arcl.github.io/ADAPT-M/>) |
 | 2026-12-16 | [Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning](<https://arxiv.org/abs/2612.25726>) | 机器人学习 / 数据与评测、世界模型 / 仿真 | — | — |
 | 2026-12-16 | [SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization](<https://arxiv.org/abs/2612.25719>) | 机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/AIGeeksGroup/SurgKit>) · [关联链接](<https://aigeeksgroup.github.io/SurgKit>) |
 | 2026-12-16 | [DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design](<https://arxiv.org/abs/2612.25718>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://ru-arcl.github.io/DesignAgent/>) |
@@ -87,5 +119,6 @@
 | 2026-12-16 | [Surviving the Delay Cliff in Continuous Control RL: When Smooth Open-Loop Smith Prediction Beats Recurrent Policies and Neural Filtering](<https://arxiv.org/abs/2612.25689>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
 | 2026-12-16 | [Comet: Growing Full-Body Motion from Egocentric Observations](<https://arxiv.org/abs/2612.25656>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | [关联链接](<https://research.nvidia.com/labs/dair/comet/>) |
 | 2026-12-15 | [SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation](<https://arxiv.org/abs/2612.25417>) | 操作 / 灵巧手 | — | [关联链接](<https://whiteeurya.github.io/SkillGEM/>) |
-| 2026-12-15 | [EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations](<https://arxiv.org/abs/2612.25410>) | 操作 / 灵巧手、人形 / 全身控制、世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
+| 2026-12-15 | [EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations](<https://arxiv.org/abs/2612.25410>) | 操作 / 灵巧手、人形 / 全身控制、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7252632130>) | — |
 | 2026-12-15 | [RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](<https://arxiv.org/abs/2612.25287>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://ruabench.github.io/>) |
+| 2026-12-15 | [Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching](<https://arxiv.org/abs/2612.24503>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7252618651>) | — |
