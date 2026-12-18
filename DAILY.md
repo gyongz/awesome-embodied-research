@@ -1,6 +1,6 @@
 # 具身研究日报 · 2026-12-18
 
-新增 68 篇论文，其中 0 篇有关联机构，新增 1 条官方动态。
+新增 68 篇论文，其中 0 篇有关联机构，新增 2 条官方动态。
 
 [按日检索](https://gyongz.github.io/awesome-embodied-research/?tab=daily&day=2026-12-18) · [返回首页](README.md)
 
@@ -14,6 +14,7 @@
 
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
+| 2026-12-18 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_pen\_spin](<https://github.com/unitreerobotics/unitree_dex5s_pen_spin>) |
 | 2026-12-15 | AgiBot | 模型仓库创建 | [EgoCraft-4B-Base](<https://huggingface.co/agibot-world/EgoCraft-4B-Base>) |
 
 ## 全部新增论文

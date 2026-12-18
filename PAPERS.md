@@ -1997,6 +1997,7 @@
 
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
+| 2026-12-18 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_pen\_spin](<https://github.com/unitreerobotics/unitree_dex5s_pen_spin>) |
 | 2026-12-17 | AgiBot | GitHub 仓库创建 | [X2-PNC](<https://github.com/AgibotTech/X2-PNC>) |
 | 2026-12-16 | Horizon Robotics | 模型仓库创建 | [HWM-0-HandsOn](<https://huggingface.co/HorizonRobotics/HWM-0-HandsOn>) |
 | 2026-12-16 | Horizon Robotics | 模型仓库创建 | [HWM-0-DexJoCo](<https://huggingface.co/HorizonRobotics/HWM-0-DexJoCo>) |
