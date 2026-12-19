@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **1,956** | 115 | 68 | 10 | 10 | 5 榜 · 143 条 |
+| **1,956** | 116 | 68 | 10 | 10 | 5 榜 · 143 条 |
 
-**2026-12-18 北京时间**　新增 68 篇论文，其中 0 篇有关联机构，新增 2 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-19 北京时间**　新增 0 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
 
 [![论文检索与中文解读界面示例](assets/search.png)](https://gyongz.github.io/awesome-embodied-research/?q=HWM-0&team=Horizon+Robotics)
 
@@ -95,8 +95,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 796 |
-| OpenAlex | 成功 | 30 |
+| arXiv | 成功 | 750 |
+| OpenAlex | 成功 | 28 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 6 |
 | Figure 官方动态 | 成功 | 2 |
@@ -114,7 +114,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | AgiBot Hugging Face | 成功 | 1 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 0 |
+| 论文署名区 | 成功 | 1 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 成功 | 24 |
 | RoboDojo 排行榜 | 成功 | 80 |
