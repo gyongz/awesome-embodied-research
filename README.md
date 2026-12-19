@@ -96,12 +96,12 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 750 |
-| OpenAlex | 成功 | 28 |
+| OpenAlex | 成功 | 27 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 6 |
 | Figure 官方动态 | 成功 | 2 |
 | Xiaomi Robotics GitHub | 成功 | 1 |
-| Unitree GitHub | 成功 | 7 |
+| Unitree GitHub | 成功 | 6 |
 | AgiBot GitHub | 成功 | 7 |
 | Horizon Robotics GitHub | 成功 | 3 |
 | Galbot GitHub | 成功 | 3 |
@@ -114,7 +114,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | AgiBot Hugging Face | 成功 | 1 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 1 |
+| 论文署名区 | 成功 | 0 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 成功 | 24 |
 | RoboDojo 排行榜 | 成功 | 80 |
