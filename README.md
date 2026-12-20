@@ -10,7 +10,7 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **1,956** | 117 | 69 | 10 | 10 | 5 榜 · 143 条 |
+| **1,956** | 123 | 69 | 10 | 10 | 5 榜 · 143 条 |
 
 **2026-12-20 北京时间**　新增 0 篇论文，其中 0 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
 
@@ -61,12 +61,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](<https://arxiv.org/abs/2612.29441>) | 世界模型 / 仿真、操作 / 灵巧手 | [Meta](<https://openalex.org/W7252837757>) | — |
+| 2026-12-17 | [Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](<https://arxiv.org/abs/2612.29337>) | 人形 / 全身控制、世界模型 / 仿真 | [NVIDIA](<https://openalex.org/W7252858405>) | — |
+| 2026-12-17 | [ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation](<https://arxiv.org/abs/2612.28200>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Xiaomi Robotics](<https://openalex.org/W7252937032>) | — |
+| 2026-12-16 | [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](<https://arxiv.org/abs/2612.27226>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Toyota Research Institute](<https://openalex.org/W7252745828>) | — |
+| 2026-12-16 | [Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems](<https://arxiv.org/abs/2612.27056>) | 操作 / 灵巧手 | [NVIDIA](<https://openalex.org/W7252730624>) | — |
 | 2026-12-16 | [Extending Behavior Foundation Models for Interaction-Aware Humanoid Control](<https://arxiv.org/abs/2612.26057>) | 人形 / 全身控制、世界模型 / 仿真 | [Shanghai AI Lab](<https://arxiv.org/html/2612.26057v1>) | — |
-| 2026-12-16 | [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](<https://arxiv.org/abs/2612.25745>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [ByteDance](<https://openalex.org/W7252633054>) | [关联链接](<https://fffstrong.github.io/Web-VLA/>) |
-| 2026-12-16 | [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](<https://arxiv.org/abs/2612.25728>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7252632914>) | [关联链接](<https://ru-arcl.github.io/ADAPT-M/>) |
-| 2026-12-15 | [EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations](<https://arxiv.org/abs/2612.25410>) | 操作 / 灵巧手、人形 / 全身控制、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7252632130>) | — |
-| 2026-12-15 | [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](<https://arxiv.org/abs/2612.25122>) | 具身导航 / 空间推理、操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7252619404>) | [关联链接](<https://scalelab-evolve.github.io/roborsibench.github.io>) |
-| 2026-12-15 | [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](<https://arxiv.org/abs/2612.24999>) | 操作 / 灵巧手、机器人基础模型 / VLA、人形 / 全身控制、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://arxiv.org/html/2612.24999v1>) | [关联链接](<https://sage-physicalai.github.io/dexmanip_survey.github.io/>) |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -74,12 +74,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-17 | [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](<https://arxiv.org/abs/2612.29441>) | 世界模型 / 仿真、操作 / 灵巧手 | — | — |
+| 2026-12-17 | [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](<https://arxiv.org/abs/2612.29441>) | 世界模型 / 仿真、操作 / 灵巧手 | [Meta](<https://openalex.org/W7252837757>) | — |
 | 2026-12-17 | [What Your Policy Cannot See: Robot Data Curation via Observability Estimation](<https://arxiv.org/abs/2612.29411>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
 | 2026-12-17 | [WAMology: What Matters in World Action Modeling](<https://arxiv.org/abs/2612.29375>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
 | 2026-12-17 | [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](<https://arxiv.org/abs/2612.29351>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-17 | [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](<https://arxiv.org/abs/2612.29342>) | 操作 / 灵巧手、世界模型 / 仿真、机器人基础模型 / VLA | — | [关联链接](<https://dagroup-pku.github.io/SwiftWAM/>) · [代码线索](<https://github.com/DAGroup-PKU/SwiftWAM>) |
-| 2026-12-17 | [Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](<https://arxiv.org/abs/2612.29337>) | 人形 / 全身控制、世界模型 / 仿真 | — | — |
+| 2026-12-17 | [Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](<https://arxiv.org/abs/2612.29337>) | 人形 / 全身控制、世界模型 / 仿真 | [NVIDIA](<https://openalex.org/W7252858405>) | — |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -96,7 +96,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 714 |
-| OpenAlex | 成功 | 26 |
+| OpenAlex | 成功 | 32 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 6 |
 | Figure 官方动态 | 成功 | 2 |
