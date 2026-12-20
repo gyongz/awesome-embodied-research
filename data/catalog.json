@@ -1,15 +1,15 @@
 {
-  "arxiv_last_success": "2026-12-19",
-  "as_of": "2026-12-19",
-  "window_start": "2026-12-06",
+  "arxiv_last_success": "2026-12-20",
+  "as_of": "2026-12-20",
+  "window_start": "2026-12-07",
   "sources": {
     "arXiv": {
       "state": "ok",
-      "count": 750
+      "count": 714
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 27
+      "count": 26
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -69,7 +69,7 @@
     },
     "AgiBot Hugging Face": {
       "state": "ok",
-      "count": 1
+      "count": 2
     },
     "Hugging Face 官方动态": {
       "state": "ok",
@@ -82,7 +82,7 @@
     },
     "论文署名区": {
       "state": "ok",
-      "count": 0,
+      "count": 1,
       "checked": 16
     },
     "RoboTwin 排行榜": {
@@ -21964,7 +21964,8 @@
           "我们展示的是Vla-hip，一种单一的HIP推导引擎，它运行了有关该芯片(gfx1151)的Radeon 8060S综合GPU的11个开放策略:SmolVLA, pi0.5, GR00T N1.7, VLA-JEPA, TurboVLA, VLA - Adapter, Xiaomi-Robotics-0和-1, LingBot-VLA-V2, X-VLA，和世界行动模型LingBot-VA。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.13117",
@@ -22075,7 +22076,8 @@
           "首先，我们开发一个紧凑的时间视觉内存，并将历史观察压缩为带有时间编码的视觉标志。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12968",
@@ -22107,7 +22109,8 @@
           "控制器经过训练，在没有蒸馏的情况下结束在一个 GPU 上。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 3
     },
     {
       "id": "arxiv:2612.12927",
@@ -22132,7 +22135,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "NVIDIA": "https://arxiv.org/html/2612.12927v1"
+      },
       "links": {},
       "mentions": [
         "RoboTwin 2.0",
@@ -22150,7 +22155,8 @@
           "基于这一观察，我们建议采用“结构化经验提炼”方法，将搜索经验转换为结构化监督，捕捉各种成功行为及其相对行动价值，以支持循环的VLA自我改进。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12919",
@@ -22364,7 +22370,8 @@
           "首先，我们以变换器XL为基础，让我们的策略关注过去的观察编码，这些编码的条目不是根据先入先出，而是根据其注意力分数进行管理。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12764",
@@ -22403,7 +22410,8 @@
           "该方法结合了中圆线和角动力平衡、脚支制约和手臂互动-冷冻预算，以建立分阶段、可依赖的、可用于静态和动态运动的两手力量。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12760",
@@ -22439,7 +22447,8 @@
           "我们的方针是将调整方向定为一项有目标条件的轴心交替任务，并采用两阶段师生培训模式，以制订关于视觉、触觉感知和自主感知等真实世界感知模式的策略。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12717",
@@ -22692,7 +22701,8 @@
           "在六舍尔的基础上，我们引入了一种有声有色的代理执行手段，通过观察引导的搭配，协调几何工具以及地方的视觉语言动作策略。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12622",
@@ -22765,7 +22775,8 @@
           "我们提议一个由四个学习管道组成的两阶段培训框架。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12606",
@@ -22797,7 +22808,8 @@
           "在初步的三块堆叠中，我们的方法将成功率从25.0%(仅RGB-$=0.5美元)提高到80.0%，优于当前(55.0%)的聚变，以及统一的未来监督(65.0%)。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12589",
@@ -22871,7 +22883,8 @@
           "这是否降低一个真实机器人的能量计算，并计算失败的尝试，是否是一个未决问题 。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12561",
@@ -22905,7 +22918,8 @@
           "我们介绍韩东拳，这是一项契约性比武莫托尔策略，共同预测手和手的行动。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.12448",
@@ -70344,7 +70358,8 @@
       },
       "mentions": [
         "CALVIN"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24816",
@@ -70393,7 +70408,8 @@
       },
       "mentions": [
         "RoboTwin 2.0"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24789",
@@ -70427,7 +70443,8 @@
           "世界动作模型(WAMS)在机器人操作方面显示了很有希望的概括化和数据效率，将行动生成与未来视觉动态预测结合起来。",
           "我们引入了第一个策略自我提炼框架\\textbf{HINT-WAM}，该框架通过事后观察、未来的示范录像，监督行动专家自己取样轨迹，成为WAM本身的保密信息。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24585",
@@ -70471,7 +70488,8 @@
           "以人为中心的人录音远比巧妙的机器人演示便宜，这种演示有望加强培训前培训和直接技能学习，而没有具体任务机器人数据。",
           "然而人类和机器人在形态和运动特征方面却有所不同，因此人类录音缺乏监督机器人策略的共同立场和导动器指令，只提供目标重定的终端效应(EEF)行动。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.24554",
@@ -72361,6 +72379,14 @@
     }
   ],
   "news": [
+    {
+      "team": "AgiBot",
+      "title": "EgoCraft-4B-super-chatton",
+      "date": "2026-12-19",
+      "kind": "模型仓库创建",
+      "url": "https://huggingface.co/agibot-world/EgoCraft-4B-super-chatton",
+      "first_seen": "2026-12-20"
+    },
     {
       "team": "Unitree",
       "title": "unitree_dex5s_pen_spin",

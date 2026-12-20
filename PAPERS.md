@@ -133,7 +133,7 @@
 | 2026-12-08 | [PhysGuide: Steering Robotic Actions through Active Physical Perception](<https://arxiv.org/abs/2612.13239>) | 机器人基础模型 / VLA、操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
 | 2026-12-08 | [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](<https://arxiv.org/abs/2612.13120>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
 | 2026-12-08 | [PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience](<https://arxiv.org/abs/2612.13002>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://linshey.com/pivot/>) |
-| 2026-12-08 | [Structured Experience Distillation for VLA Self-Improvement](<https://arxiv.org/abs/2612.12927>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-08 | [Structured Experience Distillation for VLA Self-Improvement](<https://arxiv.org/abs/2612.12927>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [NVIDIA](<https://arxiv.org/html/2612.12927v1>) | — |
 | 2026-12-08 | [PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies](<https://arxiv.org/abs/2612.12919>) | 机器人基础模型 / VLA、操作 / 灵巧手、具身导航 / 空间推理、机器人学习 / 数据与评测 | — | — |
 | 2026-12-08 | [Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews](<https://arxiv.org/abs/2612.12911>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
 | 2026-12-08 | [PhaseTex: Phase-Guided Multi-View Texture Attacks on Vision-Language-Action Models](<https://arxiv.org/abs/2612.12638>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
@@ -1997,6 +1997,7 @@
 
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
+| 2026-12-19 | AgiBot | 模型仓库创建 | [EgoCraft-4B-super-chatton](<https://huggingface.co/agibot-world/EgoCraft-4B-super-chatton>) |
 | 2026-12-18 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_pen\_spin](<https://github.com/unitreerobotics/unitree_dex5s_pen_spin>) |
 | 2026-12-17 | AgiBot | GitHub 仓库创建 | [X2-PNC](<https://github.com/AgibotTech/X2-PNC>) |
 | 2026-12-16 | Horizon Robotics | 模型仓库创建 | [HWM-0-HandsOn](<https://huggingface.co/HorizonRobotics/HWM-0-HandsOn>) |

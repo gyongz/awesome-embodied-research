@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **1,956** | 116 | 68 | 10 | 10 | 5 榜 · 143 条 |
+| **1,956** | 117 | 69 | 10 | 10 | 5 榜 · 143 条 |
 
-**2026-12-19 北京时间**　新增 0 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-20 北京时间**　新增 0 篇论文，其中 0 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
 
 [![论文检索与中文解读界面示例](assets/search.png)](https://gyongz.github.io/awesome-embodied-research/?q=HWM-0&team=Horizon+Robotics)
 
@@ -48,12 +48,12 @@
 
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
+| 2026-12-19 | AgiBot | 模型仓库创建 | [EgoCraft-4B-super-chatton](<https://huggingface.co/agibot-world/EgoCraft-4B-super-chatton>) |
 | 2026-12-18 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_pen\_spin](<https://github.com/unitreerobotics/unitree_dex5s_pen_spin>) |
 | 2026-12-17 | AgiBot | GitHub 仓库创建 | [X2-PNC](<https://github.com/AgibotTech/X2-PNC>) |
 | 2026-12-16 | Horizon Robotics | 模型仓库创建 | [HWM-0-HandsOn](<https://huggingface.co/HorizonRobotics/HWM-0-HandsOn>) |
 | 2026-12-16 | Horizon Robotics | 模型仓库创建 | [HWM-0-DexJoCo](<https://huggingface.co/HorizonRobotics/HWM-0-DexJoCo>) |
 | 2026-12-16 | Horizon Robotics | 模型仓库创建 | [HWM-0-Bench2Dex](<https://huggingface.co/HorizonRobotics/HWM-0-Bench2Dex>) |
-| 2026-12-16 | AgiBot | GitHub 仓库创建 | [mc-rl](<https://github.com/AgibotTech/mc-rl>) |
 
 仓库日期取自 GitHub 和 Hugging Face 的创建时间。正式发布日期以原始公告为准。
 
@@ -95,8 +95,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 750 |
-| OpenAlex | 成功 | 27 |
+| arXiv | 成功 | 714 |
+| OpenAlex | 成功 | 26 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 6 |
 | Figure 官方动态 | 成功 | 2 |
@@ -111,10 +111,10 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | Xiaomi Robotics Hugging Face | 成功 | 5 |
 | Unitree Hugging Face | 成功 | 3 |
 | Horizon Robotics Hugging Face | 成功 | 12 |
-| AgiBot Hugging Face | 成功 | 1 |
+| AgiBot Hugging Face | 成功 | 2 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 0 |
+| 论文署名区 | 成功 | 1 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 成功 | 24 |
 | RoboDojo 排行榜 | 成功 | 80 |
