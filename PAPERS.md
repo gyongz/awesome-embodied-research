@@ -503,9 +503,9 @@
 | 2026-12-18 | [AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles](<https://arxiv.org/abs/2612.30173>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-18 | [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](<https://arxiv.org/abs/2612.30130>) | 操作 / 灵巧手 | — | [关联链接](<https://gulucaptain.github.io/DexSkydive/>) |
 | 2026-12-18 | [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](<https://arxiv.org/abs/2612.29980>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
-| 2026-12-18 | [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](<https://arxiv.org/abs/2612.29886>) | 操作 / 灵巧手、世界模型 / 仿真 | — | — |
+| 2026-12-18 | [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](<https://arxiv.org/abs/2612.29886>) | 操作 / 灵巧手、世界模型 / 仿真 | [Xiaomi Robotics](<https://openalex.org/W7253787497>) | — |
 | 2026-12-17 | [Admissible Over Winning: Rational Reactive Synthesis in Robotics](<https://arxiv.org/abs/2612.29641>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
-| 2026-12-17 | [SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation](<https://arxiv.org/abs/2612.29622>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-17 | [SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation](<https://arxiv.org/abs/2612.29622>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7253787159>) | — |
 | 2026-12-17 | [Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation](<https://arxiv.org/abs/2612.29549>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-17 | [Hyper-Dynamic Robot Manipulation](<https://arxiv.org/abs/2612.29536>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | [关联链接](<https://exodyn-robot.github.io/>) |
 | 2026-12-17 | [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](<https://arxiv.org/abs/2612.29342>) | 操作 / 灵巧手、世界模型 / 仿真、机器人基础模型 / VLA | — | [关联链接](<https://dagroup-pku.github.io/SwiftWAM/>) · [代码线索](<https://github.com/DAGroup-PKU/SwiftWAM>) |
@@ -2066,6 +2066,7 @@
 
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
+| 2026-12-21 | AgiBot | GitHub 仓库创建 | [x2-interaction-robot](<https://github.com/AgibotTech/x2-interaction-robot>) |
 | 2026-12-19 | AgiBot | 模型仓库创建 | [EgoCraft-4B-super-chatton](<https://huggingface.co/agibot-world/EgoCraft-4B-super-chatton>) |
 | 2026-12-18 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_pen\_spin](<https://github.com/unitreerobotics/unitree_dex5s_pen_spin>) |
 | 2026-12-17 | AgiBot | GitHub 仓库创建 | [X2-PNC](<https://github.com/AgibotTech/X2-PNC>) |

@@ -1,15 +1,15 @@
 {
-  "arxiv_last_success": "2026-12-21",
-  "as_of": "2026-12-21",
-  "window_start": "2026-12-08",
+  "arxiv_last_success": "2026-12-22",
+  "as_of": "2026-12-22",
+  "window_start": "2026-12-09",
   "sources": {
     "arXiv": {
       "state": "ok",
-      "count": 700
+      "count": 627
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 27
+      "count": 29
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -33,7 +33,7 @@
     },
     "AgiBot GitHub": {
       "state": "ok",
-      "count": 7
+      "count": 8
     },
     "Horizon Robotics GitHub": {
       "state": "ok",
@@ -82,7 +82,7 @@
     },
     "论文署名区": {
       "state": "ok",
-      "count": 2,
+      "count": 0,
       "checked": 16
     },
     "RoboTwin 排行榜": {
@@ -95,7 +95,7 @@
     },
     "RoboDojo 排行榜": {
       "state": "ok",
-      "count": 80
+      "count": 81
     }
   },
   "papers": [
@@ -1784,7 +1784,8 @@
           "基于这一意见，我们提议进行核查。"
         ]
       },
-      "first_seen": "2026-12-21"
+      "first_seen": "2026-12-21",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.30130",
@@ -1859,7 +1860,8 @@
           "我们研究如何将这一优势分为两个变式，即 \" DECPC-Aware策略信贷 \" (DCPC)等步骤。"
         ]
       },
-      "first_seen": "2026-12-21"
+      "first_seen": "2026-12-21",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.30082",
@@ -1968,7 +1970,8 @@
           "为了在保持事先训练前行为的同时，使接触依赖性适应，我们引入了触摸式监督，根据与无接触参考值的触觉偏差以及有条件流动匹配和终点重建目标，将基本策略行动和专家演示相互连接。"
         ]
       },
-      "first_seen": "2026-12-21"
+      "first_seen": "2026-12-21",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.29980",
@@ -2009,7 +2012,8 @@
           "我们的主要见解是，组成会降低多样性的成本:随着图书馆的成长，新的复杂任务将重新利用现有技能和积累的检查，需要减少新代码和批评。"
         ]
       },
-      "first_seen": "2026-12-21"
+      "first_seen": "2026-12-21",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.29957",
@@ -2103,7 +2107,9 @@
         "操作 / 灵巧手",
         "世界模型 / 仿真"
       ],
-      "teams": {},
+      "teams": {
+        "Xiaomi Robotics": "https://openalex.org/W7253787497"
+      },
       "links": {},
       "mentions": [
         "LIBERO"
@@ -2151,7 +2157,8 @@
         ],
         "version": 1
       },
-      "first_seen": "2026-12-21"
+      "first_seen": "2026-12-21",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.29867",
@@ -2190,7 +2197,8 @@
           "近期高效的WAMs在单次通过中计算视频特征，但迭代动作取样仍然在潜伏状态中占主导地位，取样动作一步就将RoboTwin 2.0的成功率从93.1%降至68.9%。"
         ]
       },
-      "first_seen": "2026-12-21"
+      "first_seen": "2026-12-21",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.29852",
@@ -2343,7 +2351,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "NVIDIA": "https://openalex.org/W7253787159"
+      },
       "links": {},
       "source": "arXiv",
       "reading": {
@@ -2396,7 +2406,8 @@
           "我们使用已确定的启动器配置图进行离线策略调整，我们研究哪些动态错误对闭路控制很重要。"
         ]
       },
-      "first_seen": "2026-12-21"
+      "first_seen": "2026-12-21",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.29585",
@@ -2504,7 +2515,8 @@
           "我们引入了STAGE-WAM，这是一种等级式的基因重现方法，利用当地的策略和世界模型培训结构。"
         ]
       },
-      "first_seen": "2026-12-21"
+      "first_seen": "2026-12-21",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.29536",
@@ -3572,7 +3584,11 @@
           "To optimise the time horizon explicitly, we propose Time-Optimal MPPI (TO-MPPI), a flexible extension to existing MPPI methods that introduces only one additional continuous decision variable.",
           "By jointly sampling the control sequence and the prediction timestep, TO-MPPI allows rollouts within the same update to span different time horizons while keeping the number of prediction steps fixed."
         ],
-        "version": 1
+        "version": 1,
+        "zh": [
+          "为了明确优化时间范围，我们提议灵活延长现有的移动电话伙伴关系伙伴关系倡议方法，只增加一个连续的决定变量，以优化时间范围。",
+          "通过对控制序列和预测时间步骤进行联合取样，到MPPI允许在同一更新中推出不同的时间范围，同时固定预测步骤的数目。"
+        ]
       },
       "first_seen": "2026-12-18"
     },
@@ -3795,7 +3811,11 @@
           "To address these limitations, we propose Graph2Act-VLA, a VLA model that learns object-centric stage goals to guide coarse-to-fine action generation.",
           "Specifically, we represent each stage goal as a Subgoal Object-State Graph, where nodes encode target object positions and edges capture pairwise spatial relations, providing a compact representation of desired object configurations without reconstructing entire target scenes."
         ],
-        "version": 1
+        "version": 1,
+        "zh": [
+          "为了克服这些限制，我们建议采用图2Act-VLA，这是一个VLA模型，学习以物体为中心的阶段目标，指导粗略到精准的行动一代。",
+          "具体地说，我们作为次级目标目标状态图代表每个阶段的目标，其中节点编码目标目标方位和边缘可捕捉对称空间关系，提供所期望的物体配置的缩略语，而不重建整个目标场景。"
+        ]
       },
       "first_seen": "2026-12-18",
       "author_check_version": 1
@@ -5322,7 +5342,11 @@
           "As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of autonomy.",
           "We propose Safety Handshakes, a dual hierarchical architecture that augments an agentic autonomy stack with a parallel hierarchy of safety guardians coordinating through executable, versioned assume--guarantee protocols."
         ],
-        "version": 1
+        "version": 1,
+        "zh": [
+          "随着代理化系统能力的增长，随着决策涉及不同层次的自治，确保安全变得越来越困难。",
+          "我们提议安全握手，这是一种双层结构，增加代理自主，由平行的安全监护人等级平行协调通过执行，版本的假设 - 保障协议。"
+        ]
       },
       "first_seen": "2026-12-17"
     },
@@ -23864,7 +23888,8 @@
           "一位当地行动专家与当前视觉和自觉投入相结合，产生行动。"
         ]
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.13404",
@@ -27250,7 +27275,8 @@
           "为加强以自我中心为中心看待整个身体空间环境，我们引入了身体自主的跨视力协调，这种嵌入使整个身体成为与身体有关的场景特征的视觉查询。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.10919",
@@ -27467,7 +27493,8 @@
           "为了评价任务的获得和概括，我们采用了一个以九项长视距家务任务为基础的房间规模实际机器人基准。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.10702",
@@ -27502,7 +27529,8 @@
           "我们向EMBODY展示了第一种方法来产生物理上合理、 体型超强的全体超导调节人类的硬体和直立物体仅从以自我为中心的视频中学习。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.10647",
@@ -72311,7 +72339,8 @@
       },
       "mentions": [
         "CALVIN"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.25232",
@@ -72341,7 +72370,8 @@
           "Ferofluid是含有磁纳米粒子的液体，通过外部磁场进行形状控制。",
           "在这里，我们使用深层模型强化学习来控制这些瞬时形状。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.25215",
@@ -72381,7 +72411,8 @@
           "我们介绍ROAM(开放世界的机器人自主机动)，这个系统使腿部机器人能够在复杂的高山和城市环境中进行公里级导航。",
           "ROAM将世界对视觉语言模型的知识(VLM)与通过强化学习模拟学习学到的强有力的移动和地方规划策略相结合，后者是事先接受过互联网数据培训的。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.25199",
@@ -72416,7 +72447,8 @@
           "我们提议VG-Sterer，将成功分布式推出的细微动作转换为物体-关系距离对方，来纠正现有策略。 我们建议VG-Steer。",
           "VG-Steer利用对大视觉模型和视觉语言模型推理的语义理解，这些推理将任务相关实体的对子及其目标-关系距离预测合并成一个单一定制的视觉-几何指导信号。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.25179",
@@ -74897,6 +74929,14 @@
     }
   ],
   "news": [
+    {
+      "team": "AgiBot",
+      "title": "x2-interaction-robot",
+      "date": "2026-12-21",
+      "kind": "GitHub 仓库创建",
+      "url": "https://github.com/AgibotTech/x2-interaction-robot",
+      "first_seen": "2026-12-22"
+    },
     {
       "team": "AgiBot",
       "title": "EgoCraft-4B-super-chatton",
