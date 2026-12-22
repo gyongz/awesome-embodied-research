@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,025** | 127 | 70 | 10 | 10 | 5 榜 · 144 条 |
+| **2,116** | 130 | 70 | 10 | 10 | 5 榜 · 144 条 |
 
-**2026-12-22 北京时间**　新增 0 篇论文，其中 0 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-22 北京时间**　新增 91 篇论文，其中 3 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
 
 [![论文检索与中文解读界面示例](assets/search.png)](https://gyongz.github.io/awesome-embodied-research/?q=HWM-0&team=Horizon+Robotics)
 
@@ -61,12 +61,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | [Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion](<https://arxiv.org/abs/2612.33213>) | 人形 / 全身控制、机器人学习 / 数据与评测 | [Unitree](<https://arxiv.org/html/2612.33213v1>) | — |
+| 2026-12-20 | [TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation](<https://arxiv.org/abs/2612.32937>) | 机器人基础模型 / VLA、操作 / 灵巧手 | [ByteDance Seed](<https://arxiv.org/html/2612.32937v1>)、[Microsoft Research](<https://arxiv.org/html/2612.32937v1>) | — |
+| 2026-12-19 | [Act by Drawing: Robot Actions as Pixels for World Action Models](<https://arxiv.org/abs/2612.32223>) | 世界模型 / 仿真、机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [Galbot](<https://arxiv.org/html/2612.32223v1>) | — |
 | 2026-12-18 | [NaviWAM: Coupled World-Action Prediction for Embodied Navigation](<https://arxiv.org/abs/2612.30565>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Galbot](<https://arxiv.org/html/2612.30565v1>) | — |
 | 2026-12-18 | [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](<https://arxiv.org/abs/2612.29886>) | 操作 / 灵巧手、世界模型 / 仿真 | [Xiaomi Robotics](<https://openalex.org/W7253787497>) | — |
 | 2026-12-17 | [SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation](<https://arxiv.org/abs/2612.29622>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7253787159>) | — |
-| 2026-12-17 | [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](<https://arxiv.org/abs/2612.29441>) | 世界模型 / 仿真、操作 / 灵巧手 | [Meta](<https://openalex.org/W7252837757>) | — |
-| 2026-12-17 | [Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](<https://arxiv.org/abs/2612.29337>) | 人形 / 全身控制、世界模型 / 仿真 | [NVIDIA](<https://openalex.org/W7252858405>) | — |
-| 2026-12-17 | [ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation](<https://arxiv.org/abs/2612.28200>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Xiaomi Robotics](<https://openalex.org/W7252937032>) | — |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -74,12 +74,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-18 | [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](<https://arxiv.org/abs/2612.31359>) | 操作 / 灵巧手、人形 / 全身控制、世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
-| 2026-12-18 | [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](<https://arxiv.org/abs/2612.31345>) | 操作 / 灵巧手 | — | [关联链接](<https://auro-rua.github.io/>) |
-| 2026-12-18 | [Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds](<https://arxiv.org/abs/2612.31283>) | 机器人学习 / 数据与评测 | — | — |
-| 2026-12-18 | [Refusal Does Not Reliably Generalize When Models Are Embodied](<https://arxiv.org/abs/2612.31228>) | 机器人基础模型 / VLA | — | — |
-| 2026-12-18 | [GFC: Geometry-First Corruption for Generative Imitation Learning](<https://arxiv.org/abs/2612.31145>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
-| 2026-12-18 | [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](<https://arxiv.org/abs/2612.31068>) | 操作 / 灵巧手 | — | — |
+| 2026-12-21 | [Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence](<https://arxiv.org/abs/2612.34257>) | 世界模型 / 仿真、机器人学习 / 数据与评测、机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
+| 2026-12-21 | [A Recursive Self-Improving Harness for Training-Free Generalist Navigation](<https://arxiv.org/abs/2612.34244>) | 具身导航 / 空间推理 | — | — |
+| 2026-12-21 | [Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction](<https://arxiv.org/abs/2612.34237>) | 操作 / 灵巧手、人形 / 全身控制 | — | — |
+| 2026-12-21 | [VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference](<https://arxiv.org/abs/2612.34230>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
+| 2026-12-21 | [Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery](<https://arxiv.org/abs/2612.34207>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
+| 2026-12-21 | [Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots](<https://arxiv.org/abs/2612.34182>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -95,7 +95,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 627 |
+| arXiv | 成功 | 717 |
 | OpenAlex | 成功 | 29 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 6 |
@@ -114,7 +114,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | AgiBot Hugging Face | 成功 | 2 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 0 |
+| 论文署名区 | 成功 | 3 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 成功 | 24 |
 | RoboDojo 排行榜 | 成功 | 81 |
