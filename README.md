@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,116** | 130 | 70 | 10 | 10 | 5 榜 · 144 条 |
+| **2,170** | 132 | 70 | 10 | 10 | 5 榜 · 144 条 |
 
-**2026-12-22 北京时间**　新增 91 篇论文，其中 3 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-22 北京时间**　新增 145 篇论文，其中 5 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
 
 [![论文检索与中文解读界面示例](assets/search.png)](https://gyongz.github.io/awesome-embodied-research/?q=HWM-0&team=Horizon+Robotics)
 
@@ -61,12 +61,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-21 | [HoloAgent-1 Technical Report](<https://arxiv.org/abs/2612.35204>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Horizon Robotics](<https://arxiv.org/html/2612.35204v1>) | — |
 | 2026-12-20 | [Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion](<https://arxiv.org/abs/2612.33213>) | 人形 / 全身控制、机器人学习 / 数据与评测 | [Unitree](<https://arxiv.org/html/2612.33213v1>) | — |
 | 2026-12-20 | [TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation](<https://arxiv.org/abs/2612.32937>) | 机器人基础模型 / VLA、操作 / 灵巧手 | [ByteDance Seed](<https://arxiv.org/html/2612.32937v1>)、[Microsoft Research](<https://arxiv.org/html/2612.32937v1>) | — |
 | 2026-12-19 | [Act by Drawing: Robot Actions as Pixels for World Action Models](<https://arxiv.org/abs/2612.32223>) | 世界模型 / 仿真、机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [Galbot](<https://arxiv.org/html/2612.32223v1>) | — |
+| 2026-12-19 | [Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation](<https://arxiv.org/abs/2612.32184>) | 机器人基础模型 / VLA | [Tencent](<https://openalex.org/W7253927470>) | — |
 | 2026-12-18 | [NaviWAM: Coupled World-Action Prediction for Embodied Navigation](<https://arxiv.org/abs/2612.30565>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Galbot](<https://arxiv.org/html/2612.30565v1>) | — |
-| 2026-12-18 | [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](<https://arxiv.org/abs/2612.29886>) | 操作 / 灵巧手、世界模型 / 仿真 | [Xiaomi Robotics](<https://openalex.org/W7253787497>) | — |
-| 2026-12-17 | [SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation](<https://arxiv.org/abs/2612.29622>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7253787159>) | — |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -74,12 +74,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-21 | [Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence](<https://arxiv.org/abs/2612.34257>) | 世界模型 / 仿真、机器人学习 / 数据与评测、机器人基础模型 / VLA、操作 / 灵巧手 | — | — |
-| 2026-12-21 | [A Recursive Self-Improving Harness for Training-Free Generalist Navigation](<https://arxiv.org/abs/2612.34244>) | 具身导航 / 空间推理 | — | — |
-| 2026-12-21 | [Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction](<https://arxiv.org/abs/2612.34237>) | 操作 / 灵巧手、人形 / 全身控制 | — | — |
-| 2026-12-21 | [VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference](<https://arxiv.org/abs/2612.34230>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
-| 2026-12-21 | [Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery](<https://arxiv.org/abs/2612.34207>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
-| 2026-12-21 | [Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots](<https://arxiv.org/abs/2612.34182>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
+| 2026-12-21 | [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](<https://arxiv.org/abs/2612.35514>) | 人形 / 全身控制、操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://simon-agentic-humanoid.github.io/>) |
+| 2026-12-21 | [Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty](<https://arxiv.org/abs/2612.35510>) | 操作 / 灵巧手 | — | — |
+| 2026-12-21 | [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](<https://arxiv.org/abs/2612.35449>) | 机器人基础模型 / VLA、操作 / 灵巧手、世界模型 / 仿真 | — | [关联链接](<https://dexwla.github.io>) |
+| 2026-12-21 | [Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies](<https://arxiv.org/abs/2612.35371>) | 操作 / 灵巧手 | — | — |
+| 2026-12-21 | [CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation](<https://arxiv.org/abs/2612.35354>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | [关联链接](<https://colm-humanoid.github.io/>) |
+| 2026-12-21 | [RoboVIF: Do Robots Follow What They Are Shown?](<https://arxiv.org/abs/2612.35352>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://robovif.github.io>) |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -95,8 +95,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 717 |
-| OpenAlex | 成功 | 29 |
+| arXiv | 成功 | 770 |
+| OpenAlex | 成功 | 30 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 6 |
 | Figure 官方动态 | 成功 | 2 |
@@ -114,7 +114,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | AgiBot Hugging Face | 成功 | 2 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 3 |
+| 论文署名区 | 成功 | 1 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 成功 | 24 |
 | RoboDojo 排行榜 | 成功 | 81 |
