@@ -10,9 +10,11 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,170** | 132 | 70 | 10 | 10 | 5 榜 · 144 条 |
+| **2,170** | 133 | 70 | 10 | 10 | 5 榜 · 144 条 |
 
-**2026-12-22 北京时间**　新增 145 篇论文，其中 5 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-23 北京时间**　新增 0 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+
+> **arXiv 采集未完成**，已保留历史论文，下一轮将自动补采。
 
 [![论文检索与中文解读界面示例](assets/search.png)](https://gyongz.github.io/awesome-embodied-research/?q=HWM-0&team=Horizon+Robotics)
 
@@ -62,11 +64,11 @@
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
 | 2026-12-21 | [HoloAgent-1 Technical Report](<https://arxiv.org/abs/2612.35204>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Horizon Robotics](<https://arxiv.org/html/2612.35204v1>) | — |
+| 2026-12-21 | [PLATO: A Unified World-State Representation for VLA Perception and Prediction](<https://arxiv.org/abs/2612.34276>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [X Square Robot](<https://arxiv.org/html/2612.34276v1>) | — |
 | 2026-12-20 | [Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion](<https://arxiv.org/abs/2612.33213>) | 人形 / 全身控制、机器人学习 / 数据与评测 | [Unitree](<https://arxiv.org/html/2612.33213v1>) | — |
 | 2026-12-20 | [TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation](<https://arxiv.org/abs/2612.32937>) | 机器人基础模型 / VLA、操作 / 灵巧手 | [ByteDance Seed](<https://arxiv.org/html/2612.32937v1>)、[Microsoft Research](<https://arxiv.org/html/2612.32937v1>) | — |
 | 2026-12-19 | [Act by Drawing: Robot Actions as Pixels for World Action Models](<https://arxiv.org/abs/2612.32223>) | 世界模型 / 仿真、机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [Galbot](<https://arxiv.org/html/2612.32223v1>) | — |
 | 2026-12-19 | [Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation](<https://arxiv.org/abs/2612.32184>) | 机器人基础模型 / VLA | [Tencent](<https://openalex.org/W7253927470>) | — |
-| 2026-12-18 | [NaviWAM: Coupled World-Action Prediction for Embodied Navigation](<https://arxiv.org/abs/2612.30565>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Galbot](<https://arxiv.org/html/2612.30565v1>) | — |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -95,11 +97,11 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 770 |
-| OpenAlex | 成功 | 30 |
+| arXiv | 失败（HTTP 429） | 0 |
+| OpenAlex | 成功 | 27 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 6 |
-| Figure 官方动态 | 成功 | 2 |
+| Figure 官方动态 | 成功 | 1 |
 | Xiaomi Robotics GitHub | 成功 | 1 |
 | Unitree GitHub | 成功 | 6 |
 | AgiBot GitHub | 成功 | 8 |

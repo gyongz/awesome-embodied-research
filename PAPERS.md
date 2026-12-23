@@ -17,7 +17,7 @@
 | 2026-12-21 | [QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment](<https://arxiv.org/abs/2612.34418>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | [关联链接](<https://linzheyu1298.github.io/QH_Align_Project_Page/>) |
 | 2026-12-21 | [AfterImage: Object-Grounded Attention for Vision-Language-Action Policies](<https://arxiv.org/abs/2612.34384>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | [关联链接](<https://cyanhaze.github.io/projects/AfterImage/>) |
 | 2026-12-21 | [StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models](<https://arxiv.org/abs/2612.34336>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/peacelwh/StateVLA>) |
-| 2026-12-21 | [PLATO: A Unified World-State Representation for VLA Perception and Prediction](<https://arxiv.org/abs/2612.34276>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-21 | [PLATO: A Unified World-State Representation for VLA Perception and Prediction](<https://arxiv.org/abs/2612.34276>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [X Square Robot](<https://arxiv.org/html/2612.34276v1>) | — |
 | 2026-12-21 | [VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference](<https://arxiv.org/abs/2612.34230>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
 | 2026-12-21 | [HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation](<https://arxiv.org/abs/2612.34118>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-21 | [WeaveMem: Scalable Streaming Memory with Interval Dynamics](<https://arxiv.org/abs/2612.34096>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | — |

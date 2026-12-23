@@ -1,7 +1,7 @@
 {
   "RoboTwin": {
-    "checked": "2026-12-22",
-    "success": "2026-12-22",
+    "checked": "2026-12-23",
+    "success": "2026-12-23",
     "state": "ok",
     "boards": [
       {
@@ -503,8 +503,8 @@
     ]
   },
   "RoboCasa": {
-    "checked": "2026-12-22",
-    "success": "2026-12-22",
+    "checked": "2026-12-23",
+    "success": "2026-12-23",
     "state": "ok",
     "boards": [
       {
@@ -837,8 +837,8 @@
     ]
   },
   "RoboDojo": {
-    "checked": "2026-12-22",
-    "success": "2026-12-22",
+    "checked": "2026-12-23",
+    "success": "2026-12-23",
     "state": "ok",
     "boards": [
       {
