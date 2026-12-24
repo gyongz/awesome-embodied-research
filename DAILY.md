@@ -1,6 +1,6 @@
 # 具身研究日报 · 2026-12-24
 
-新增 56 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。
+新增 58 篇论文，其中 2 篇有关联机构，新增 0 条官方动态。
 
 [按日检索](https://gyongz.github.io/awesome-embodied-research/?tab=daily&day=2026-12-24) · [返回首页](README.md)
 
@@ -8,7 +8,21 @@
 
 ## 重点机构论文
 
-本日没有新收录的机构论文。
+### [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](<https://arxiv.org/abs/2612.37754>)
+
+2026-12-22 · [NVIDIA](<https://openalex.org/W7254210956>) · 世界模型 / 仿真 · 机器摘译
+
+我们介绍EgoUniVerse，一个统一的以自我为中心的世界模型，共同模拟视频，量子头拍轨迹，和重力匹配的全体运动。
+
+**方法与创新线索** 我们的关键想法是代表相机和身体姿势作为视频类似2D地图。
+
+### [SixthSense: Proprioception-Only Whole-Body Wrench Estimation for Humanoids](<https://arxiv.org/abs/2605.01427>)
+
+2026-12-15 · [Tencent](<https://openalex.org/W7160283546>) · 人形 / 全身控制 · 机器摘译
+
+我们建议第六感，使用有条件流动来匹配连接智能接触大门和6D扳手的微小时空空间以自主感和IMU历史为条件。
+
+**方法与创新线索** 我们训练一名估算员掌握从说谎、站立、行走和运动跟踪获得的集合数据。
 
 ## 新收录的厂商动态
 
@@ -74,3 +88,5 @@
 | 2026-12-23 | [Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion](<https://arxiv.org/abs/2612.38079>) | 人形 / 全身控制 | — | [关联链接](<https://youtu.be/U8LSuHdxcJ8>) |
 | 2026-12-22 | [WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models](<https://arxiv.org/abs/2612.38068>) | 世界模型 / 仿真、操作 / 灵巧手 | — | — |
 | 2026-12-22 | [Anytime Spatio-Semantic 3D Grounding for Online Navigation](<https://arxiv.org/abs/2612.38041>) | 人形 / 全身控制、具身导航 / 空间推理 | — | — |
+| 2026-12-22 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](<https://arxiv.org/abs/2612.37754>) | 世界模型 / 仿真、人形 / 全身控制 | [NVIDIA](<https://openalex.org/W7254210956>) | — |
+| 2026-12-15 | [SixthSense: Proprioception-Only Whole-Body Wrench Estimation for Humanoids](<https://arxiv.org/abs/2605.01427>) | 人形 / 全身控制、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7160283546>) | [出版页](<https://doi.org/10.1109/lra.2026.3762858>) |

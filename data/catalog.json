@@ -9,7 +9,7 @@
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 30
+      "count": 33
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -2203,6 +2203,44 @@
       "first_seen": "2026-12-24"
     },
     {
+      "id": "arxiv:2612.37754",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2612.37754",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "date": "2026-12-22",
+      "authors": [
+        "Kyungwon Cho",
+        "Byungjun Kim",
+        "Shengze Wang",
+        "Taeksoo Kim",
+        "Hyunsoo Cha",
+        "Alex Trevithick",
+        "Shalini De Mello",
+        "Hanbyul Joo"
+      ],
+      "tracks": [
+        "世界模型 / 仿真",
+        "人形 / 全身控制"
+      ],
+      "teams": {
+        "NVIDIA": "https://openalex.org/W7254210956"
+      },
+      "links": {},
+      "source": "OpenAlex",
+      "reading": {
+        "original": [
+          "We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion.",
+          "Our key idea is to represent camera and body pose as video-like 2D maps."
+        ],
+        "version": 0,
+        "zh": [
+          "我们介绍EgoUniVerse，一个统一的以自我为中心的世界模型，共同模拟视频，量子头拍轨迹，和重力匹配的全体运动。",
+          "我们的关键想法是代表相机和身体姿势作为视频类似2D地图。"
+        ]
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
       "id": "arxiv:2612.37738",
       "version": 1,
       "url": "https://arxiv.org/abs/2612.37738",
@@ -3575,7 +3613,9 @@
         "机器人学习 / 数据与评测",
         "操作 / 灵巧手"
       ],
-      "teams": {},
+      "teams": {
+        "Xiaomi Robotics": "https://openalex.org/W7254159035"
+      },
       "links": {},
       "mentions": [
         "RoboTwin 2.0",
@@ -14581,7 +14621,8 @@
           "我们引入了钢琴机，这是一个不同的世界模型强化学习方法，可以学习一个共同的、独立得分的动态模型，并通过短期预测推出来优化行为者。"
         ]
       },
-      "first_seen": "2026-12-18"
+      "first_seen": "2026-12-18",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.28282",
@@ -15522,7 +15563,8 @@
           "在对四项精细操作任务进行真实世界评价时，我们的方法改进了五个模型(0.5美元、MolmoAct2、Anchor-Allign、Cosmos3-Edge和Qwen-GR00T)的绩效，这五个模型涵盖三个结构，同时产生最小的推断间接费用。"
         ]
       },
-      "first_seen": "2026-12-18"
+      "first_seen": "2026-12-18",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.27404",
@@ -16886,7 +16928,8 @@
           "为了评估这种环境，我们引入HOI2ROI-Bench，在从实际扫描中重建的房间里，由三台HOI发电机提供346项任务。"
         ]
       },
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-17",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.26165",
@@ -18606,7 +18649,8 @@
           "基于这个动机，我们提议重新设定序列证据测试，这是一个轻量级因果监测器，仅使用二进制的分级监督，跟踪行动中肯进化。"
         ]
       },
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "author_check_version": 3
     },
     {
       "id": "arxiv:2612.24804",
@@ -20590,6 +20634,49 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "arxiv:2605.01427",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2605.01427",
+      "title": "SixthSense: Proprioception-Only Whole-Body Wrench Estimation for Humanoids",
+      "date": "2026-12-15",
+      "authors": [
+        "Xingzhou Chen",
+        "Xiayan Xu",
+        "Yan Ning",
+        "Jiyu Yu",
+        "Yizheng Zhang",
+        "Siyi Qian",
+        "Lingzhu Xiang",
+        "Jiahao Chen",
+        "Ling Shi",
+        "Yuquan Wang",
+        "Haodong Zhang"
+      ],
+      "tracks": [
+        "人形 / 全身控制",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Tencent": "https://openalex.org/W7160283546"
+      },
+      "links": {
+        "出版页": "https://doi.org/10.1109/lra.2026.3762858"
+      },
+      "source": "OpenAlex",
+      "reading": {
+        "original": [
+          "We propose SixthSense, which uses conditional flow matching to model sparse spatiotemporal fields of link- wise contact gates and 6-D wrenches conditioned on proprioceptive and IMU histories.",
+          "We train one estimator on pooled data from lying, standing, walking, and motion tracking."
+        ],
+        "version": 0,
+        "zh": [
+          "我们建议第六感，使用有条件流动来匹配连接智能接触大门和6D扳手的微小时空空间以自主感和IMU历史为条件。",
+          "我们训练一名估算员掌握从说谎、站立、行走和运动跟踪获得的集合数据。"
+        ]
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
       "id": "arxiv:2612.23433",
       "version": 1,
       "url": "https://arxiv.org/abs/2612.23433",
@@ -22122,7 +22209,8 @@
           "为了同时以高忠诚度、广泛能力和高效率抓住CMAR，我们建立了一个可磨损的系统，将241个全指分类单手固定在21个联合平面头顶上。"
         ]
       },
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.22290",
@@ -26519,7 +26607,8 @@
           "通过将视觉语言动作模型、世界行动模型、几何条件的动作生成和直接反向运动学相结合，智者RSI能够进行预测行动审查、几何地面运动规划和闭路执行。"
         ]
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "author_check_version": 4
     },
     {
       "id": "arxiv:2612.18632",
@@ -26751,7 +26840,8 @@
           "我们介绍SHADOW，这是一位单一的控制员，他通过地形分布不同的世界模型，在独立取样的地形上使用平坦的地面参照，受过训练。"
         ]
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.18449",
@@ -38128,7 +38218,8 @@
           "具体而言，我们根据接触几何和摩擦参数构建库伦姆摩擦锥形，并将它们绘制成一个以6D格拉斯普角枪管空间为目标中心，根据部队正常预算，确定当前接触配置中可行的扳手组合的特点。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.10606",
@@ -38167,7 +38258,8 @@
           "我们提出\\ textbf{DexRUA-Zero}，这是一个利用这一结构来建立可重复使用物理技能的紧凑基础的代理框架。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.10561",
@@ -38705,7 +38797,8 @@
           "VM-VLA通过预先培训的3D基础模型产生的新观点观察，增加观点多样性，鼓励在交叉观点重建中进行几何觉悟表达，并预测粗略相对观点变化的条件行动。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.10357",
@@ -39265,7 +39358,8 @@
           "基于这一分析，我们提议DexWavelet，将StarVLA-GR00T-Qwen3带入StarVLa-G800T-Quen3，并在其流动头上增加一个轻量级波子模块。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.10181",
@@ -39306,7 +39400,8 @@
           "为了使人类能够操作重物体，我们提出肌肉元件，这是一种通用约束性约束性框架，用于整个身体的极光遥控操作，适用于托克和热限值。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.10136",
@@ -81937,7 +82032,8 @@
       },
       "mentions": [
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.25656",
@@ -81972,7 +82068,8 @@
           "我们提出了A$$2$-VLA，这是一个工具改造框架，将一种装有成分的剂与VLA策略结合起来。",
           "我们的方法在模拟跨工具轨迹上成功达到86.1% 成功以配给为基础重新瞄准目标。"
         ]
-      }
+      },
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2611.25637",
@@ -82004,7 +82101,8 @@
           "联邦强化学习使一组机器人能够联合学习共同导航策略，而无需交流原始经验。",
           "我们建议 \\ emph{FedDIA}，每一个客户都得分，其当地培训能改善它所接受的全球模式，环境的难度又加大了这种模式。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.25614",
@@ -82041,7 +82139,8 @@
       },
       "mentions": [
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.25595",

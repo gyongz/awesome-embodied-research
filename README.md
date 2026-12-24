@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,310** | 140 | 70 | 10 | 10 | 5 榜 · 144 条 |
+| **2,312** | 143 | 70 | 10 | 10 | 5 榜 · 144 条 |
 
-**2026-12-24 北京时间**　新增 56 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-24 北京时间**　新增 58 篇论文，其中 2 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -63,12 +63,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](<https://arxiv.org/abs/2612.37754>) | 世界模型 / 仿真、人形 / 全身控制 | [NVIDIA](<https://openalex.org/W7254210956>) | — |
+| 2026-12-22 | [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](<https://arxiv.org/abs/2612.36783>) | 世界模型 / 仿真、机器人学习 / 数据与评测、操作 / 灵巧手 | [Xiaomi Robotics](<https://openalex.org/W7254159035>) | — |
 | 2026-12-22 | [TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](<https://arxiv.org/abs/2612.36513>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7254015647>) | [代码线索](<https://github.com/hbhuiyou/TempoPlan>) |
 | 2026-12-22 | [Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents](<https://arxiv.org/abs/2612.36183>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7254016125>) | — |
 | 2026-12-21 | [Skill Modulates Coaching Language in Embodied Motor Learning](<https://arxiv.org/abs/2612.35977>) | 机器人学习 / 数据与评测 | [Toyota Research Institute](<https://openalex.org/W7254015730>) | — |
 | 2026-12-21 | [RoboNemesis: Active Testing of Agentic Robotics](<https://arxiv.org/abs/2612.35259>) | 机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7254015249>) | [关联链接](<https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/>) |
-| 2026-12-21 | [HoloAgent-1 Technical Report](<https://arxiv.org/abs/2612.35204>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Horizon Robotics](<https://arxiv.org/html/2612.35204v1>) | — |
-| 2026-12-21 | [Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies](<https://arxiv.org/abs/2612.35054>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Alibaba](<https://openalex.org/W7253996978>) | — |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -98,7 +98,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 752 |
-| OpenAlex | 成功 | 30 |
+| OpenAlex | 成功 | 33 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 6 |
 | Figure 官方动态 | 成功 | 1 |

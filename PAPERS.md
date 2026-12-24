@@ -1,6 +1,6 @@
 # 具身研究论文目录
 
-[返回首页](README.md) · 共 2310 篇，按论文日期倒序。标签可重叠。
+[返回首页](README.md) · 共 2312 篇，按论文日期倒序。标签可重叠。
 
 ## 机器人基础模型 / VLA（523 篇）
 
@@ -1265,7 +1265,7 @@
 | 2026-11-18 | [TacPilot: Does Touch Need to Be Everywhere?](<https://arxiv.org/abs/2611.23804>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-11-18 | [RecallFlow: Episodic Memory as the Source Distribution of Generative Robot Policies](<https://arxiv.org/abs/2611.23731>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://xujizhang.github.io/RecallFlow/>) |
 
-## 人形 / 全身控制（281 篇）
+## 人形 / 全身控制（282 篇）
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
@@ -1330,6 +1330,7 @@
 | 2026-12-15 | [TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion](<https://arxiv.org/abs/2612.23745>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
 | 2026-12-15 | [PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids](<https://arxiv.org/abs/2612.23708>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
 | 2026-12-15 | [Super Visual Mimic: Learning Perceptive Humanoid Control in Hours](<https://arxiv.org/abs/2612.23596>) | 人形 / 全身控制、世界模型 / 仿真 | — | [关联链接](<https://supervisualmimic.github.io/>) |
+| 2026-12-15 | [SixthSense: Proprioception-Only Whole-Body Wrench Estimation for Humanoids](<https://arxiv.org/abs/2605.01427>) | 人形 / 全身控制、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7160283546>) | [出版页](<https://doi.org/10.1109/lra.2026.3762858>) |
 | 2026-12-14 | [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](<https://arxiv.org/abs/2612.22962>) | 人形 / 全身控制、机器人学习 / 数据与评测、世界模型 / 仿真 | — | [关联链接](<https://supersafe-humanoid.github.io/>) |
 | 2026-12-14 | [Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities](<https://arxiv.org/abs/2612.22832>) | 人形 / 全身控制、操作 / 灵巧手 | — | [关联链接](<https://matcha-humanoid.github.io/>) |
 | 2026-12-14 | [Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks](<https://arxiv.org/abs/2612.22822>) | 人形 / 全身控制 | — | — |
@@ -1694,7 +1695,7 @@
 | 2026-11-18 | [RoboDx: Repair and Diagnosis of Faults in Robot Software](<https://arxiv.org/abs/2611.23816>) | 具身导航 / 空间推理 | — | — |
 | 2026-10-23 | [RynnUnify: Towards Unified Embodied Brain](<https://arxiv.org/abs/2610.32965>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Alibaba](<https://arxiv.org/pdf/2610.32965>) | — |
 
-## 世界模型 / 仿真（242 篇）
+## 世界模型 / 仿真（243 篇）
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
@@ -1705,11 +1706,12 @@
 | 2026-12-23 | [Fine-Tuning World Models Without Losing Their Sense of External Forces](<https://arxiv.org/abs/2612.38820>) | 世界模型 / 仿真、人形 / 全身控制 | — | — |
 | 2026-12-23 | [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](<https://arxiv.org/abs/2612.38306>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://wuro-ai.github.io/WorldRUA/>) |
 | 2026-12-22 | [WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models](<https://arxiv.org/abs/2612.38068>) | 世界模型 / 仿真、操作 / 灵巧手 | — | — |
+| 2026-12-22 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](<https://arxiv.org/abs/2612.37754>) | 世界模型 / 仿真、人形 / 全身控制 | [NVIDIA](<https://openalex.org/W7254210956>) | — |
 | 2026-12-22 | [RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](<https://arxiv.org/abs/2612.37619>) | 世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-22 | [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](<https://arxiv.org/abs/2612.37544>) | 世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-22 | [JEPA Dots 2: Toward General Physical Intelligence](<https://arxiv.org/abs/2612.36972>) | 世界模型 / 仿真 | — | — |
 | 2026-12-22 | [WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur](<https://arxiv.org/abs/2612.36837>) | 世界模型 / 仿真 | — | [关联链接](<https://reachomk.github.io/wheremoves/>) |
-| 2026-12-22 | [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](<https://arxiv.org/abs/2612.36783>) | 世界模型 / 仿真、机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
+| 2026-12-22 | [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](<https://arxiv.org/abs/2612.36783>) | 世界模型 / 仿真、机器人学习 / 数据与评测、操作 / 灵巧手 | [Xiaomi Robotics](<https://openalex.org/W7254159035>) | — |
 | 2026-12-22 | [Mira-Action: Canonical Visual Action Maps for Robotic World Models](<https://arxiv.org/abs/2612.36781>) | 世界模型 / 仿真、机器人基础模型 / VLA、操作 / 灵巧手 | — | [关联链接](<https://vast-eden.ai/?p=mira-action>) |
 | 2026-12-22 | [Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization](<https://arxiv.org/abs/2612.36710>) | 世界模型 / 仿真、机器人学习 / 数据与评测、人形 / 全身控制 | — | — |
 | 2026-12-22 | [Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models](<https://arxiv.org/abs/2612.36341>) | 世界模型 / 仿真、操作 / 灵巧手 | — | — |
