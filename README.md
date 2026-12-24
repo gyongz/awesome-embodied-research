@@ -10,9 +10,11 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,254** | 140 | 70 | 10 | 10 | 5 榜 · 144 条 |
+| **2,310** | 140 | 70 | 10 | 10 | 5 榜 · 144 条 |
 
-**2026-12-23 北京时间**　新增 84 篇论文，其中 3 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-24 北京时间**　新增 56 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+
+> 部分补充来源未完成，详见本页末尾的采集状态。
 
 [![论文检索与中文解读界面示例](assets/search.png)](https://gyongz.github.io/awesome-embodied-research/?q=HWM-0&team=Horizon+Robotics)
 
@@ -36,7 +38,7 @@
 | --- | --- | --- | --- | --- | --- |
 | [RoboTwin 2.0 · 联合训练](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=twin>) | 34 | Noe-0-Preview（自报） | 平均成功率 % | 90.87 | [2026-12-02](<https://robotwin-platform.github.io/leaderboard.html>) |
 | [RoboTwin 2.0 · 单任务微调](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=single>) | 5 | π0 | 平均成功率 % | 31.38 | [2026-12-02](<https://robotwin-platform.github.io/leaderboard.html>) |
-| [RoboCasa365 · 多任务](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=casa>) | 24 | HexaShell | 综合分 | 77.10 | [2026-12-17](<https://robocasa.ai/leaderboard.html>) |
+| [RoboCasa365 · 多任务](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=casa>) | 24 | HexaShell | 综合分 | 77.10 | [2026-12-17](<https://robocasa.ai/leaderboard.html>)（缓存） |
 | [RoboDojo · 仿真](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=sim>) | 67 | PhysBrain-1.5-VLA-3B | 综合分 | 50.47 | [2026-12-21](<https://robodojo-benchmark.com/leaderboard?bench=sim>) |
 | [RoboDojo · 真机](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=real>) | 14 | SLA-Preview | 综合分 | 42.33 | [2026-12-21](<https://robodojo-benchmark.com/leaderboard>) |
 
@@ -74,12 +76,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-22 | [Ordered Action Transport for Generative Robot Policies](<https://arxiv.org/abs/2612.37738>) | 机器人基础模型 / VLA、世界模型 / 仿真 | — | — |
-| 2026-12-22 | [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](<https://arxiv.org/abs/2612.37736>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://www.lix.polytechnique.fr/vista/projects/2026_closeencounters_courant/>) |
-| 2026-12-22 | [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](<https://arxiv.org/abs/2612.37691>) | 操作 / 灵巧手、人形 / 全身控制、世界模型 / 仿真 | — | [关联链接](<https://hojjunekim.github.io/kit>) |
-| 2026-12-22 | [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](<https://arxiv.org/abs/2612.37657>) | 机器人基础模型 / VLA、操作 / 灵巧手、世界模型 / 仿真 | — | [关联链接](<https://wu-didi.github.io/PipeKV/>) |
-| 2026-12-22 | [RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](<https://arxiv.org/abs/2612.37619>) | 世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
-| 2026-12-22 | [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](<https://arxiv.org/abs/2612.37610>) | 机器人学习 / 数据与评测、机器人基础模型 / VLA | — | — |
+| 2026-12-23 | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](<https://arxiv.org/abs/2612.39768>) | 世界模型 / 仿真、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
+| 2026-12-23 | [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](<https://arxiv.org/abs/2612.39744>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
+| 2026-12-23 | [Differentiable evolution of agile agents](<https://arxiv.org/abs/2612.39717>) | 人形 / 全身控制 | — | — |
+| 2026-12-23 | [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](<https://arxiv.org/abs/2612.39639>) | 操作 / 灵巧手 | — | [关联链接](<https://tacspace2026.github.io>) |
+| 2026-12-23 | [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](<https://arxiv.org/abs/2612.39582>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
+| 2026-12-23 | [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](<https://arxiv.org/abs/2612.39576>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://peppasaur.github.io/PrintTac/>) |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -95,8 +97,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 778 |
-| OpenAlex | 成功 | 34 |
+| arXiv | 成功 | 752 |
+| OpenAlex | 成功 | 30 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 6 |
 | Figure 官方动态 | 成功 | 1 |
@@ -116,7 +118,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 官方项目回链 | 成功 | 0 |
 | 论文署名区 | 成功 | 0 |
 | RoboTwin 排行榜 | 成功 | 39 |
-| RoboCasa 排行榜 | 成功 | 24 |
+| RoboCasa 排行榜 | 失败（缺少方法或团队，上次成功 2026-12-23） | 0 |
 | RoboDojo 排行榜 | 成功 | 81 |
 
 署名和项目回链统计本轮新增核验数。各来源匹配数在去重前统计。自动分类基于标题和摘要，关联链接由论文元数据提取。
