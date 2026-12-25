@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,312** | 143 | 70 | 10 | 10 | 5 榜 · 144 条 |
+| **2,378** | 143 | 70 | 10 | 10 | 5 榜 · 144 条 |
 
-**2026-12-24 北京时间**　新增 58 篇论文，其中 2 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-25 北京时间**　新增 66 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -76,12 +76,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-23 | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](<https://arxiv.org/abs/2612.39768>) | 世界模型 / 仿真、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
-| 2026-12-23 | [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](<https://arxiv.org/abs/2612.39744>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
-| 2026-12-23 | [Differentiable evolution of agile agents](<https://arxiv.org/abs/2612.39717>) | 人形 / 全身控制 | — | — |
-| 2026-12-23 | [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](<https://arxiv.org/abs/2612.39639>) | 操作 / 灵巧手 | — | [关联链接](<https://tacspace2026.github.io>) |
-| 2026-12-23 | [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](<https://arxiv.org/abs/2612.39582>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
-| 2026-12-23 | [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](<https://arxiv.org/abs/2612.39576>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://peppasaur.github.io/PrintTac/>) |
+| 2026-12-24 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](<https://arxiv.org/abs/2612.41454>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/iPPLab/WAM-vs-VLA>) |
+| 2026-12-24 | [Motion World Models for Robot Control](<https://arxiv.org/abs/2612.41448>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://lostxine.github.io/MWMs/>) |
+| 2026-12-24 | [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](<https://arxiv.org/abs/2612.41439>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://seasoned-place.github.io>) |
+| 2026-12-24 | [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](<https://arxiv.org/abs/2612.41437>) | 机器人学习 / 数据与评测、机器人基础模型 / VLA、操作 / 灵巧手 | — | [关联链接](<https://rua-r1.github.io>) · [代码线索](<https://github.com/RLinf/RLinf/tree/reproduce/rua-r1>) · [模型线索](<https://huggingface.co/RLinf/RUA-R1>) |
+| 2026-12-24 | [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](<https://arxiv.org/abs/2612.41434>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-24 | [GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](<https://arxiv.org/abs/2612.41331>) | 机器人基础模型 / VLA、操作 / 灵巧手、世界模型 / 仿真 | — | — |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -97,10 +97,10 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 752 |
-| OpenAlex | 成功 | 33 |
+| arXiv | 成功 | 757 |
+| OpenAlex | 失败（HTTP 503，来源要求稍后重试） | 0 |
 | Google DeepMind 官方动态 | 成功 | 2 |
-| NVIDIA 官方动态 | 成功 | 6 |
+| NVIDIA 官方动态 | 成功 | 5 |
 | Figure 官方动态 | 成功 | 1 |
 | Xiaomi Robotics GitHub | 成功 | 1 |
 | Unitree GitHub | 成功 | 6 |

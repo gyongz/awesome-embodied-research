@@ -1,7 +1,7 @@
 {
   "RoboTwin": {
-    "checked": "2026-12-24",
-    "success": "2026-12-24",
+    "checked": "2026-12-25",
+    "success": "2026-12-25",
     "state": "ok",
     "boards": [
       {
@@ -503,7 +503,7 @@
     ]
   },
   "RoboCasa": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "success": "2026-12-23",
     "state": "error",
     "boards": [
@@ -838,8 +838,8 @@
     "error": "缺少方法或团队"
   },
   "RoboDojo": {
-    "checked": "2026-12-24",
-    "success": "2026-12-24",
+    "checked": "2026-12-25",
+    "success": "2026-12-25",
     "state": "ok",
     "boards": [
       {
