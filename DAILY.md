@@ -1,6 +1,6 @@
 # 具身研究日报 · 2026-12-25
 
-新增 66 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。
+新增 66 篇论文，其中 2 篇有关联机构，新增 1 条官方动态。
 
 [按日检索](https://gyongz.github.io/awesome-embodied-research/?tab=daily&day=2026-12-25) · [返回首页](README.md)
 
@@ -8,11 +8,27 @@
 
 ## 重点机构论文
 
-本日没有新收录的机构论文。
+### [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>)
+
+2026-12-23 · [Alibaba](<https://openalex.org/W7254366574>) · 操作 / 灵巧手 · 机器摘译
+
+大型语言模型(LLMs)使零射机器人控制无需特定任务的培训:如果提供语言教学，它们要么合成控制程序，要么直接预测终端效应。
+
+**方法与创新线索** 我们引入了NetScribe，一种视觉语言模式，即语言教学和初步场景图像的条件，以便自动递增一系列紧凑的重物; 加上共享的基础网络，这些重量即刻执行闭路视觉策略，且没有演示、奖励或梯度更新。
+
+### [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](<https://arxiv.org/abs/2612.39800>)
+
+2026-12-23 · [Shanghai AI Lab](<https://openalex.org/W7254366835>) · 操作 / 灵巧手 · 机器摘译
+
+我们提出了一个自下而上的自动递减框架，将精细的几何成份和僵硬的运动联系作为不同但相互联系的层次来模型，以便能够统一生成几何、交接和模拟相关物理特征，包括联合动态。
+
+**方法与创新线索** 为解决充分说明的清晰数据短缺问题，我们开发了可扩展的数据管道，并利用大规模部分观测几何和模拟备有资产对模型进行共同培训。
 
 ## 新收录的厂商动态
 
-本日没有新收录的官方动态。
+| 发布日期 | 团队 | 类型 | 动态 |
+| --- | --- | --- | --- |
+| 2026-12-25 | Horizon Robotics | 模型仓库创建 | [HWM-0](<https://huggingface.co/HorizonRobotics/HWM-0>) |
 
 ## 全部新增论文
 
@@ -73,7 +89,7 @@
 | 2026-12-24 | [NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements](<https://arxiv.org/abs/2612.40204>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://neufieldrobotics.github.io/NeuROAM/>) |
 | 2026-12-24 | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](<https://arxiv.org/abs/2612.40194>) | 操作 / 灵巧手、世界模型 / 仿真 | — | [关联链接](<https://yanty123.github.io/voxwam/>) |
 | 2026-12-24 | [Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency](<https://arxiv.org/abs/2612.40137>) | 机器人学习 / 数据与评测 | — | — |
-| 2026-12-23 | [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>) | 操作 / 灵巧手 | — | [关联链接](<https://primorlee.github.io/NetScribe/>) |
+| 2026-12-23 | [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>) | 操作 / 灵巧手 | [Alibaba](<https://openalex.org/W7254366574>) | [关联链接](<https://primorlee.github.io/NetScribe/>) |
 | 2026-12-23 | [Blink: Efficient Egocentric Video Labeling for Robot Foundation Models](<https://arxiv.org/abs/2612.40092>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-23 | [PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels](<https://arxiv.org/abs/2612.40079>) | 具身导航 / 空间推理 | — | [代码线索](<https://github.com/khalid2696/pipx-revisited>) |
 | 2026-12-23 | [Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion](<https://arxiv.org/abs/2612.40013>) | 机器人基础模型 / VLA、世界模型 / 仿真 | — | — |
@@ -83,4 +99,4 @@
 | 2026-12-23 | [SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining](<https://arxiv.org/abs/2612.39884>) | 世界模型 / 仿真 | — | — |
 | 2026-12-23 | [Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](<https://arxiv.org/abs/2612.39846>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-23 | [SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller](<https://arxiv.org/abs/2612.39819>) | 人形 / 全身控制、世界模型 / 仿真 | — | [关联链接](<https://rcl-robotics.github.io/ssparc-project/>) |
-| 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](<https://arxiv.org/abs/2612.39800>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://yinoqifu00.github.io/parts-to-sim/>) |
+| 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](<https://arxiv.org/abs/2612.39800>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7254366835>) | [关联链接](<https://yinoqifu00.github.io/parts-to-sim/>) |

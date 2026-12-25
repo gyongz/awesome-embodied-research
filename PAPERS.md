@@ -571,10 +571,10 @@
 | 2026-12-24 | [PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects](<https://arxiv.org/abs/2612.40383>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
 | 2026-12-24 | [MOSAIC: Multi-task Orchestration via Sparse Atomic Interpolated Control](<https://arxiv.org/abs/2612.40343>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-24 | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](<https://arxiv.org/abs/2612.40194>) | 操作 / 灵巧手、世界模型 / 仿真 | — | [关联链接](<https://yanty123.github.io/voxwam/>) |
-| 2026-12-23 | [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>) | 操作 / 灵巧手 | — | [关联链接](<https://primorlee.github.io/NetScribe/>) |
+| 2026-12-23 | [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>) | 操作 / 灵巧手 | [Alibaba](<https://openalex.org/W7254366574>) | [关联链接](<https://primorlee.github.io/NetScribe/>) |
 | 2026-12-23 | [O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video](<https://arxiv.org/abs/2612.39984>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://O2RFlow.github.io>) |
 | 2026-12-23 | [Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](<https://arxiv.org/abs/2612.39846>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
-| 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](<https://arxiv.org/abs/2612.39800>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://yinoqifu00.github.io/parts-to-sim/>) |
+| 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](<https://arxiv.org/abs/2612.39800>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7254366835>) | [关联链接](<https://yinoqifu00.github.io/parts-to-sim/>) |
 | 2026-12-23 | [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](<https://arxiv.org/abs/2612.39744>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
 | 2026-12-23 | [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](<https://arxiv.org/abs/2612.39639>) | 操作 / 灵巧手 | — | [关联链接](<https://tacspace2026.github.io>) |
 | 2026-12-23 | [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](<https://arxiv.org/abs/2612.39576>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://peppasaur.github.io/PrintTac/>) |
@@ -2419,6 +2419,7 @@
 
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
+| 2026-12-25 | Horizon Robotics | 模型仓库创建 | [HWM-0](<https://huggingface.co/HorizonRobotics/HWM-0>) |
 | 2026-12-21 | AgiBot | GitHub 仓库创建 | [x2-interaction-robot](<https://github.com/AgibotTech/x2-interaction-robot>) |
 | 2026-12-19 | AgiBot | 模型仓库创建 | [EgoCraft-4B-super-chatton](<https://huggingface.co/agibot-world/EgoCraft-4B-super-chatton>) |
 | 2026-12-18 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_pen\_spin](<https://github.com/unitreerobotics/unitree_dex5s_pen_spin>) |
