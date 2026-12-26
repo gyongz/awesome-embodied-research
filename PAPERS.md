@@ -1,6 +1,6 @@
 # 具身研究论文目录
 
-[返回首页](README.md) · 共 2378 篇，按论文日期倒序。标签可重叠。
+[返回首页](README.md) · 共 2379 篇，按论文日期倒序。标签可重叠。
 
 ## 机器人基础模型 / VLA（536 篇）
 
@@ -543,7 +543,7 @@
 | 2026-11-18 | [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](<https://arxiv.org/abs/2611.23676>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-11-16 | [ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters](<https://arxiv.org/abs/2611.21607>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [Galbot](<https://galaxygeneralrobotics.github.io/scalevla/>) | [项目](<https://galaxygeneralrobotics.github.io/scalevla/>) |
 
-## 操作 / 灵巧手（758 篇）
+## 操作 / 灵巧手（759 篇）
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
@@ -571,6 +571,7 @@
 | 2026-12-24 | [PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects](<https://arxiv.org/abs/2612.40383>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
 | 2026-12-24 | [MOSAIC: Multi-task Orchestration via Sparse Atomic Interpolated Control](<https://arxiv.org/abs/2612.40343>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-24 | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](<https://arxiv.org/abs/2612.40194>) | 操作 / 灵巧手、世界模型 / 仿真 | — | [关联链接](<https://yanty123.github.io/voxwam/>) |
+| 2026-12-24 | [Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation](<https://arxiv.org/abs/2605.11832>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Alibaba](<https://openalex.org/W7161032074>) | [出版页](<https://doi.org/10.1109/tpami.2026.3767665>) |
 | 2026-12-23 | [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>) | 操作 / 灵巧手 | [Alibaba](<https://openalex.org/W7254366574>) | [关联链接](<https://primorlee.github.io/NetScribe/>) |
 | 2026-12-23 | [O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video](<https://arxiv.org/abs/2612.39984>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://O2RFlow.github.io>) |
 | 2026-12-23 | [Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](<https://arxiv.org/abs/2612.39846>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
@@ -1469,7 +1470,7 @@
 | 2026-12-04 | [Expanded Capabilities of Isoperimetric Robots through Eulerian Routing](<https://arxiv.org/abs/2612.08352>) | 人形 / 全身控制 | — | — |
 | 2026-12-04 | [Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder](<https://arxiv.org/abs/2612.08327>) | 人形 / 全身控制 | — | — |
 | 2026-12-04 | [AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction](<https://arxiv.org/abs/2612.07435>) | 人形 / 全身控制、操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://agenthoi.github.io/>) |
-| 2026-12-04 | [Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour](<https://arxiv.org/abs/2612.07133>) | 人形 / 全身控制 | — | — |
+| 2026-12-04 | [Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour](<https://arxiv.org/abs/2612.07133>) | 人形 / 全身控制 | [AgiBot](<https://arxiv.org/html/2612.07133v1>) | — |
 | 2026-12-04 | [Annealed Particle Consensus for Multimodal Motion Planning](<https://arxiv.org/abs/2612.07001>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | [关联链接](<https://smrg-aist.github.io/proj_mz_apc/>) |
 | 2026-12-04 | [Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety](<https://arxiv.org/abs/2612.06981>) | 人形 / 全身控制 | — | — |
 | 2026-12-04 | [Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics](<https://arxiv.org/abs/2612.06920>) | 人形 / 全身控制 | — | [关联链接](<https://by-crux.github.io/thinking-faster/>) · [代码线索](<https://github.com/By-Crux/thinking-faster>) |

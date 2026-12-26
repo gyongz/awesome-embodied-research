@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,378** | 145 | 71 | 10 | 10 | 5 榜 · 144 条 |
+| **2,379** | 147 | 71 | 10 | 10 | 5 榜 · 144 条 |
 
-**2026-12-26 北京时间**　新增 0 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-26 北京时间**　新增 1 篇论文，其中 1 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -63,12 +63,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | [Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation](<https://arxiv.org/abs/2605.11832>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Alibaba](<https://openalex.org/W7161032074>) | [出版页](<https://doi.org/10.1109/tpami.2026.3767665>) |
 | 2026-12-23 | [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>) | 操作 / 灵巧手 | [Alibaba](<https://openalex.org/W7254366574>) | [关联链接](<https://primorlee.github.io/NetScribe/>) |
 | 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](<https://arxiv.org/abs/2612.39800>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7254366835>) | [关联链接](<https://yinoqifu00.github.io/parts-to-sim/>) |
 | 2026-12-22 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](<https://arxiv.org/abs/2612.37754>) | 世界模型 / 仿真、人形 / 全身控制 | [NVIDIA](<https://openalex.org/W7254210956>) | — |
 | 2026-12-22 | [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](<https://arxiv.org/abs/2612.36783>) | 世界模型 / 仿真、机器人学习 / 数据与评测、操作 / 灵巧手 | [Xiaomi Robotics](<https://openalex.org/W7254159035>) | — |
 | 2026-12-22 | [TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](<https://arxiv.org/abs/2612.36513>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7254015647>) | [代码线索](<https://github.com/hbhuiyou/TempoPlan>) |
-| 2026-12-22 | [Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents](<https://arxiv.org/abs/2612.36183>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7254016125>) | — |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -98,7 +98,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 733 |
-| OpenAlex | 成功 | 31 |
+| OpenAlex | 成功 | 32 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 5 |
 | Figure 官方动态 | 成功 | 1 |
@@ -116,7 +116,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | AgiBot Hugging Face | 成功 | 2 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 0 |
+| 论文署名区 | 成功 | 1 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 失败（缺少方法或团队，上次成功 2026-12-23） | 0 |
 | RoboDojo 排行榜 | 成功 | 81 |

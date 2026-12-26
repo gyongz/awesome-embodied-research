@@ -9,7 +9,7 @@
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 31
+      "count": 32
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -82,7 +82,7 @@
     },
     "论文署名区": {
       "state": "ok",
-      "count": 0,
+      "count": 1,
       "checked": 16
     },
     "RoboTwin 排行榜": {
@@ -2211,6 +2211,55 @@
         ]
       },
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "arxiv:2605.11832",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2605.11832",
+      "title": "Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation",
+      "date": "2026-12-24",
+      "authors": [
+        "Junjin Xiao",
+        "Dongyang Li",
+        "Yandan Yang",
+        "Shuang Zeng",
+        "Tong Lin",
+        "Xinyuan Chang",
+        "Feng Xiong",
+        "Mu Xu",
+        "Xing Wei",
+        "Zhiheng Ma",
+        "Qing Zhang",
+        "Wei-Shi Zheng"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人基础模型 / VLA",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Alibaba": "https://openalex.org/W7161032074"
+      },
+      "links": {
+        "出版页": "https://doi.org/10.1109/tpami.2026.3767665"
+      },
+      "mentions": [
+        "RoboTwin 2.0",
+        "LIBERO"
+      ],
+      "source": "OpenAlex",
+      "reading": {
+        "original": [
+          "To address these issues, we present a VLA framework with the following two designs.",
+          "First, to mitigate geometric uncertainty under monocular input, we leverage a pre-trained multi-view diffusion model to synthesize novel views in latent space, providing complementary scene context from multiple viewpoints."
+        ],
+        "version": 0,
+        "zh": [
+          "为解决这些问题，我们提出了一个具有以下两种设计图的VLA框架。",
+          "首先，为了减轻单眼输入下的几何不确定性，我们利用预先训练的多视角扩散模型，综合潜藏空间的新观点，从多个角度提供互补的场景背景。"
+        ]
+      },
+      "first_seen": "2026-12-26"
     },
     {
       "id": "arxiv:2612.40615",
@@ -44624,7 +44673,8 @@
           "我们引入了UNVEIL，这是一个时空图演变网络，用来测量和解释这一渗漏。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.08581",
@@ -44670,7 +44720,8 @@
           "然而，全深度视频主干网占用了大量记忆，即使在一个前方之后，剩下的大部分延绳也是来自行动解码器的迭代去除，这使得几乎不可能部署低成本边缘装置。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.08579",
@@ -45414,7 +45465,8 @@
           "我们的方法使在模拟和在真正的机器人上的全部任务成功率分别提高56.00美元和52.22%，平均每件任务不到6次新的演示。"
         ]
       },
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.08181",
@@ -45520,7 +45572,8 @@
           "为了能够就这一无注释的数据集进行培训，我们建议采用 \" 辅助策略自我改进 \" (AOPSI)这一迭接管道，收集成功的推出，而不询问人的专家或教师模式。"
         ]
       },
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.07966",
@@ -45566,7 +45619,8 @@
           "我们引入了FAR(地对行动回归)，这是简单而快速的WAM配方，它直接从冷冻的视觉特征中倒退，只损失1美元。"
         ]
       },
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.07934",
@@ -45931,7 +45985,8 @@
           "对于多阶段任务，该代理机构将测量到的潜在行为与新产生的奖励激励结合起来，以建立国家退税方案。"
         ]
       },
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.07406",
@@ -46047,7 +46102,8 @@
           "我们展示了触摸Hub这个插插图框架用来绘制人类手套的图直接触摸到机器人手的本地分类库而不进行配对接触或再培训。"
         ]
       },
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.07233",
@@ -46135,7 +46191,9 @@
       "tracks": [
         "人形 / 全身控制"
       ],
-      "teams": {},
+      "teams": {
+        "AgiBot": "https://arxiv.org/html/2612.07133v1"
+      },
       "links": {},
       "source": "arXiv",
       "reading": {
@@ -46149,7 +46207,8 @@
           "为解决这一限制，我们提议设立反向部队先遣队(AFP)，这是一个有部队意识的学习框架，在先进行互动，先捕捉全体接触力量，再捕捉由此产生的身体动态，以此补充先动运动。"
         ]
       },
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.07122",
@@ -46223,7 +46282,8 @@
           "我们引入了MAD-WAM，这是一个统一遮蔽的隐蔽世界动作模型，作为有条件完成共享的视频动作序列来拟定这些用途。"
         ]
       },
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.07087",
@@ -46564,7 +46624,8 @@
           "我们建议采用一种办法，估计机器人直接从现场图像中与开放物体碰撞的疼痛和损害风险。"
         ]
       },
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.06980",
@@ -46756,7 +46817,8 @@
           "基于这一观察，我们提议使用TRACE(跟踪内部和内部演变)，即一个轻量级在线探测器，在每项行动中提取相关信息，并按因果模拟其时间变化，贯穿连续的重新规划步骤。"
         ]
       },
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.06923",
@@ -46939,7 +47001,8 @@
           "我们提出CORGI，这是一个流动的VLA框架，它将生成过程中适应性碰撞校正与下一个重新规划步骤的尾尾矿潜在初始化联系起来。"
         ]
       },
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.06836",
@@ -83948,7 +84011,8 @@
       },
       "mentions": [
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.26196",
@@ -83985,7 +84049,8 @@
       },
       "mentions": [
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.26161",
@@ -84021,7 +84086,8 @@
       },
       "mentions": [
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.26146",
@@ -84050,7 +84116,8 @@
           "我们展示了一个开放源码图形工具，使研究人员能够可靠地记录来自GO1的自行感知数据，包括联合州、IMU(惰性测量单位)的读数、脚力传感器数据和陀螺仪测量，而不需要ROS的专门知识。",
           "作为次要的，故意进行适度检查，确认数据有用，我们培训一个地形分类员。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.26105",
