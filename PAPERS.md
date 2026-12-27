@@ -280,7 +280,7 @@
 | 2026-12-03 | [Introspective Features for Failure Prediction in Vision-Language-Action Models](<https://arxiv.org/abs/2612.06308>) | 机器人基础模型 / VLA | — | — |
 | 2026-12-03 | [Agentic Policies: A Tutorial](<https://arxiv.org/abs/2612.06301>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | [关联链接](<https://agenticpolicies.org>) |
 | 2026-12-03 | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](<https://arxiv.org/abs/2612.06252>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | [关联链接](<https://xinyuezhu.com/agentic-data-curation/>) |
-| 2026-12-03 | [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](<https://arxiv.org/abs/2612.06185>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测、操作 / 灵巧手、世界模型 / 仿真 | — | — |
+| 2026-12-03 | [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](<https://arxiv.org/abs/2612.06185>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测、操作 / 灵巧手、世界模型 / 仿真 | [Horizon Robotics](<https://arxiv.org/html/2612.06185v1>) | — |
 | 2026-12-03 | [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](<https://arxiv.org/abs/2612.06147>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://bofangjia.github.io/LoopEngine/>) · [代码线索](<https://github.com/BofangJia/LoopEngine>) |
 | 2026-12-03 | [S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](<https://arxiv.org/abs/2612.06133>) | 机器人基础模型 / VLA、操作 / 灵巧手 | — | [关联链接](<https://jiahangbai.github.io/S2Mem/>) |
 | 2026-12-03 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](<https://arxiv.org/abs/2612.06090>) | 机器人基础模型 / VLA、操作 / 灵巧手、具身导航 / 空间推理、机器人学习 / 数据与评测 | — | [关联链接](<https://sage-physicalai.github.io/sagevla-a2>) |
