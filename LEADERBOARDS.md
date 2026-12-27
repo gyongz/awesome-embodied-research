@@ -98,7 +98,7 @@
 
 仅统计包含 Open 的完整仿真评测。分项展示 Score，成功率单独列出。不混入缺少开放任务的 Agent 赛道。
 
-[官方来源](<https://robodojo-benchmark.com/leaderboard?bench=sim>) · 来源更新 2026-12-21 · 最近采集成功 2026-12-27
+[官方来源](<https://robodojo-benchmark.com/leaderboard?bench=sim>) · 来源更新 2026-12-27 · 最近采集成功 2026-12-27
 
 | 排名 | 方法 | 提交方 | 条件 | 综合分 | 成功率 % | 泛化 | 精度 | 长程 | 记忆 | 开放任务 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -174,7 +174,7 @@
 
 在三种机械臂上开展实机评测。各机型展示 Score，成功率单独列出。
 
-[官方来源](<https://robodojo-benchmark.com/leaderboard>) · 来源更新 2026-12-21 · 最近采集成功 2026-12-27
+[官方来源](<https://robodojo-benchmark.com/leaderboard>) · 来源更新 2026-12-27 · 最近采集成功 2026-12-27
 
 | 排名 | 方法 | 提交方 | 条件 | 综合分 | 成功率 % | ARX X5 | Piper | Piper X |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
