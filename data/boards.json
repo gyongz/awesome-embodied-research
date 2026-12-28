@@ -1,7 +1,7 @@
 {
   "RoboTwin": {
-    "checked": "2026-12-28",
-    "success": "2026-12-28",
+    "checked": "2026-12-29",
+    "success": "2026-12-29",
     "state": "ok",
     "boards": [
       {
@@ -503,7 +503,7 @@
     ]
   },
   "RoboCasa": {
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "success": "2026-12-23",
     "state": "error",
     "boards": [
@@ -838,15 +838,15 @@
     "error": "缺少方法或团队"
   },
   "RoboDojo": {
-    "checked": "2026-12-28",
-    "success": "2026-12-28",
+    "checked": "2026-12-29",
+    "success": "2026-12-29",
     "state": "ok",
     "boards": [
       {
         "id": "sim",
         "name": "RoboDojo · 仿真",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-        "updated": "2026-12-27",
+        "updated": "2026-12-28",
         "protocol": "仅统计包含 Open 的完整仿真评测。分项展示 Score，成功率单独列出。不混入缺少开放任务的 Agent 赛道。",
         "metrics": [
           "综合分",
@@ -869,6 +869,22 @@
               55.78,
               64.25,
               28.35
+            ],
+            "tag": "",
+            "note": "",
+            "url": ""
+          },
+          {
+            "name": "EffectWAM-Preview",
+            "team": "iFLYTEK",
+            "values": [
+              47.45,
+              41.97,
+              40.19,
+              45.97,
+              63.68,
+              70.37,
+              17.02
             ],
             "tag": "",
             "note": "",
@@ -1936,7 +1952,7 @@
         "id": "real",
         "name": "RoboDojo · 真机",
         "source": "https://robodojo-benchmark.com/leaderboard",
-        "updated": "2026-12-27",
+        "updated": "2026-12-28",
         "protocol": "在三种机械臂上开展实机评测。各机型展示 Score，成功率单独列出。",
         "metrics": [
           "综合分",

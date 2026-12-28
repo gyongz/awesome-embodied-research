@@ -1015,7 +1015,7 @@
 | 2026-12-01 | [RACE: Real-Time Adaptive Camera Calibration via Control Theory](<https://arxiv.org/abs/2612.02807>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-01 | [Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning](<https://arxiv.org/abs/2612.02685>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-01 | [Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies](<https://arxiv.org/abs/2612.02664>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
-| 2026-12-01 | [SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation](<https://arxiv.org/abs/2612.02556>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
+| 2026-12-01 | [SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation](<https://arxiv.org/abs/2612.02556>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Physical Intelligence](<https://arxiv.org/html/2612.02556v2>)、[Shanghai AI Lab](<https://arxiv.org/html/2612.02556v2>) | — |
 | 2026-12-01 | [Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation](<https://arxiv.org/abs/2612.02433>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://relate2act.github.io/>) |
 | 2026-12-01 | [Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators](<https://arxiv.org/abs/2612.02316>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://supervise-intervene-improve.github.io>) |
 | 2026-12-01 | [FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation](<https://arxiv.org/abs/2612.02196>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7242226631>) | [关联链接](<https://nvidia-isaac.github.io/FoundationFlow/>) |
@@ -2421,6 +2421,7 @@
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
 | 2026-12-25 | Horizon Robotics | 模型仓库创建 | [HWM-0](<https://huggingface.co/HorizonRobotics/HWM-0>) |
+| 2026-12-25 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_vision\_teleop](<https://github.com/unitreerobotics/unitree_dex5s_vision_teleop>) |
 | 2026-12-21 | AgiBot | GitHub 仓库创建 | [x2-interaction-robot](<https://github.com/AgibotTech/x2-interaction-robot>) |
 | 2026-12-19 | AgiBot | 模型仓库创建 | [EgoCraft-4B-super-chatton](<https://huggingface.co/agibot-world/EgoCraft-4B-super-chatton>) |
 | 2026-12-18 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_pen\_spin](<https://github.com/unitreerobotics/unitree_dex5s_pen_spin>) |
