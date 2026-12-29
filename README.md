@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,379** | 149 | 72 | 10 | 10 | 5 榜 · 145 条 |
+| **2,486** | 150 | 72 | 10 | 10 | 5 榜 · 145 条 |
 
-**2026-12-29 北京时间**　新增 0 篇论文，其中 0 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-29 北京时间**　新增 107 篇论文，其中 0 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -76,12 +76,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-24 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](<https://arxiv.org/abs/2612.41454>) | 机器人基础模型 / VLA、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/iPPLab/WAM-vs-VLA>) |
-| 2026-12-24 | [Motion World Models for Robot Control](<https://arxiv.org/abs/2612.41448>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://lostxine.github.io/MWMs/>) |
-| 2026-12-24 | [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](<https://arxiv.org/abs/2612.41439>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://seasoned-place.github.io>) |
-| 2026-12-24 | [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](<https://arxiv.org/abs/2612.41437>) | 机器人学习 / 数据与评测、机器人基础模型 / VLA、操作 / 灵巧手 | — | [关联链接](<https://rua-r1.github.io>) · [代码线索](<https://github.com/RLinf/RLinf/tree/reproduce/rua-r1>) · [模型线索](<https://huggingface.co/RLinf/RUA-R1>) |
-| 2026-12-24 | [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](<https://arxiv.org/abs/2612.41434>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
-| 2026-12-24 | [GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](<https://arxiv.org/abs/2612.41331>) | 机器人基础模型 / VLA、操作 / 灵巧手、世界模型 / 仿真 | — | — |
+| 2026-12-28 | [HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings](<https://arxiv.org/abs/2612.44630>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-28 | [GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](<https://arxiv.org/abs/2612.44628>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
+| 2026-12-28 | [Inverse Forcing for World Action Modeling](<https://arxiv.org/abs/2612.44619>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/FudanCVL/Inverse-Forcing>) · [模型线索](<https://huggingface.co/FudanCVL/Inverse-Forcing>) |
+| 2026-12-28 | [RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation](<https://arxiv.org/abs/2612.44596>) | 操作 / 灵巧手、机器人基础模型 / VLA | — | [关联链接](<https://blog.yanghai.xyz/RoboNCAP-Project/>) |
+| 2026-12-28 | [GameLoop: Recurrent Decision Model for Real-Time Visual Game Control](<https://arxiv.org/abs/2612.44595>) | 机器人基础模型 / VLA | — | — |
+| 2026-12-28 | [PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis](<https://arxiv.org/abs/2612.44575>) | 机器人学习 / 数据与评测 | — | — |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -97,7 +97,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 549 |
+| arXiv | 成功 | 656 |
 | OpenAlex | 成功 | 23 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 5 |
