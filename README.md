@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,486** | 150 | 72 | 10 | 10 | 5 榜 · 145 条 |
+| **2,510** | 151 | 73 | 10 | 10 | 5 榜 · 145 条 |
 
-**2026-12-29 北京时间**　新增 107 篇论文，其中 0 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-29 北京时间**　新增 131 篇论文，其中 1 篇有关联机构，新增 2 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -50,12 +50,12 @@
 
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
+| 2026-12-29 | Horizon Robotics | 模型仓库创建 | [HWM-0-HandsOnEval](<https://huggingface.co/HorizonRobotics/HWM-0-HandsOnEval>) |
 | 2026-12-25 | Horizon Robotics | 模型仓库创建 | [HWM-0](<https://huggingface.co/HorizonRobotics/HWM-0>) |
 | 2026-12-25 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_vision\_teleop](<https://github.com/unitreerobotics/unitree_dex5s_vision_teleop>) |
 | 2026-12-21 | AgiBot | GitHub 仓库创建 | [x2-interaction-robot](<https://github.com/AgibotTech/x2-interaction-robot>) |
 | 2026-12-19 | AgiBot | 模型仓库创建 | [EgoCraft-4B-super-chatton](<https://huggingface.co/agibot-world/EgoCraft-4B-super-chatton>) |
 | 2026-12-18 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_pen\_spin](<https://github.com/unitreerobotics/unitree_dex5s_pen_spin>) |
-| 2026-12-17 | AgiBot | GitHub 仓库创建 | [X2-PNC](<https://github.com/AgibotTech/X2-PNC>) |
 
 仓库日期取自 GitHub 和 Hugging Face 的创建时间。正式发布日期以原始公告为准。
 
@@ -63,12 +63,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | [Kinvas: Grounding World Action Models with Kinematic Canvases](<https://arxiv.org/abs/2612.44926>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | [Meta](<https://arxiv.org/html/2612.44926v1>) | [关联链接](<https://wrchen530.github.io/kinvas/>) |
 | 2026-12-24 | [Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation](<https://arxiv.org/abs/2605.11832>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Alibaba](<https://openalex.org/W7161032074>) | [出版页](<https://doi.org/10.1109/tpami.2026.3767665>) |
 | 2026-12-23 | [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>) | 操作 / 灵巧手 | [Alibaba](<https://openalex.org/W7254366574>) | [关联链接](<https://primorlee.github.io/NetScribe/>) |
 | 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](<https://arxiv.org/abs/2612.39800>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7254366835>) | [关联链接](<https://yinoqifu00.github.io/parts-to-sim/>) |
 | 2026-12-22 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](<https://arxiv.org/abs/2612.37754>) | 世界模型 / 仿真、人形 / 全身控制 | [NVIDIA](<https://openalex.org/W7254210956>) | — |
 | 2026-12-22 | [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](<https://arxiv.org/abs/2612.36783>) | 世界模型 / 仿真、机器人学习 / 数据与评测、操作 / 灵巧手 | [Xiaomi Robotics](<https://openalex.org/W7254159035>) | — |
-| 2026-12-22 | [TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](<https://arxiv.org/abs/2612.36513>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7254015647>) | [代码线索](<https://github.com/hbhuiyou/TempoPlan>) |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -76,12 +76,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-28 | [HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings](<https://arxiv.org/abs/2612.44630>) | 机器人学习 / 数据与评测 | — | — |
-| 2026-12-28 | [GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](<https://arxiv.org/abs/2612.44628>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
-| 2026-12-28 | [Inverse Forcing for World Action Modeling](<https://arxiv.org/abs/2612.44619>) | 操作 / 灵巧手、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/FudanCVL/Inverse-Forcing>) · [模型线索](<https://huggingface.co/FudanCVL/Inverse-Forcing>) |
-| 2026-12-28 | [RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation](<https://arxiv.org/abs/2612.44596>) | 操作 / 灵巧手、机器人基础模型 / VLA | — | [关联链接](<https://blog.yanghai.xyz/RoboNCAP-Project/>) |
-| 2026-12-28 | [GameLoop: Recurrent Decision Model for Real-Time Visual Game Control](<https://arxiv.org/abs/2612.44595>) | 机器人基础模型 / VLA | — | — |
-| 2026-12-28 | [PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis](<https://arxiv.org/abs/2612.44575>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-28 | [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](<https://arxiv.org/abs/2612.45387>) | 操作 / 灵巧手 | — | [关联链接](<https://look-ahead-together.github.io>) |
+| 2026-12-28 | [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](<https://arxiv.org/abs/2612.45377>) | 机器人基础模型 / VLA、操作 / 灵巧手、世界模型 / 仿真 | — | — |
+| 2026-12-28 | [Inferring Purpose from Visual Gaze](<https://arxiv.org/abs/2612.45369>) | 人形 / 全身控制 | — | — |
+| 2026-12-28 | [MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes](<https://arxiv.org/abs/2612.45358>) | 人形 / 全身控制、世界模型 / 仿真 | — | [关联链接](<https://mimicduo.github.io>) |
+| 2026-12-28 | [ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation](<https://arxiv.org/abs/2612.45318>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-28 | [$η\_0$-RL Towards General Embodied Intelligence](<https://arxiv.org/abs/2612.45317>) | 操作 / 灵巧手、具身导航 / 空间推理、机器人学习 / 数据与评测 | — | — |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -97,7 +97,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 656 |
+| arXiv | 成功 | 680 |
 | OpenAlex | 成功 | 23 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 5 |
@@ -112,7 +112,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | NVIDIA GitHub | 成功 | 6 |
 | Xiaomi Robotics Hugging Face | 成功 | 5 |
 | Unitree Hugging Face | 成功 | 3 |
-| Horizon Robotics Hugging Face | 成功 | 13 |
+| Horizon Robotics Hugging Face | 成功 | 14 |
 | AgiBot Hugging Face | 成功 | 2 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
