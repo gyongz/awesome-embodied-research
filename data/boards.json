@@ -1,7 +1,7 @@
 {
   "RoboTwin": {
-    "checked": "2026-12-29",
-    "success": "2026-12-29",
+    "checked": "2026-12-30",
+    "success": "2026-12-30",
     "state": "ok",
     "boards": [
       {
@@ -503,7 +503,7 @@
     ]
   },
   "RoboCasa": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "success": "2026-12-23",
     "state": "error",
     "boards": [
@@ -838,15 +838,15 @@
     "error": "缺少方法或团队"
   },
   "RoboDojo": {
-    "checked": "2026-12-29",
-    "success": "2026-12-29",
+    "checked": "2026-12-30",
+    "success": "2026-12-30",
     "state": "ok",
     "boards": [
       {
         "id": "sim",
         "name": "RoboDojo · 仿真",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "protocol": "仅统计包含 Open 的完整仿真评测。分项展示 Score，成功率单独列出。不混入缺少开放任务的 Agent 赛道。",
         "metrics": [
           "综合分",
@@ -859,6 +859,22 @@
         ],
         "rows": [
           {
+            "name": "WALL-OSS-1.0-lite",
+            "team": "X Square Robot",
+            "values": [
+              52.15,
+              45.57,
+              55.72,
+              48,
+              55.94,
+              76.55,
+              24.53
+            ],
+            "tag": "",
+            "note": "",
+            "url": ""
+          },
+          {
             "name": "PhysBrain-1.5-VLA-3B",
             "team": "DeepCybo",
             "values": [
@@ -869,6 +885,38 @@
               55.78,
               64.25,
               28.35
+            ],
+            "tag": "",
+            "note": "",
+            "url": ""
+          },
+          {
+            "name": "XIAOYU-AtomWAM",
+            "team": "XIAOYUAI",
+            "values": [
+              50.28,
+              43.62,
+              56.87,
+              49.5,
+              55.2,
+              60.74,
+              29.09
+            ],
+            "tag": "",
+            "note": "",
+            "url": ""
+          },
+          {
+            "name": "HWM-0",
+            "team": "Horizon Robotics",
+            "values": [
+              48.15,
+              41.29,
+              43.5,
+              41.75,
+              61.12,
+              65.12,
+              29.28
             ],
             "tag": "",
             "note": "",
@@ -1013,22 +1061,6 @@
               48.98,
               55.17,
               8.21
-            ],
-            "tag": "",
-            "note": "",
-            "url": ""
-          },
-          {
-            "name": "WALL-OSS-1.0-lite",
-            "team": "X Square Robot",
-            "values": [
-              37.78,
-              30.42,
-              46.66,
-              38.16,
-              49.94,
-              33.39,
-              20.76
             ],
             "tag": "",
             "note": "",
@@ -1952,7 +1984,7 @@
         "id": "real",
         "name": "RoboDojo · 真机",
         "source": "https://robodojo-benchmark.com/leaderboard",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "protocol": "在三种机械臂上开展实机评测。各机型展示 Score，成功率单独列出。",
         "metrics": [
           "综合分",
