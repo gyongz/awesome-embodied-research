@@ -1,6 +1,6 @@
 # 具身研究日报 · 2026-12-30
 
-新增 54 篇论文，其中 0 篇有关联机构，新增 1 条官方动态。
+新增 55 篇论文，其中 2 篇有关联机构，新增 1 条官方动态。
 
 [按日检索](https://gyongz.github.io/awesome-embodied-research/?tab=daily&day=2026-12-30) · [返回首页](README.md)
 
@@ -8,7 +8,21 @@
 
 ## 重点机构论文
 
-本日没有新收录的机构论文。
+### [Deixis: Following Counterfactual Robot Instructions through Two Points](<https://arxiv.org/abs/2612.46275>)
+
+2026-12-29 · [Tencent](<https://openalex.org/W7255102251>) · 机器人基础模型 / VLA · 机器摘译
+
+对机器人演示进行微调的视觉语言动作模型往往忽视教学内容。
+
+**方法与创新线索** 他们被要求拿起拉面皮在那里训练他们搬碗他们把碗搬走。
+
+### [Affordance2Action: Task-Conditioned Scene-Level Affordance Grounding for Real-Time Manipulation](<https://arxiv.org/abs/2606.04172>)
+
+2026-12-17 · [Shanghai AI Lab](<https://openalex.org/W7163538286>) · 操作 / 灵巧手 · 机器摘译
+
+我们提出了 " 支付能力2行动 " (A2A)，这是一个以基准为中心的框架，用于现场一级、有任务条件的分离地。
+
+**方法与创新线索** 其代理协助的注解管道A2A-AffordGen将语言模型过滤、交互式部分分割、实例级掩码改进、任务性教学生成和人类核查结合起来。
 
 ## 新收录的厂商动态
 
@@ -41,7 +55,7 @@
 | 2026-12-29 | [Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies](<https://arxiv.org/abs/2612.46317>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-29 | [Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](<https://arxiv.org/abs/2612.46308>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://robota-ai.github.io/robota-pd/>) |
 | 2026-12-29 | [Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning](<https://arxiv.org/abs/2612.46278>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
-| 2026-12-29 | [Deixis: Following Counterfactual Robot Instructions through Two Points](<https://arxiv.org/abs/2612.46275>) | 机器人基础模型 / VLA | — | [关联链接](<https://jinzijie-bupt.github.io/Deixis/>) |
+| 2026-12-29 | [Deixis: Following Counterfactual Robot Instructions through Two Points](<https://arxiv.org/abs/2612.46275>) | 机器人基础模型 / VLA | [Tencent](<https://openalex.org/W7255102251>) | [关联链接](<https://jinzijie-bupt.github.io/Deixis/>) |
 | 2026-12-29 | [RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training](<https://arxiv.org/abs/2612.46256>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-29 | [Code-Guided Policy Learning](<https://arxiv.org/abs/2612.46251>) | 操作 / 灵巧手、世界模型 / 仿真 | — | [关联链接](<https://yutong021.github.io/CGPL>) |
 | 2026-12-29 | [Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](<https://arxiv.org/abs/2612.46234>) | 世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://persimlabs.ai/blog/announcement/#closing-loop>) |
@@ -74,3 +88,4 @@
 | 2026-12-28 | [MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps](<https://arxiv.org/abs/2612.45578>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://muxin-zhou.github.io/MapNavBench>) |
 | 2026-12-28 | [Agentic Interactive Real-to-Sim for Robotic Manipulation](<https://arxiv.org/abs/2612.45572>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-28 | [FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL](<https://arxiv.org/abs/2612.45543>) | 人形 / 全身控制、世界模型 / 仿真、机器人学习 / 数据与评测 | — | [关联链接](<https://flashmimic.github.io>) |
+| 2026-12-17 | [Affordance2Action: Task-Conditioned Scene-Level Affordance Grounding for Real-Time Manipulation](<https://arxiv.org/abs/2606.04172>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7163538286>) | [出版页](<https://doi.org/10.1109/lra.2026.3764850>) |

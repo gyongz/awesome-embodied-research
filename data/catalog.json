@@ -9,7 +9,7 @@
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 18
+      "count": 24
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -718,7 +718,11 @@
           "The article addresses a general modelling and simulation problem: simulators of dexterous robot hands use ideal joint actuators and omit the tendon transmission and dry friction that govern slow, contact-rich motion, which widens the gap between simulation and hardware.",
           "We build a multi-domain, energy-consistent bond graph simulation model of a tendon-driven finger of the Shadow Dexterous Hand, joining electrical drives, elastic tendons, link dynamics, contact and friction in one framework."
         ],
-        "version": 1
+        "version": 1,
+        "zh": [
+          "文章涉及一个一般的建模和模拟问题:光滑机器人手模拟器使用理想的联合驱动器，并略去关于慢速、接触力强的运动的波纹传输和干摩擦，这种运动扩大了模拟与硬件之间的差距。",
+          "我们建立一个多领域、符合能源要求的债券图模拟模型，用于模拟暗影dexterous Hand的指向，在一个框架中结合电动驱动器、弹性管、链接动态、接触和摩擦。"
+        ]
       },
       "first_seen": "2026-12-30",
       "author_check_version": 1
@@ -856,7 +860,9 @@
       "tracks": [
         "机器人基础模型 / VLA"
       ],
-      "teams": {},
+      "teams": {
+        "Tencent": "https://openalex.org/W7255102251"
+      },
       "links": {
         "关联链接": "https://jinzijie-bupt.github.io/Deixis/"
       },
@@ -1546,7 +1552,11 @@
           "We present DASH, a training-free framework that accelerates pretrained WAMs through parallel trajectory refinement with action-aware acceptance.",
           "Our approach achieves $1.89$-$2.66\\times$ wall-clock speedups on RoboTwin 2.0 and $1.75$-$2.04\\times$ on LIBERO-Plus over sequential sampling across multiple WAMs, while maintaining comparable task performance."
         ],
-        "version": 1
+        "version": 1,
+        "zh": [
+          "我们提出了 \" 官方发展援助 \" ，这是一个无培训框架，通过在行动意识接受的同时对轨道进行完善，加快了预先培训的 \" 妇女行动机制 \" 。",
+          "我们的方法在RoboTwin2.0上实现了189美元-2.66美元和17.5美元-2.04美元/利贝罗-加卢斯在多个WAM连续取样中达到18.9美元-2.66 美元/小时，同时保持了可比任务业绩。"
+        ]
       },
       "first_seen": "2026-12-30",
       "author_check_version": 1
@@ -4440,7 +4450,9 @@
       "tracks": [
         "操作 / 灵巧手"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7255098252"
+      },
       "links": {},
       "source": "arXiv",
       "reading": {
@@ -4779,7 +4791,9 @@
         "机器人基础模型 / VLA",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Google DeepMind": "https://openalex.org/W7255090039"
+      },
       "links": {
         "关联链接": "https://generalistgaming.org/"
       },
@@ -4872,7 +4886,8 @@
           "我们提出了DexTacmimic，这是长期双人操作的比配额框架，它利用触摸来纠正把握和跟踪任务进展。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.43132",
@@ -4935,7 +4950,8 @@
           "我们通过给他们一个身体，将它们延伸到物质世界。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.43061",
@@ -5114,7 +5130,9 @@
         "操作 / 灵巧手",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7255079775"
+      },
       "links": {},
       "source": "arXiv",
       "reading": {
@@ -5501,7 +5519,8 @@
           "我们使用这个代表既产生演示并指挥机器人。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.42731",
@@ -5737,7 +5756,8 @@
           "(3) 为提高启动器的速度和带宽，我们开发一个低长臂控制器，用于收集数据和执行计划行动,P50端对端跟踪时长为25.2毫秒。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.42533",
@@ -5913,7 +5933,8 @@
           "我们的方法，编码-WAM，建立物理双胞胎在当前场景上，从一个单一的 RGB-D 图像。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.42300",
@@ -5946,7 +5967,8 @@
           "在基础模型培训范例的启发下，我们引入了DexHarness，这是在两个阶段培训的代理工具，用于支持广泛的巧妙操作任务。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.42242",
@@ -6012,7 +6034,8 @@
           "在大型语言模式的培训前和培训后模式的启发下,AtomBFM在培训前学习协调之前，将部分指令与全体参考奖励相结合。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.42222",
@@ -6057,7 +6080,8 @@
           "为了应对这一挑战，我们提议TrajSeral-VLA，它利用轨迹监督来指导学习行动象征等级，早期预测捕捉粗体运动，随后预测恢复当地细节。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.42174",
@@ -6222,7 +6246,8 @@
           "我们提议让世界动作模型将未来表述为文字，描述世界在下一个时刻可能如何变化，例如，哪个目标即将被取走或放下，以及它走向何方。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.42007",
@@ -6291,7 +6316,8 @@
           "PHAIL v1.0 使这种推论可以检验: 4个视觉语言动作策略、4个对象、1个盲目的随机协议，并释放每个项目的位置时间戳，这样每个报告率背后的组合就可以测量而不是假设。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.41990",
@@ -6368,7 +6394,8 @@
           "我们提出了一个时间表，不需要对规划者或VLA进行再培训，在需要之前要求制定计划，选择计划比规划者目光准确性、剩余时间和潜伏时间要远，以及重新确定在通过时对当前图像的子目标进行缓冲。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.41945",
@@ -6434,7 +6461,8 @@
           "为了捕捉难以看得见的负荷变化，我们开发了一个硬力增强的世界模型，共同预测未来视觉特征和根据视觉语言动作策略提议的行动序列的托盘轨迹。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.41875",
@@ -6890,7 +6918,9 @@
         "世界模型 / 仿真",
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Tencent": "https://openalex.org/W7255046865"
+      },
       "links": {},
       "source": "arXiv",
       "reading": {
@@ -24839,6 +24869,50 @@
         ]
       },
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "arxiv:2606.04172",
+      "version": 0,
+      "url": "https://arxiv.org/abs/2606.04172",
+      "title": "Affordance2Action: Task-Conditioned Scene-Level Affordance Grounding for Real-Time Manipulation",
+      "date": "2026-12-17",
+      "authors": [
+        "Litao Liu",
+        "Yifan Han",
+        "Pengfei Yi",
+        "Wenbo Yu",
+        "Hanqing Wang",
+        "Haoran Du",
+        "Enze Yuan",
+        "Zilin Yuan",
+        "Ruiding Feng",
+        "Michael Liu",
+        "Qi Zhang",
+        "Jingjin Yu"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7163538286"
+      },
+      "links": {
+        "出版页": "https://doi.org/10.1109/lra.2026.3764850"
+      },
+      "source": "OpenAlex",
+      "reading": {
+        "original": [
+          "We present Affordance2Action (A2A), a benchmark-centered framework for scene-level, task-conditioned part grounding.",
+          "Its agent-assisted annotation pipeline, A2A-AffordGen, combines language-model filtering, interactive part segmentation, instance-level mask-out refinement, task-reasoning instruction generation, and human verification."
+        ],
+        "version": 0,
+        "zh": [
+          "我们提出了 \" 支付能力2行动 \" (A2A)，这是一个以基准为中心的框架，用于现场一级、有任务条件的分离地。",
+          "其代理协助的注解管道A2A-AffordGen将语言模型过滤、交互式部分分割、实例级掩码改进、任务性教学生成和人类核查结合起来。"
+        ]
+      },
+      "first_seen": "2026-12-30"
     },
     {
       "id": "arxiv:2612.27559",
@@ -89602,7 +89676,8 @@
           "为此，我们提出机器人PRO，这是渗透-抵抗和障碍意识规划的机器人基准，它统一了操作中各种强力轴心。",
           "此外，我们建议采用两种安全意识事件衡量标准，以确定机器人与环境或分散器之间的不安全接触。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.26969",
@@ -89638,7 +89713,8 @@
           "在动态现实世界中，物体操作需要了解环境如何运作和演变，并据此采取行动。",
           "为此，我们提议采用机器人Dyna，作为评估动态场景中操作策略的实际理解和行动能力的基准。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.26944",
@@ -89669,7 +89745,8 @@
           "视觉语言动作模型(VLAs)是可普遍应用机器人控制的新型机器学习模型。",
           "虽然它们使机器人能够在看不见的环境中执行复杂的任务，但为VLAs服务使硬件在推理通行证和推理期间使用不足之间闲置。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.26916",
@@ -89714,7 +89791,8 @@
           "Egocentic视频是机器人学习的最可扩展的操作数据源，但其困难在于产生高质量的监督。",
           "我们引入RoboCap-10k:在11个国家的工人有薪轮班期间，记录了10 000小时的无章操作，涉及18个任务家庭、200个任务类型和2 000个任务。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.26902",
