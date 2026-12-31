@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,619** | 158 | 74 | 10 | 10 | 5 榜 · 147 条 |
+| **2,619** | 163 | 74 | 10 | 10 | 5 榜 · 147 条 |
 
-**2026-12-31 北京时间**　新增 54 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-31 北京时间**　新增 54 篇论文，其中 3 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -63,12 +63,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | [RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation](<https://arxiv.org/abs/2612.47997>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7255280853>) | — |
+| 2026-12-30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](<https://arxiv.org/abs/2612.47575>) | 机器人学习 / 数据与评测 | [Google DeepMind](<https://openalex.org/W7255280644>) | — |
+| 2026-12-29 | [What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation](<https://arxiv.org/abs/2612.47340>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7255280751>) | — |
+| 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](<https://arxiv.org/abs/2612.47093>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | [Toyota Research Institute](<https://openalex.org/W7255261375>) | — |
 | 2026-12-29 | [Deixis: Following Counterfactual Robot Instructions through Two Points](<https://arxiv.org/abs/2612.46275>) | 机器人基础模型 / VLA | [Tencent](<https://openalex.org/W7255102251>) | [关联链接](<https://jinzijie-bupt.github.io/Deixis/>) |
-| 2026-12-28 | [Kinvas: Grounding World Action Models with Kinematic Canvases](<https://arxiv.org/abs/2612.44926>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | [Meta](<https://arxiv.org/html/2612.44926v1>) | [关联链接](<https://wrchen530.github.io/kinvas/>) |
-| 2026-12-27 | [SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](<https://arxiv.org/abs/2612.43622>) | 操作 / 灵巧手 | [Shanghai AI Lab](<https://openalex.org/W7255098252>) | — |
-| 2026-12-27 | [Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](<https://arxiv.org/abs/2612.43281>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Google DeepMind](<https://openalex.org/W7255090039>) | [关联链接](<https://generalistgaming.org/>) |
-| 2026-12-26 | [TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction](<https://arxiv.org/abs/2612.42928>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255079775>) | — |
-| 2026-12-24 | [CounterPhys: Benchmarking Physical Intuition in Multi-Mechanism Counterfactual Video Reasoning](<https://arxiv.org/abs/2612.43170>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7255046865>) | — |
+| 2026-12-28 | [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](<https://arxiv.org/abs/2612.45387>) | 操作 / 灵巧手 | [NVIDIA](<https://openalex.org/W7255046905>) | [关联链接](<https://look-ahead-together.github.io>) |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -98,7 +98,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 653 |
-| OpenAlex | 成功 | 19 |
+| OpenAlex | 成功 | 24 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 5 |
 | Figure 官方动态 | 成功 | 1 |
@@ -116,7 +116,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | AgiBot Hugging Face | 成功 | 2 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 1 |
+| 论文署名区 | 成功 | 0 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 失败（缺少方法或团队，上次成功 2026-12-23） | 0 |
 | RoboDojo 排行榜 | 成功 | 84 |
