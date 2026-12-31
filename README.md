@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,565** | 157 | 74 | 10 | 10 | 5 榜 · 147 条 |
+| **2,619** | 158 | 74 | 10 | 10 | 5 榜 · 147 条 |
 
-**2026-12-30 北京时间**　新增 55 篇论文，其中 2 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
+**2026-12-31 北京时间**　新增 54 篇论文，其中 0 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -76,12 +76,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-29 | [Selection Regret: Validating Automatic Evaluators for Robot Policies](<https://arxiv.org/abs/2612.47170>) | 机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/dongdongbh/selection-regret>) |
-| 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](<https://arxiv.org/abs/2612.47093>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | — | — |
-| 2026-12-29 | [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand](<https://arxiv.org/abs/2612.47051>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | [关联链接](<https://opendrivelab.com/SoftSkill>) |
-| 2026-12-29 | [Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles](<https://arxiv.org/abs/2612.47032>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
-| 2026-12-29 | [CompWorld: Compositional Action Control for Video World Models](<https://arxiv.org/abs/2612.46951>) | 世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
-| 2026-12-29 | [RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents](<https://arxiv.org/abs/2612.46910>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-30 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](<https://arxiv.org/abs/2612.49157>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | [关联链接](<https://galaxygeneralrobotics.github.io/anthrovla/>) |
+| 2026-12-30 | [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](<https://arxiv.org/abs/2612.49133>) | 具身导航 / 空间推理、人形 / 全身控制 | — | [关联链接](<https://Liwei-Zhu.github.io/A2G/>) |
+| 2026-12-30 | [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](<https://arxiv.org/abs/2612.49119>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-30 | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](<https://arxiv.org/abs/2612.49114>) | 人形 / 全身控制、机器人学习 / 数据与评测、世界模型 / 仿真 | — | [关联链接](<https://thomasbi.me/qmimic>) |
+| 2026-12-30 | [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](<https://arxiv.org/abs/2612.48877>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-30 | [More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion](<https://arxiv.org/abs/2612.48841>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -97,8 +97,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 670 |
-| OpenAlex | 成功 | 24 |
+| arXiv | 成功 | 653 |
+| OpenAlex | 成功 | 19 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 5 |
 | Figure 官方动态 | 成功 | 1 |
@@ -116,7 +116,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | AgiBot Hugging Face | 成功 | 2 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 0 |
+| 论文署名区 | 成功 | 1 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 失败（缺少方法或团队，上次成功 2026-12-23） | 0 |
 | RoboDojo 排行榜 | 成功 | 84 |
