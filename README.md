@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,681** | 165 | 75 | 10 | 10 | 5 榜 · 147 条 |
+| **2,682** | 168 | 75 | 10 | 10 | 5 榜 · 147 条 |
 
-**2027-01-01 北京时间**　新增 62 篇论文，其中 2 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
+**2027-01-02 北京时间**　新增 1 篇论文，其中 1 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -65,10 +65,10 @@
 | --- | --- | --- | --- | --- |
 | 2026-12-31 | [Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens](<https://arxiv.org/abs/2612.51037>) | 世界模型 / 仿真 | [Google DeepMind](<https://arxiv.org/html/2612.51037v1>) | — |
 | 2026-12-31 | [StickRUA: From Mind to Humanoid Motion with Stick Figures](<https://arxiv.org/abs/2612.50021>) | 人形 / 全身控制 | [AgiBot](<https://arxiv.org/html/2612.50021v1>) | — |
+| 2026-12-30 | [ASTER: Interaction Pretraining for Video World Simulator](<https://arxiv.org/abs/2612.49319>) | 机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7255436618>) | — |
+| 2026-12-30 | [VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies](<https://arxiv.org/abs/2612.48206>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255393387>) | [关联链接](<https://imagineerfeng.github.io/VisuoSelfPage/>) · [代码线索](<https://github.com/ImagineerFeng/VisuoSelf>) · [数据线索](<https://huggingface.co/datasets/ImagineerFeng/VisuoSelf>) |
 | 2026-12-30 | [RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation](<https://arxiv.org/abs/2612.47997>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7255280853>) | — |
 | 2026-12-30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](<https://arxiv.org/abs/2612.47575>) | 机器人学习 / 数据与评测 | [Google DeepMind](<https://openalex.org/W7255280644>) | — |
-| 2026-12-29 | [What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation](<https://arxiv.org/abs/2612.47340>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7255280751>) | — |
-| 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](<https://arxiv.org/abs/2612.47093>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | [Toyota Research Institute](<https://openalex.org/W7255261375>) | — |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -97,8 +97,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 650 |
-| OpenAlex | 成功 | 23 |
+| arXiv | 成功 | 617 |
+| OpenAlex | 成功 | 25 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 5 |
 | Figure 官方动态 | 成功 | 1 |
@@ -116,7 +116,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | AgiBot Hugging Face | 成功 | 3 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 2 |
+| 论文署名区 | 成功 | 0 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 失败（缺少方法或团队，上次成功 2026-12-23） | 0 |
 | RoboDojo 排行榜 | 成功 | 84 |

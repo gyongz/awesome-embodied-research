@@ -1,6 +1,6 @@
 # 具身研究论文目录
 
-[返回首页](README.md) · 共 2681 篇，按论文日期倒序。标签可重叠。
+[返回首页](README.md) · 共 2682 篇，按论文日期倒序。标签可重叠。
 
 ## 机器人基础模型 / VLA（596 篇）
 
@@ -2254,7 +2254,7 @@
 | 2026-11-18 | [LaST1.0: A Unified Latent World-Action Model with Control-Centric SpatioTemporal Reasoning](<https://arxiv.org/abs/2611.23974>) | 世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-11-18 | [CoT-WAM: Collaborative Training of Vision-Language Models and World-Action Models via Plan Latents](<https://arxiv.org/abs/2611.23803>) | 世界模型 / 仿真、操作 / 灵巧手、机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/jhz1192/CoT-WAM.git>) |
 
-## 机器人学习 / 数据与评测（434 篇）
+## 机器人学习 / 数据与评测（435 篇）
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
@@ -2268,12 +2268,12 @@
 | 2026-12-31 | [Towards the Design and Modeling of a Portable Robotically Steerable Guidewire](<https://arxiv.org/abs/2612.49597>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-31 | [Test-Batch Leakage in Cross-Image Visual Place Recognition: Implications for Benchmarking and Robotic Localisation](<https://arxiv.org/abs/2612.49549>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://anonymous.4open.science/r/vpr-batch-leakage-E6D3>) |
 | 2026-12-31 | [Data-Driven Approach to Detecting Operator Distractions in VR-Based Teleoperation](<https://arxiv.org/abs/2612.49546>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
-| 2026-12-30 | [ASTER: Interaction Pretraining for Video World Simulator](<https://arxiv.org/abs/2612.49319>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-30 | [ASTER: Interaction Pretraining for Video World Simulator](<https://arxiv.org/abs/2612.49319>) | 机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7255436618>) | — |
 | 2026-12-30 | [tenkai: Throughput-Oriented Batched Sampling-Based Motion Planning on GPUs](<https://arxiv.org/abs/2612.49310>) | 机器人学习 / 数据与评测 | — | [代码线索](<https://github.com/HiroIshida/tenkai>) |
 | 2026-12-30 | [Predicting and Ranking Participant Ratings in Physical Human-Robot Interaction](<https://arxiv.org/abs/2612.49294>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-30 | [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](<https://arxiv.org/abs/2612.48670>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-30 | [RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](<https://arxiv.org/abs/2612.48582>) | 机器人学习 / 数据与评测 | — | — |
-| 2026-12-30 | [VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies](<https://arxiv.org/abs/2612.48206>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://imagineerfeng.github.io/VisuoSelfPage/>) · [代码线索](<https://github.com/ImagineerFeng/VisuoSelf>) · [数据线索](<https://huggingface.co/datasets/ImagineerFeng/VisuoSelf>) |
+| 2026-12-30 | [VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies](<https://arxiv.org/abs/2612.48206>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255393387>) | [关联链接](<https://imagineerfeng.github.io/VisuoSelfPage/>) · [代码线索](<https://github.com/ImagineerFeng/VisuoSelf>) · [数据线索](<https://huggingface.co/datasets/ImagineerFeng/VisuoSelf>) |
 | 2026-12-30 | [Self-Localization and Relative Obstacle Pose Estimation During Underwater Supermaneuvers](<https://arxiv.org/abs/2612.48138>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-30 | [IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner](<https://arxiv.org/abs/2612.47745>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
 | 2026-12-30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](<https://arxiv.org/abs/2612.47575>) | 机器人学习 / 数据与评测 | [Google DeepMind](<https://openalex.org/W7255280644>) | — |
@@ -2288,6 +2288,7 @@
 | 2026-12-29 | [MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion](<https://arxiv.org/abs/2612.46093>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-29 | [HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes](<https://arxiv.org/abs/2612.46049>) | 机器人学习 / 数据与评测 | — | — |
 | 2026-12-29 | [When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models](<https://arxiv.org/abs/2612.45801>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://drive.google.com/drive/folders/1rfrCFqDHOmdH2uVKQtIhLNxF2t1vQo8V>) |
+| 2026-12-28 | [System-S: A Systematic Review of Independent Behavioral Safety Assurance for Embodied AI](<https://doi.org/10.20944/preprints202612.2969.v1>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255084957>) | — |
 | 2026-12-28 | [MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps](<https://arxiv.org/abs/2612.45578>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://muxin-zhou.github.io/MapNavBench>) |
 | 2026-12-28 | [In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing](<https://arxiv.org/abs/2612.45080>) | 机器人学习 / 数据与评测、操作 / 灵巧手 | — | — |
 | 2026-12-28 | [Discrete-Time Energy-Tank Gating for Variable-Stiffness and Variable-Inertia Admittance Control](<https://arxiv.org/abs/2612.44872>) | 机器人学习 / 数据与评测 | — | [关联链接](<https://huggingface.co/spaces/shun1968/cobot-admittance-embodied>) |

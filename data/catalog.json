@@ -1,15 +1,15 @@
 {
-  "arxiv_last_success": "2027-01-01",
-  "as_of": "2027-01-01",
-  "window_start": "2026-12-19",
+  "arxiv_last_success": "2027-01-02",
+  "as_of": "2027-01-02",
+  "window_start": "2026-12-20",
   "sources": {
     "arXiv": {
       "state": "ok",
-      "count": 650
+      "count": 617
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 23
+      "count": 25
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -82,7 +82,7 @@
     },
     "论文署名区": {
       "state": "ok",
-      "count": 2,
+      "count": 0,
       "checked": 16
     },
     "RoboTwin 排行榜": {
@@ -1791,7 +1791,8 @@
           "我们进一步表明,DexGen Transfer能够将一个在单一饼干盒上受过训练的握手策略零发转让给24个看不见的物体。"
         ]
       },
-      "first_seen": "2027-01-01"
+      "first_seen": "2027-01-01",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.49708",
@@ -1890,7 +1891,8 @@
         ],
         "version": 1
       },
-      "first_seen": "2027-01-01"
+      "first_seen": "2027-01-01",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.49597",
@@ -2032,7 +2034,9 @@
       "tracks": [
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "NVIDIA": "https://openalex.org/W7255436618"
+      },
       "links": {},
       "mentions": [
         "DROID"
@@ -2138,7 +2142,8 @@
           "为了研究规模，我们训练了四种模型，从1B到14B参数，其相框序列相同，具有固定潜伏维度。"
         ]
       },
-      "first_seen": "2027-01-01"
+      "first_seen": "2027-01-01",
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.49294",
@@ -3140,7 +3145,9 @@
       "tracks": [
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7255393387"
+      },
       "links": {
         "关联链接": "https://imagineerfeng.github.io/VisuoSelfPage/",
         "代码线索": "https://github.com/ImagineerFeng/VisuoSelf",
@@ -6164,6 +6171,44 @@
       "author_check_version": 1
     },
     {
+      "id": "doi:10.20944/preprints202612.2969.v1",
+      "version": 0,
+      "url": "https://doi.org/10.20944/preprints202612.2969.v1",
+      "title": "System-S: A Systematic Review of Independent Behavioral Safety Assurance for Embodied AI",
+      "date": "2026-12-28",
+      "authors": [
+        "Siyuan Li",
+        "Sipeng Zhao",
+        "Xinye Wang",
+        "Yaowen Zheng",
+        "Jie Zhang",
+        "Jintao Huang",
+        "Zuxin Chen",
+        "Limin Sun",
+        "Shanqing Guo"
+      ],
+      "tracks": [
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7255084957"
+      },
+      "links": {},
+      "source": "OpenAlex",
+      "reading": {
+        "original": [
+          "Embodied AI is rapidly moving autonomous systems into physical workspaces across manufacturing, logistics, domestic service, and healthcare, where algorithmic errors can cause irreversible physical harm.",
+          "Drawing inspiration from human protective behavior and neuroscience, which safeguard physical survival through immediate reflexive defense, prospective hazard anticipation, and task-interrupting self-rescue rather than task reliability alone, we introduce System-S as a cross-layer behavioral safety assurance framework complementing task execution (System 0, System 1, and System 2)."
+        ],
+        "version": 0,
+        "zh": [
+          "大赦国际正在迅速将自主系统转移到制造业、物流、家政服务和医疗保健等各个物理工作空间，其中算法错误可能造成不可逆转的身体伤害。",
+          "人类保护行为和神经科学通过即时反射防御、预期风险和任务中断的自我恢复而不是单靠任务可靠性来保障身体生存，我们从这些方面汲取灵感，引入系统-S作为跨层次行为安全保障框架，作为任务执行的补充(系统0、系统1和系统2)。"
+        ]
+      },
+      "first_seen": "2027-01-02"
+    },
+    {
       "id": "arxiv:2612.46009",
       "version": 1,
       "url": "https://arxiv.org/abs/2612.46009",
@@ -7845,7 +7890,8 @@
           "我们提出XMan-VLA，这是在AgiBot X2号自动取酒的三阶段系统。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.44337",
@@ -8012,7 +8058,8 @@
           "由手套和光学追踪器驱动的八只机器人手，四只系列机和四个联合结构，相互交叉，我们的方法实现了0.88美元和0.91美元的弹性相关关系，而只指尖绘图的弹性相关关系为0.47美元和0.58美元。"
         ]
       },
-      "first_seen": "2026-12-29"
+      "first_seen": "2026-12-29",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.44304",
@@ -12369,7 +12416,8 @@
           "其特点是:对1kHz接触监测进行形态学观测，重新配置流到流到流的数据流，减少芯片缓冲，减少3.3美元/时间，以及以QP为基础，用线性潜伏进行武力控制。"
         ]
       },
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-25",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.40741",
@@ -14022,7 +14070,8 @@
           "一个总是完成想象力的模型反应迟缓，一个总是早停的模型，无法在被卡住时进一步想象，而且这两种模型往往在情况变化的地方都失败。"
         ]
       },
-      "first_seen": "2026-12-24"
+      "first_seen": "2026-12-24",
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2612.39576",
@@ -67535,7 +67584,8 @@
           "以行动为条件的视频世界模型预测未来视视物观测，视候选行动而定，为机器人规划和学习提供了一个有希望的模式。",
           "为此，我们提议德克团结，这是一个将这些补充数据来源结合起来，以进行有行动条件的视频预测的框架。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.01407",
@@ -67568,7 +67618,8 @@
           "为了弥补这一差距，我们介绍了DexFaith，这是一个真实到真实的框架，将单镜 RGB 视频转换成忠实的超时机器人重播。",
           "我们的主要见解是，图像几何应该确定衡量场景，而模拟执行应当解决掌握不确定性的问题。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.01397",
@@ -67608,7 +67659,8 @@
           "我们展示SOLE，在那里，我们把机器人的脚脚脚和脚踝放在模拟地形上随机的负荷和推动，并且估计，对于地形的每一个部分，脚的概率在那里，脚的承受能力。",
           "我们用这些标签来监督一个小型的经常编码器用来预测LIDAR机上的开销和地形高度以及深度。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.01383",
@@ -67649,7 +67701,8 @@
       "mentions": [
         "RoboTwin 2.0",
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.01352",
@@ -67681,7 +67734,8 @@
           "驱动视觉语言动作模型生成语言描述，以指导轨迹预测，但详细推理并不一定导致更好的业绩。",
           "我们提出CoMet-VLA，这是一个离线轨道反向后培训框架，它优化了上游语言策略，同时保持轨道解码器的冻结。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2612.01342",
@@ -93301,7 +93355,8 @@
       },
       "mentions": [
         "RoboTwin 2.0"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.27282",
@@ -93375,7 +93430,8 @@
           "我们建立一个诊断模式，使VA或LA预培训能够使最初的视觉语言联合建模积极路径失效。",
           "因此，我们引入了行动专家预培训(SCAP)的托盘背景，这是在全面投入培训之前一个新的行动专家预培训阶段。"
         ]
-      }
+      },
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2611.27182",
@@ -93415,7 +93471,8 @@
       },
       "mentions": [
         "RoboCasa365"
-      ]
+      ],
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2611.27181",
@@ -93454,7 +93511,8 @@
           "为了弥补这一差距，我们引入了人类，这是单眼3D类人造机器人得出的估计基准，我们建议人类Pose作为这项任务的框架。",
           "人类造型Pose结合了人类启发的视觉感知与机器人连接模型和明显的运动地面。"
         ]
-      }
+      },
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2611.27179",
