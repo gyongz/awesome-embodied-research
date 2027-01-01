@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,619** | 163 | 74 | 10 | 10 | 5 榜 · 147 条 |
+| **2,681** | 165 | 75 | 10 | 10 | 5 榜 · 147 条 |
 
-**2026-12-31 北京时间**　新增 54 篇论文，其中 3 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+**2027-01-01 北京时间**　新增 62 篇论文，其中 2 篇有关联机构，新增 1 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -50,12 +50,12 @@
 
 | 发布日期 | 团队 | 类型 | 动态 |
 | --- | --- | --- | --- |
+| 2027-01-01 | AgiBot | 模型仓库创建 | [EgoCraft-4B-Robocasa365-SFT](<https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT>) |
 | 2026-12-29 | Horizon Robotics | 模型仓库创建 | [HWM-0-HandsOnEval](<https://huggingface.co/HorizonRobotics/HWM-0-HandsOnEval>) |
 | 2026-12-28 | Xiaomi Robotics | GitHub 仓库创建 | [Xiaomi-Robotics-2](<https://github.com/XiaomiRobotics/Xiaomi-Robotics-2>) |
 | 2026-12-25 | Horizon Robotics | 模型仓库创建 | [HWM-0](<https://huggingface.co/HorizonRobotics/HWM-0>) |
 | 2026-12-25 | Unitree | GitHub 仓库创建 | [unitree\_dex5s\_vision\_teleop](<https://github.com/unitreerobotics/unitree_dex5s_vision_teleop>) |
 | 2026-12-21 | AgiBot | GitHub 仓库创建 | [x2-interaction-robot](<https://github.com/AgibotTech/x2-interaction-robot>) |
-| 2026-12-19 | AgiBot | 模型仓库创建 | [EgoCraft-4B-super-chatton](<https://huggingface.co/agibot-world/EgoCraft-4B-super-chatton>) |
 
 仓库日期取自 GitHub 和 Hugging Face 的创建时间。正式发布日期以原始公告为准。
 
@@ -63,12 +63,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 | [Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens](<https://arxiv.org/abs/2612.51037>) | 世界模型 / 仿真 | [Google DeepMind](<https://arxiv.org/html/2612.51037v1>) | — |
+| 2026-12-31 | [StickRUA: From Mind to Humanoid Motion with Stick Figures](<https://arxiv.org/abs/2612.50021>) | 人形 / 全身控制 | [AgiBot](<https://arxiv.org/html/2612.50021v1>) | — |
 | 2026-12-30 | [RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation](<https://arxiv.org/abs/2612.47997>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7255280853>) | — |
 | 2026-12-30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](<https://arxiv.org/abs/2612.47575>) | 机器人学习 / 数据与评测 | [Google DeepMind](<https://openalex.org/W7255280644>) | — |
 | 2026-12-29 | [What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation](<https://arxiv.org/abs/2612.47340>) | 操作 / 灵巧手、机器人基础模型 / VLA、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7255280751>) | — |
 | 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](<https://arxiv.org/abs/2612.47093>) | 世界模型 / 仿真、机器人学习 / 数据与评测 | [Toyota Research Institute](<https://openalex.org/W7255261375>) | — |
-| 2026-12-29 | [Deixis: Following Counterfactual Robot Instructions through Two Points](<https://arxiv.org/abs/2612.46275>) | 机器人基础模型 / VLA | [Tencent](<https://openalex.org/W7255102251>) | [关联链接](<https://jinzijie-bupt.github.io/Deixis/>) |
-| 2026-12-28 | [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](<https://arxiv.org/abs/2612.45387>) | 操作 / 灵巧手 | [NVIDIA](<https://openalex.org/W7255046905>) | [关联链接](<https://look-ahead-together.github.io>) |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -76,12 +76,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-30 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](<https://arxiv.org/abs/2612.49157>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | [关联链接](<https://galaxygeneralrobotics.github.io/anthrovla/>) |
-| 2026-12-30 | [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](<https://arxiv.org/abs/2612.49133>) | 具身导航 / 空间推理、人形 / 全身控制 | — | [关联链接](<https://Liwei-Zhu.github.io/A2G/>) |
-| 2026-12-30 | [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](<https://arxiv.org/abs/2612.49119>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
-| 2026-12-30 | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](<https://arxiv.org/abs/2612.49114>) | 人形 / 全身控制、机器人学习 / 数据与评测、世界模型 / 仿真 | — | [关联链接](<https://thomasbi.me/qmimic>) |
-| 2026-12-30 | [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](<https://arxiv.org/abs/2612.48877>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
-| 2026-12-30 | [More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion](<https://arxiv.org/abs/2612.48841>) | 人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
+| 2026-12-31 | [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](<https://arxiv.org/abs/2612.51192>) | 世界模型 / 仿真、操作 / 灵巧手 | — | [关联链接](<https://projects.thelabone.org/dreamone/>) |
+| 2026-12-31 | [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](<https://arxiv.org/abs/2612.51119>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
+| 2026-12-31 | [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](<https://arxiv.org/abs/2612.51095>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
+| 2026-12-31 | [TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations](<https://arxiv.org/abs/2612.51071>) | 操作 / 灵巧手、具身导航 / 空间推理 | — | — |
+| 2026-12-31 | [CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation](<https://arxiv.org/abs/2612.51062>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
+| 2026-12-31 | [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](<https://arxiv.org/abs/2612.51061>) | 机器人基础模型 / VLA、人形 / 全身控制、世界模型 / 仿真 | — | [关联链接](<https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/>) |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -97,8 +97,8 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
-| arXiv | 成功 | 653 |
-| OpenAlex | 成功 | 24 |
+| arXiv | 成功 | 650 |
+| OpenAlex | 成功 | 23 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 5 |
 | Figure 官方动态 | 成功 | 1 |
@@ -113,10 +113,10 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | Xiaomi Robotics Hugging Face | 成功 | 5 |
 | Unitree Hugging Face | 成功 | 3 |
 | Horizon Robotics Hugging Face | 成功 | 14 |
-| AgiBot Hugging Face | 成功 | 2 |
+| AgiBot Hugging Face | 成功 | 3 |
 | Hugging Face 官方动态 | 成功 | 1 |
 | 官方项目回链 | 成功 | 0 |
-| 论文署名区 | 成功 | 0 |
+| 论文署名区 | 成功 | 2 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 失败（缺少方法或团队，上次成功 2026-12-23） | 0 |
 | RoboDojo 排行榜 | 成功 | 84 |
