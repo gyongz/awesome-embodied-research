@@ -10,9 +10,9 @@
 
 | 📄 论文 | 🏢 机构论文 | 📢 官方动态 | 🗂️ 数据集 | 🧪 基准 | 🏆 分榜成绩 |
 | --- | --- | --- | --- | --- | --- |
-| **2,682** | 168 | 75 | 10 | 10 | 5 榜 · 147 条 |
+| **2,684** | 171 | 75 | 10 | 10 | 5 榜 · 149 条 |
 
-**2027-01-02 北京时间**　新增 1 篇论文，其中 1 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
+**2027-01-02 北京时间**　新增 3 篇论文，其中 3 篇有关联机构，新增 0 条官方动态。按首次收录日统计，含历史补采。
 
 > 部分补充来源未完成，详见本页末尾的采集状态。
 
@@ -39,8 +39,8 @@
 | [RoboTwin 2.0 · 联合训练](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=twin>) | 34 | Noe-0-Preview（自报） | 平均成功率 % | 90.87 | [2026-12-02](<https://robotwin-platform.github.io/leaderboard.html>) |
 | [RoboTwin 2.0 · 单任务微调](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=single>) | 5 | π0 | 平均成功率 % | 31.38 | [2026-12-02](<https://robotwin-platform.github.io/leaderboard.html>) |
 | [RoboCasa365 · 多任务](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=casa>) | 24 | HexaShell | 综合分 | 77.10 | [2026-12-17](<https://robocasa.ai/leaderboard.html>)（缓存） |
-| [RoboDojo · 仿真](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=sim>) | 70 | WALL-OSS-1.0-lite | 综合分 | 52.15 | [2026-12-29](<https://robodojo-benchmark.com/leaderboard?bench=sim>) |
-| [RoboDojo · 真机](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=real>) | 14 | SLA-Preview | 综合分 | 42.33 | [2026-12-29](<https://robodojo-benchmark.com/leaderboard>) |
+| [RoboDojo · 仿真](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=sim>) | 72 | Pelican-Unify 2.0 | 综合分 | 53.64 | [2027-01-02](<https://robodojo-benchmark.com/leaderboard?bench=sim>) |
+| [RoboDojo · 真机](<https://gyongz.github.io/awesome-embodied-research/?tab=boards&board=real>) | 14 | SLA-Preview | 综合分 | 42.33 | [2027-01-02](<https://robodojo-benchmark.com/leaderboard>) |
 
 [![网页排行榜与分项成绩示例](assets/ranking.png)](https://gyongz.github.io/awesome-embodied-research/?tab=boards)
 
@@ -63,12 +63,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 | [Generalizable Action Transfer via Trace-Flow Motion Planner for World Simulation](<https://doi.org/10.1109/tpami.2026.3769839>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255407128>) | — |
+| 2026-12-31 | [Humanoid Loco-Manipulation with Force Awareness and Task Stage Guidance for Contact-Rich Dexterous Interaction](<https://doi.org/10.1109/lra.2026.3769723>) | 操作 / 灵巧手、人形 / 全身控制、机器人基础模型 / VLA | [Unitree](<https://openalex.org/W7255388722>) | — |
 | 2026-12-31 | [Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens](<https://arxiv.org/abs/2612.51037>) | 世界模型 / 仿真 | [Google DeepMind](<https://arxiv.org/html/2612.51037v1>) | — |
+| 2026-12-31 | [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](<https://arxiv.org/abs/2612.50975>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255785433>) | — |
 | 2026-12-31 | [StickRUA: From Mind to Humanoid Motion with Stick Figures](<https://arxiv.org/abs/2612.50021>) | 人形 / 全身控制 | [AgiBot](<https://arxiv.org/html/2612.50021v1>) | — |
 | 2026-12-30 | [ASTER: Interaction Pretraining for Video World Simulator](<https://arxiv.org/abs/2612.49319>) | 机器人学习 / 数据与评测 | [NVIDIA](<https://openalex.org/W7255436618>) | — |
-| 2026-12-30 | [VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies](<https://arxiv.org/abs/2612.48206>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255393387>) | [关联链接](<https://imagineerfeng.github.io/VisuoSelfPage/>) · [代码线索](<https://github.com/ImagineerFeng/VisuoSelf>) · [数据线索](<https://huggingface.co/datasets/ImagineerFeng/VisuoSelf>) |
-| 2026-12-30 | [RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation](<https://arxiv.org/abs/2612.47997>) | 具身导航 / 空间推理、机器人学习 / 数据与评测 | [Tencent](<https://openalex.org/W7255280853>) | — |
-| 2026-12-30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](<https://arxiv.org/abs/2612.47575>) | 机器人学习 / 数据与评测 | [Google DeepMind](<https://openalex.org/W7255280644>) | — |
 
 机构链接指向论文署名、OpenAlex 作者机构记录或团队项目页。
 
@@ -76,12 +76,12 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 | [Generalizable Action Transfer via Trace-Flow Motion Planner for World Simulation](<https://doi.org/10.1109/tpami.2026.3769839>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255407128>) | — |
+| 2026-12-31 | [Humanoid Loco-Manipulation with Force Awareness and Task Stage Guidance for Contact-Rich Dexterous Interaction](<https://doi.org/10.1109/lra.2026.3769723>) | 操作 / 灵巧手、人形 / 全身控制、机器人基础模型 / VLA | [Unitree](<https://openalex.org/W7255388722>) | — |
 | 2026-12-31 | [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](<https://arxiv.org/abs/2612.51192>) | 世界模型 / 仿真、操作 / 灵巧手 | — | [关联链接](<https://projects.thelabone.org/dreamone/>) |
 | 2026-12-31 | [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](<https://arxiv.org/abs/2612.51119>) | 机器人基础模型 / VLA、机器人学习 / 数据与评测 | — | — |
 | 2026-12-31 | [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](<https://arxiv.org/abs/2612.51095>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-31 | [TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations](<https://arxiv.org/abs/2612.51071>) | 操作 / 灵巧手、具身导航 / 空间推理 | — | — |
-| 2026-12-31 | [CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation](<https://arxiv.org/abs/2612.51062>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
-| 2026-12-31 | [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](<https://arxiv.org/abs/2612.51061>) | 机器人基础模型 / VLA、人形 / 全身控制、世界模型 / 仿真 | — | [关联链接](<https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/>) |
 
 [全部论文与动态](PAPERS.md) · [日报](DAILY.md) · [网站](https://gyongz.github.io/awesome-embodied-research/) · [原始目录](data/catalog.json)
 
@@ -98,7 +98,7 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 来源 | 结果 | 匹配条目 |
 | --- | --- | --- |
 | arXiv | 成功 | 617 |
-| OpenAlex | 成功 | 25 |
+| OpenAlex | 成功 | 28 |
 | Google DeepMind 官方动态 | 成功 | 2 |
 | NVIDIA 官方动态 | 成功 | 5 |
 | Figure 官方动态 | 成功 | 1 |
@@ -119,6 +119,6 @@ Google DeepMind · NVIDIA · Physical Intelligence · Figure · Toyota Research 
 | 论文署名区 | 成功 | 0 |
 | RoboTwin 排行榜 | 成功 | 39 |
 | RoboCasa 排行榜 | 失败（缺少方法或团队，上次成功 2026-12-23） | 0 |
-| RoboDojo 排行榜 | 成功 | 84 |
+| RoboDojo 排行榜 | 成功 | 86 |
 
 署名和项目回链统计本轮新增核验数。各来源匹配数在去重前统计。自动分类基于标题和摘要，关联链接由论文元数据提取。

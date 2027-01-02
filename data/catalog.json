@@ -9,7 +9,7 @@
     },
     "OpenAlex": {
       "state": "ok",
-      "count": 25
+      "count": 28
     },
     "Google DeepMind 官方动态": {
       "state": "ok",
@@ -96,10 +96,89 @@
     },
     "RoboDojo 排行榜": {
       "state": "ok",
-      "count": 84
+      "count": 86
     }
   },
   "papers": [
+    {
+      "id": "doi:10.1109/tpami.2026.3769839",
+      "version": 0,
+      "url": "https://doi.org/10.1109/tpami.2026.3769839",
+      "title": "Generalizable Action Transfer via Trace-Flow Motion Planner for World Simulation",
+      "date": "2026-12-31",
+      "authors": [
+        "Yue Ma",
+        "Zhikai Wang",
+        "Yucheng Wang",
+        "Chongbo Zhao",
+        "Libo Jin",
+        "Xinyu Wang",
+        "Hongyu Liu",
+        "Linfeng Zhang",
+        "Dan Xu",
+        "Zhiyuan Ma",
+        "Bowen Zhou",
+        "Xiang Bai"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "机器人学习 / 数据与评测"
+      ],
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7255407128"
+      },
+      "links": {},
+      "source": "OpenAlex",
+      "reading": {
+        "original": [
+          "In this work, we propose X-Act, which formulates action transfer as a sequential process of action tracing, target-scene motion planning, and target video generation, and realizes the entire process within a single video diffusion transformer.",
+          "To separate these semantic stages while preserving their internal temporal dynamics, we introduce Segment-Gapped RoPE (SG-RoPE), which inserts learnable positional gaps between segments."
+        ],
+        "version": 0,
+        "zh": [
+          "在这项工作中，我们提议X-Act，它把行动转移作为行动追踪、目标-现场运动规划和目标视频制作的顺序过程，并在一个单一的视频传播变压器内实现整个过程。",
+          "为了将这些语义阶段分开，同时保持其内部时间动态，我们引入了分段套用罗帕(SG-ROPE)，其中插入了各段之间可学习的定位差距。"
+        ]
+      },
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "doi:10.1109/lra.2026.3769723",
+      "version": 0,
+      "url": "https://doi.org/10.1109/lra.2026.3769723",
+      "title": "Humanoid Loco-Manipulation with Force Awareness and Task Stage Guidance for Contact-Rich Dexterous Interaction",
+      "date": "2026-12-31",
+      "authors": [
+        "Tianxiang Wen",
+        "Wen Jie Zhu",
+        "Dekang Liu",
+        "Yuzhen Zhu",
+        "Beiping Hou",
+        "Xinfeng Du"
+      ],
+      "tracks": [
+        "操作 / 灵巧手",
+        "人形 / 全身控制",
+        "机器人基础模型 / VLA"
+      ],
+      "teams": {
+        "Unitree": "https://openalex.org/W7255388722"
+      },
+      "links": {},
+      "source": "OpenAlex",
+      "reading": {
+        "original": [
+          "To address these limitations, we propose HolisticVLA, a dual-layer framework that integrates robust low-level control with high-level semantic reasoning.",
+          "At the control layer, we develop a disturbance-robust whole-body controller (DR-WBC)."
+        ],
+        "version": 0,
+        "zh": [
+          "为解决这些限制，我们提议采用 \" 整体性VLA \" ，这是一个双层框架，将稳健的低级别控制与高级别语义推理结合起来。",
+          "在控制层，我们开发一个扰动-气压全体控制器(DR-WBC)。"
+        ]
+      },
+      "first_seen": "2027-01-02"
+    },
     {
       "id": "arxiv:2612.51192",
       "version": 1,
@@ -436,7 +515,9 @@
       "tracks": [
         "机器人学习 / 数据与评测"
       ],
-      "teams": {},
+      "teams": {
+        "Shanghai AI Lab": "https://openalex.org/W7255785433"
+      },
       "links": {},
       "source": "arXiv",
       "reading": {
@@ -69893,7 +69974,8 @@
           "视频提供了一个可伸缩的人体与物体互动来源，但从中回收的视觉一致的轨迹并不能保证身体成功执行。",
           "我们推出Art2Sim，是一个完整的视频到物理管道。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41797",
@@ -70083,7 +70165,8 @@
       },
       "mentions": [
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41729",
@@ -70344,7 +70427,8 @@
       "mentions": [
         "RoboTwin 2.0",
         "RoboCasa365"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41658",
@@ -70387,7 +70471,8 @@
           "人类机器人通过将双人运动与双人运动的灵巧性统一起来，有望在家庭和工业环境中进行多种用途的部署。",
           "我们提出RAPID，是一个建筑学不可知的训练后框架，将任意的黑盒教师策略转变为精密、高性能的全体学生控制器，却无法使用教师参数或内部特征。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41643",
@@ -70492,7 +70577,8 @@
           "解释方法现在可以读出模型在说之前会说什么。",
           "Jacobian镜头(J-lens)读到其作者认为构成LLMs全球工作空间的说法。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41634",
@@ -70565,7 +70651,8 @@
       },
       "mentions": [
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2611.41600",
@@ -70596,7 +70683,8 @@
           "人造机器人往往配有数个运动控制器，将它们从网上蒸馏成单一的策略是很有吸引力的。",
           "我们提出“流动”策略，一种有条件的流动匹配策略，用于双双双向运动，将自觉的历史映射成短片的联合定位目标。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41579",
@@ -70809,7 +70897,8 @@
           "从人类运动数据中学习，使得在平坦的地面上可以采取各种不同的体现行为，然而，只使用运动的录音却省略了楼梯、障碍物和座位后面的3D几何形状，迫使现有管道过滤这些剪片或依靠昂贵的现场捕获。",
           "我们从地形的仿造角度来看待雕塑地形，以及一项与运动相匹配的仿制策略，我们将Mimic-T-Gen引入物理学中只使用运动的弹夹。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41507",
@@ -70850,7 +70939,8 @@
           "为此，我们提议建立一个可作成的代理结构，使能力能够独立发展、共同评估和逐步共同发展。",
           "本报告介绍了由此产生的架构、补充调查的经验结论以及影响其演变的公开挑战。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41502",
@@ -70926,7 +71016,8 @@
       },
       "mentions": [
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41460",
@@ -71002,7 +71093,8 @@
           "人类数据收集费用限制了视觉-语言行动模式持续培训后的培训。",
           "我们建议Zetta-RSR，该套靴子将多轮自主数据收集和训练从一小批人类示威中通过Real-Sim-Real进行。"
         ]
-      }
+      },
+      "author_check_version": 2
     },
     {
       "id": "arxiv:2611.41449",
@@ -71185,7 +71277,8 @@
       "mentions": [
         "RoboTwin 2.0",
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.41337",
@@ -93089,7 +93182,8 @@
           "视觉语言导航要求一个具身智能体通过看不见的3D环境遵守语言指示，在这种环境中，目标空间往往超出目前观察的范围。",
           "基于这一设计，我们提议FS-Nav，这是一个未来状态世界建模框架，从空间记忆和语言指示中预测中点-走廊状态，并通过自上而下和第一人称界面将其传递给VLM导航员。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.27397",
@@ -93117,7 +93211,8 @@
           "参数体模型暴露出不相容的外形和形状控制，将人造体策略与特定输入格式挂钩。",
           "任何BodyCodec公司都通过本地转换学习共同代表制，然后再用于新的体型和核心冷冻的控制。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.27372",
@@ -93156,7 +93251,8 @@
       "mentions": [
         "RoboTwin 2.0",
         "LIBERO"
-      ]
+      ],
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.27362",
@@ -93186,7 +93282,8 @@
           "巴伊西亚州估计数据，如Kalman过滤器，根据动态模型的噪音观测得出估计数。",
           "我们介绍诺姆佛洛斯DE，一位摊还的贝耶斯州估算员，通过将神经切换差异方程式与有条件的正常流量相结合，学习国家轨迹上的分布。"
         ]
-      }
+      },
+      "author_check_version": 1
     },
     {
       "id": "arxiv:2611.27344",

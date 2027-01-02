@@ -1,6 +1,6 @@
 # 具身研究论文目录
 
-[返回首页](README.md) · 共 2682 篇，按论文日期倒序。标签可重叠。
+[返回首页](README.md) · 共 2684 篇，按论文日期倒序。标签可重叠。
 
 ## 机器人基础模型 / VLA（596 篇）
 
@@ -603,10 +603,12 @@
 | 2026-11-18 | [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](<https://arxiv.org/abs/2611.23676>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-11-16 | [ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters](<https://arxiv.org/abs/2611.21607>) | 机器人基础模型 / VLA、操作 / 灵巧手、机器人学习 / 数据与评测 | [Galbot](<https://galaxygeneralrobotics.github.io/scalevla/>) | [项目](<https://galaxygeneralrobotics.github.io/scalevla/>) |
 
-## 操作 / 灵巧手（865 篇）
+## 操作 / 灵巧手（867 篇）
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 | [Generalizable Action Transfer via Trace-Flow Motion Planner for World Simulation](<https://doi.org/10.1109/tpami.2026.3769839>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255407128>) | — |
+| 2026-12-31 | [Humanoid Loco-Manipulation with Force Awareness and Task Stage Guidance for Contact-Rich Dexterous Interaction](<https://doi.org/10.1109/lra.2026.3769723>) | 操作 / 灵巧手、人形 / 全身控制、机器人基础模型 / VLA | [Unitree](<https://openalex.org/W7255388722>) | — |
 | 2026-12-31 | [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](<https://arxiv.org/abs/2612.51095>) | 操作 / 灵巧手、机器人学习 / 数据与评测 | — | — |
 | 2026-12-31 | [TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations](<https://arxiv.org/abs/2612.51071>) | 操作 / 灵巧手、具身导航 / 空间推理 | — | — |
 | 2026-12-31 | [CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation](<https://arxiv.org/abs/2612.51062>) | 操作 / 灵巧手、人形 / 全身控制、机器人学习 / 数据与评测 | — | — |
@@ -2258,7 +2260,7 @@
 
 | 日期 | 论文 | 方向 | 机构证据 | 关联链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-31 | [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](<https://arxiv.org/abs/2612.50975>) | 机器人学习 / 数据与评测 | — | — |
+| 2026-12-31 | [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](<https://arxiv.org/abs/2612.50975>) | 机器人学习 / 数据与评测 | [Shanghai AI Lab](<https://openalex.org/W7255785433>) | — |
 | 2026-12-31 | [NYU-FrodoBots-27K: A Large-Scale Dataset and Benchmark for Critical Events in Sidewalk Navigation](<https://arxiv.org/abs/2612.50803>) | 机器人学习 / 数据与评测、具身导航 / 空间推理 | — | [关联链接](<https://ai4ce.github.io/NYU-FrodoBots-27K>) |
 | 2026-12-31 | [SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions](<https://arxiv.org/abs/2612.50642>) | 机器人学习 / 数据与评测、人形 / 全身控制 | — | — |
 | 2026-12-31 | [A State-Resolved Dataset for Bilateral Flapping-Wing Aerodynamics](<https://arxiv.org/abs/2612.50122>) | 机器人学习 / 数据与评测 | — | — |
